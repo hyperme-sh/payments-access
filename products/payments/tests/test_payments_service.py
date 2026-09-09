@@ -49,6 +49,29 @@ def test_sanitize_tx_ref_and_amount():
         sanitize_amount("-1.00")
 
 
+@pytest.mark.asyncio
+async def test_mock_upstream_amount_mismatch_and_non_usdc():
+    from payments_service.upstream import MockPaymentsUpstream, MockTransfer
+
+    upstream = MockPaymentsUpstream(
+        settings=load_payments_settings(),
+        transfers={_TX_REF: MockTransfer(resource=_RESOURCE, amount=_AMOUNT)},
+    )
+    mismatch = await upstream.verify(
+        resource=_RESOURCE,
+        tx_ref=_TX_REF,
+        intent_id=None,
+        asset="USDC",
+        amount="9.99",
+    )
+    assert mismatch.status == "unverified"
+    held = await upstream.quote(resource=_RESOURCE, asset="USDC", amount=None)
+    assert held.status == "quoted"
+    # Asset is schema-locked to USDC at the HTTP layer; protocol still fail-softs.
+    bad_asset = await upstream.quote(resource=_RESOURCE, asset="FYBER", amount=_AMOUNT)
+    assert bad_asset.status == "unavailable"
+
+
 def test_load_settings_rejects_unknown_mode(monkeypatch):
     monkeypatch.setenv("PAYMENTS_UPSTREAM", "chain-rpc")
     with pytest.raises(PaymentsConfigError):
@@ -105,7 +128,9 @@ async def test_intent_unavailable_fail_soft(http_client, tenant_headers):
 
 
 @pytest.mark.asyncio
-async def test_receipt_happy_path_records_access(http_client, tenant_headers, event_sink, app):
+async def test_receipt_happy_path_records_access(
+    http_client, tenant_headers, event_sink, app, tenant_a
+):
     r = await http_client.post(
         "/api/v1/payments/v0/receipt",
         headers=tenant_headers,
@@ -125,10 +150,7 @@ async def test_receipt_happy_path_records_access(http_client, tenant_headers, ev
     assert body["accessUntil"]
     assert body["upstream"] == "mock"
     assert event_sink == []
-    grant = app.state.access_grants.get(
-        __import__("uuid").UUID("aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee"),
-        _RESOURCE,
-    )
+    grant = app.state.access_grants.get(tenant_a, _RESOURCE)
     assert grant is not None
     assert grant.tx_ref == _TX_REF
 
