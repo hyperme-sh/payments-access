@@ -2,7 +2,7 @@
 
 Integrator contract for s3r.ch (and later peers). In-repo only. Do not copy this onto s3r.ch pages.
 
-Locks: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). This service is the **paid access / crypto-stablecoin product shape** after TURN allocate and oracles. Wallet door parked. ACA env wire stays held.
+Locks: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). This service is the **paid access / crypto-stablecoin product shape** after TURN allocate and oracles. Wallet door parked. ACA env wire stays held. Plane spine: [`docs/multi-plane-spine-v0.md`](../../../docs/multi-plane-spine-v0.md) §C — payments access receipt (crypto later; optional thin fiat later).
 
 Folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Unused under `products/`. **Not** Hypermesh Phase 1 Stripe Checkout / `core/payment-service` (OpenAPI id `payment`, compose 8003). Cash path stays untouched.
 

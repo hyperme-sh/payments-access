@@ -4,7 +4,7 @@ Third Panopticon **open product** on the client-mesh services plane (after TURN 
 
 Product folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Chosen because it was unused under `products/`. Distinct from Hypermesh Phase 1 Stripe Checkout / [`core/payment-service`](../../core/payment-service/) (OpenAPI id `payment`, compose **8003**, cash path). Do not merge the two.
 
-Locks (do not amend): FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). Integrator shape: [`docs/payments-access-v0.md`](docs/payments-access-v0.md).
+Locks (do not amend): FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). Integrator shape: [`docs/payments-access-v0.md`](docs/payments-access-v0.md). Plane spine §C (s3r.ch catalog): [`docs/multi-plane-spine-v0.md`](../../docs/multi-plane-spine-v0.md).
 
 ## What this service is
 
