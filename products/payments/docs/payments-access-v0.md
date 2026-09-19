@@ -24,7 +24,7 @@ POST /api/v1/payments/v0/intent
 POST /api/v1/payments/v0/receipt
 ```
 
-Compose host **8014**. Gateway / Caddy prefix `/api/v1/payments/v0` (longer than Stripe `/api/v1/payments`, so cash billing/checkout stays on `payment-service` :8003). Merged OpenAPI id `payments` (`/_upstream/payments/…`).
+Compose host **8014**. Gateway prefix `/api/v1/payments/v0` (longer than Stripe `/api/v1/payments`, so cash billing/checkout stays on `payment-service` :8003). Merged OpenAPI id `payments` (`/_upstream/payments/…`).
 
 Health reuses the existing unauthenticated pattern: `GET /api/v1/health/`.
 

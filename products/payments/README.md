@@ -20,7 +20,7 @@ Auth: marketplace `X-Tenant-ID` + product API key (`X-Api-Key` or Bearer) or a p
 
 v0 rail is **USDC** (stablecoin receipt verify). No protocol token. No Fyber chip. Access grant is an in-memory **record** (`accessUntil`) — not SociACL see-grant minting.
 
-Gateway / Caddy: `/api/v1/payments/v0*` → this service (**8014**). Stripe cash `/api/v1/payments/*` (billing-records, checkout, webhook) stays on `payment-service` (**8003**). Longest prefix wins.
+Gateway prefix `/api/v1/payments/v0*` → this service (**8014**). Stripe cash `/api/v1/payments/*` (billing-records, checkout, webhook) stays on `payment-service` (**8003**). Longest prefix wins.
 
 ## Run locally
 
@@ -33,7 +33,7 @@ docker compose up -d --build postgres kafka payments-service
 - Health: http://localhost:8014/api/v1/health/
 - OpenAPI / Swagger: http://localhost:8014/docs
 - Gateway merge: `GATEWAY_PAYMENTS_SERVICE_URL` (compose sets it). Merged paths are prefixed `/_upstream/payments/…`.
-- Edge / Caddy prefix: `/api/v1/payments/v0*` → :8014.
+- Gateway prefix: `/api/v1/payments/v0*` → :8014.
 
 Without Docker:
 
