@@ -159,7 +159,7 @@ def create_app(
                 "Same product API key as Bearer, or a gateway-minted "
                 "API-key exchange JWT with purpose=service. "
                 "Not Keycloak-as-s3r.ch-login. Not SIWE-as-Panopticon-login. "
-                "Not a Hypermesh lease / hm_rtr_ identity."
+                "Not a Hypermesh lease / hm_gw_ identity."
             ),
         }
         app.openapi_schema = schema
