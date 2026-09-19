@@ -32,7 +32,7 @@ docker compose up -d --build postgres kafka payments-service
 
 - Health: http://localhost:8014/api/v1/health/
 - OpenAPI / Swagger: http://localhost:8014/docs
-- Gateway merge: `GATEWAY_PAYMENTS_SERVICE_URL` (compose sets it). Merged paths are prefixed `/_upstream/payments/…`.
+- Gateway merge: `CPEDGE_PAYMENTS_SERVICE_URL` (compose sets it). Merged paths are prefixed `/_upstream/payments/…`.
 - Gateway prefix: `/api/v1/payments/v0*` → :8014.
 
 Without Docker:
