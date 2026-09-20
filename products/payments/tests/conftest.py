@@ -34,6 +34,11 @@ def _payments_env(monkeypatch):
     monkeypatch.setenv("PAYMENTS_PAY_TO", "0x1111111111111111111111111111111111111111")
     monkeypatch.setenv("PAYMENTS_ACCESS_TTL_SEC", "3600")
     monkeypatch.setenv("PAYMENTS_QUOTE_TTL_SEC", "900")
+    monkeypatch.setattr(
+        api_config.settings,
+        "api_key_exchange_jwt_secret",
+        "test-api-key-exchange-secret-min-32-chars!!",
+    )
 
 
 @pytest.fixture
