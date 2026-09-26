@@ -27,7 +27,7 @@ Gateway prefix `/api/v1/payments/v0*` → this service (**8014**). Stripe cash `
 From the repo root (after `uv lock` if you just added this package):
 
 ```bash
-docker compose up -d --build postgres kafka payments-service
+docker compose up -d --build postgres payments-service
 ```
 
 - Health: http://localhost:8014/api/v1/health/
