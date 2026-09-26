@@ -66,7 +66,6 @@ def app(event_sink, payments_upstream, monkeypatch):
         "database_url",
         "postgresql+asyncpg://x:x@localhost:1/x",
     )
-    monkeypatch.setattr(api_config.settings, "kafka_bootstrap_servers", None)
     monkeypatch.setattr(api_config.settings, "service_name", "payments-service-test")
 
     from payments_service.app import create_app
