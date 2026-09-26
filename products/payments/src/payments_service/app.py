@@ -157,6 +157,9 @@ def create_app(
         "Payments service: health + /api/v1/payments/v0/intent + "
         "/api/v1/payments/v0/receipt + optional CORS"
     )
+    from api.infrastructure.metrics import install_http_metrics
+
+    install_http_metrics(app)
     return app
 
 
