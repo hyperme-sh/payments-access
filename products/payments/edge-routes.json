@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "product": "payments",
+  "edge_routes": [
+    {
+      "prefix": "/api/v1/payments/v0",
+      "service_id": "payments",
+      "url_attr": "payments_service_url"
+    }
+  ]
+}
