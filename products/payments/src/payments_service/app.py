@@ -6,19 +6,19 @@ from fastapi import FastAPI, Request, status
 from fastapi.responses import JSONResponse
 from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 
-from api.common.exceptions import ForbiddenException, UnauthorizedException
-from api.common.logging import configure_logging
-from api.common.utils import get_logger
-from api.core.config import settings
+from controlplane_api.exceptions import ForbiddenException, UnauthorizedException
+from controlplane_api.logging import configure_logging
+from controlplane_api.utils import get_logger
+from controlplane_api.config import settings
 from api.infrastructure.messaging.tenant_event_publisher import (
     install_tenant_event_publisher,
     set_tenant_event_publisher,
     shutdown_tenant_event_publisher,
 )
 from controlplane_tenancy.db_session import configure_session_maker
-from api.infrastructure.service_cors import add_optional_service_cors
-from api.interfaces.api_controllers.health_endpoint import router as health_router
-from api.interfaces.api_controllers.version_endpoint import router as version_router
+from controlplane_api.service_cors import add_optional_service_cors
+from controlplane_api.health import router as health_router
+from controlplane_api.version import router as version_router
 from controlplane_db.session import normalize_database_url
 from payments_service.domain.grants import AccessGrantStore
 from payments_service.interfaces.api.routes import router as payments_router
@@ -159,7 +159,7 @@ def create_app(
         "Payments service: health + /api/v1/payments/v0/intent + "
         "/api/v1/payments/v0/receipt + optional CORS"
     )
-    from api.infrastructure.metrics import install_http_metrics
+    from controlplane_api.metrics import install_http_metrics
 
     install_http_metrics(app)
     return app
