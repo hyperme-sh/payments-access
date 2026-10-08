@@ -2,13 +2,13 @@
 
 Integrator contract for s3r.ch (and later peers). In-repo only. Do not copy this onto s3r.ch pages.
 
-Locks: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). This service is the **paid access / crypto-stablecoin product shape** after TURN allocate and oracles. Wallet door parked. ACA env wire stays held. Plane spine: [`docs/multi-plane-spine-v0.md`](../../../docs/multi-plane-spine-v0.md) §C — payments access receipt (crypto later; optional thin fiat later).
+Design references: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). This service is the **paid access / crypto-stablecoin product shape** after TURN allocate and oracles. Wallet door parked. ACA env wire stays paused. Plane spine: [`docs/multi-plane-spine-v0.md`](../../../docs/multi-plane-spine-v0.md) §C — payments access receipt (crypto later; optional thin fiat later).
 
 Folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Unused under `products/`. **Not** Hypermesh Phase 1 Stripe Checkout / `core/payment-service` (OpenAPI id `payment`, compose 8003). Cash path stays untouched.
 
-## Verb proposal (for Product lock)
+## Verb proposal
 
-Both hops ship in this slice because they are small. Product should lock:
+Both hops ship in this slice because they are small. To decide:
 
 1. **Keep `POST /api/v1/payments/v0/receipt`** (required plane hop) — verify a mockable USDC transfer and record `{ ok, status, accessUntil? }`. This is the hop that cannot honestly stay client-side.
 2. **Keep `POST /api/v1/payments/v0/intent`** (optional / client-side-capable) — quote + pay-to address / memo. A client that already knows the pay-to can skip this and go straight to receipt.
@@ -40,7 +40,7 @@ Reuse Panopticon product patterns (marketplace tenant + API key / purpose grant)
 
 Rejects: missing key (401), Hypermesh `hm_gw_` / `hm_dev_` / `hm_site_` / `hm1.` identities, exchange JWT with `purpose=renter` or `purpose=ir`.
 
-**s3r.ch SIWE hop (later, not this slice):** s3r.ch login stays SIWE on the s3r.ch origin. That app verifies the session itself, then the **Next server** calls intent/receipt with the product API key. Do not invent SIWE-as-Panopticon-login. Do not use Keycloak as s3r.ch login. Wallet door (SIWE↔Keycloak) stays parked.
+**s3r.ch SIWE hop (later, not this slice):** s3r.ch login stays SIWE on the s3r.ch origin. That app verifies the session itself, then the **Next server** calls intent/receipt with the product API key. SIWE is not a Panopticon login. Do not use Keycloak as s3r.ch login. Wallet door (SIWE↔Keycloak) stays parked.
 
 Production gateway already validates `X-Api-Key` via `api-keys-service` and can mint the exchange JWT. This service also gates so it can run standalone for tests.
 
@@ -147,7 +147,7 @@ When the quote or transfer cannot be observed, hops still return **HTTP 200** wi
 Consumer (s3r.ch Next later) should treat that like TURN / oracles fail-soft:
 
 - Keep the public page / connection usable.
-- Do not invent a grant from a missing receipt. Do not persist `null` as proof.
+- Never derive a grant from a missing receipt. Do not persist `null` as proof.
 - Optional UI honesty that the payment hop did not verify. Do not copy this contract onto s3r.ch pages. No live feed paywall UI in this slice.
 
 Auth and config failures still **hard-fail**. Those are not soft:
@@ -191,7 +191,7 @@ const { ok, status, accessUntil } = await receipt({
   clientHint: "s3rch-next",
 })
 // HTTP 200 + ok === false (not_found | unverified | expired | error): fail-soft.
-// Do not invent a SociACL grant. Do not put the API key on Gun.
+// Never create a SociACL grant here. Do not put the API key on Gun.
 ```
 
 ## Config
