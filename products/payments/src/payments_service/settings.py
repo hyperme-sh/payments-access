@@ -1,6 +1,6 @@
 """Mock-first USDC rail. CI never needs live chain RPC.
 
-This is not Hypermesh Phase 1 Stripe Checkout and not
+This is not Hypermesh Phase 1 USDC lease payments and not
 ``core/payment-service``. Unknown upstream modes fail closed (503).
 """
 

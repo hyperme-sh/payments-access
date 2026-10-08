@@ -2,7 +2,7 @@
 
 Third Panopticon **open product** on the client-mesh services plane (after TURN allocate and oracles). Copied from [`products/template/`](../template/), same family as [`products/turn/`](../turn/) and [`products/oracles/`](../oracles/). A thin hop for quote + USDC receipt verify we cannot honestly do only in the browser. This is **not** Hypermesh rental, not a Gun seed, not s3r.ch App Service.
 
-Product folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Chosen because it was unused under `products/`. Distinct from Hypermesh Phase 1 Stripe Checkout / [`core/payment-service`](../../core/payment-service/) (OpenAPI id `payment`, compose **8003**, cash path). Do not merge the two.
+Product folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Chosen because it was unused under `products/`. Distinct from Hypermesh Phase 1 USDC lease payments / [`core/payment-service`](../../core/payment-service/) (OpenAPI id `payment`, compose **8003**, cash path). Do not merge the two.
 
 Design references: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). Integrator shape: [`docs/payments-access-v0.md`](docs/payments-access-v0.md). Plane spine §C (s3r.ch catalog): [`docs/multi-plane-spine-v0.md`](../../docs/multi-plane-spine-v0.md).
 
@@ -20,7 +20,7 @@ Auth: marketplace `X-Tenant-ID` + product API key (`X-Api-Key` or Bearer) or a p
 
 v0 rail is **USDC** (stablecoin receipt verify). No protocol token. No Fyber chip. Access grant is an in-memory **record** (`accessUntil`) — not SociACL see-grant minting.
 
-Gateway prefix `/api/v1/payments/v0*` → this service (**8014**). Stripe cash `/api/v1/payments/*` (billing-records, checkout, webhook) stays on `payment-service` (**8003**). Longest prefix wins.
+Gateway prefix `/api/v1/payments/v0*` → this service (**8014**). Cash `/api/v1/payments/*` (billing-records, USDC lease payments, webhook) stays on `payment-service` (**8003**). Longest prefix wins.
 
 ## Run locally
 

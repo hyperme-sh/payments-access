@@ -4,7 +4,7 @@ Integrator contract for s3r.ch (and later peers). In-repo only. Do not copy this
 
 Design references: FyberLabs/hypermesh-docs `open-services.md` (2026-09-02). This service is the **paid access / crypto-stablecoin product shape** after TURN allocate and oracles. Wallet door parked. ACA env wire stays paused. Plane spine: [`docs/multi-plane-spine-v0.md`](../../../docs/multi-plane-spine-v0.md) §C — payments access receipt (crypto later; optional thin fiat later).
 
-Folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Unused under `products/`. **Not** Hypermesh Phase 1 Stripe Checkout / `core/payment-service` (OpenAPI id `payment`, compose 8003). Cash path stays untouched.
+Folder id **`payments`** (OpenAPI id `payments`, package `payments_service`). Unused under `products/`. **Not** Hypermesh Phase 1 USDC lease payments / `core/payment-service` (OpenAPI id `payment`, compose 8003). Cash path stays untouched.
 
 ## Verb proposal
 
@@ -24,7 +24,7 @@ POST /api/v1/payments/v0/intent
 POST /api/v1/payments/v0/receipt
 ```
 
-Compose host **8014**. Gateway prefix `/api/v1/payments/v0` (longer than Stripe `/api/v1/payments`, so cash billing/checkout stays on `payment-service` :8003). Merged OpenAPI id `payments` (`/_upstream/payments/…`).
+Compose host **8014**. Gateway prefix `/api/v1/payments/v0` (longer than Stripe `/api/v1/payments`, so cash billing and lease payments stay on `payment-service` :8003). Merged OpenAPI id `payments` (`/_upstream/payments/…`).
 
 Health reuses the existing unauthenticated pattern: `GET /api/v1/health/`.
 
@@ -207,7 +207,7 @@ Tests inject a fake transfer map / unavailable set. Compose stays on `mock`. No 
 
 ## Non-goals (this product / this PR)
 
-- No change to Hypermesh Phase 1 Stripe Checkout / USDC host payout / `core/payment-service` (cash path stays)
+- No change to Hypermesh Phase 1 USDC lease payments / USDC host payout / `core/payment-service` (cash path stays)
 - No AIL, Avalanche subnet, TGE, Fyber chip, or published token distribution
 - No invented tokenomics or protocol token
 - No SIWE-as-Panopticon-login; no Keycloak as s3r.ch login; wallet door parked

@@ -1,6 +1,6 @@
 """POST /api/v1/payments/v0/intent and /receipt — paid access hops.
 
-Not Stripe Checkout. Not ``core/payment-service``. Receipt verify is
+Not ``core/payment-service``. Receipt verify is
 the required plane hop; intent is optional / client-side-capable.
 """
 

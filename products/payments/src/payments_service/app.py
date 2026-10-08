@@ -85,7 +85,7 @@ def create_app(
             "Open product: POST /api/v1/payments/v0/intent quotes a USDC "
             "pay-to; POST /api/v1/payments/v0/receipt verifies a mockable "
             "transfer and records accessUntil. This is NOT Hypermesh Phase 1 "
-            "Stripe Checkout and NOT core/payment-service (cash path stays). "
+            "not core/payment-service (cash path stays). "
             "Does not write Gun, mint SociACL, or invent a protocol token."
         ),
         version="0.1.0",
@@ -130,7 +130,7 @@ def create_app(
                 "Machine/service credential for integrators. "
                 "s3r.ch later hops SIWE on its own Next origin, then calls "
                 "intent/receipt with this key — Keycloak is not s3r.ch login. "
-                "Not core/payment-service Stripe Checkout."
+                "Not core/payment-service."
             ),
         }
         schemes["BearerAuth"] = {
