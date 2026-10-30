@@ -1,0 +1,16 @@
+{
+  "repository": "FyberLabs/payments-access",
+  "source_repository": "FyberLabs/panopticon",
+  "source_revision": "2d92d13f38d491c298631b9b9296979c1fbadd19",
+  "selected_paths": [
+    "products/payments"
+  ],
+  "filtered_history_head": "f177f2ae1c1469da2811da89ea5ea2aa8a24499b",
+  "retained_files": 23,
+  "inventory_sha256": "d33944170e1a8e06d280454daf341f39e710a18a3d32c0bf06d4b82326efd405",
+  "blob_and_mode_equality_verified": true,
+  "rename_predecessors_followed": false,
+  "standalone_release_verified": false,
+  "cutover_verified": false,
+  "actions_enabled": false
+}
