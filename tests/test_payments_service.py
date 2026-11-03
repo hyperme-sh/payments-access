@@ -286,8 +286,7 @@ async def test_bearer_api_key(http_client, tenant_a):
         },
         json={"resource": _RESOURCE, "txRef": _TX_REF},
     )
-    assert r.status_code == 200, r.text
-    assert r.json()["ok"] is True
+    assert r.status_code == 401, r.text
 
 
 @pytest.mark.asyncio
@@ -407,7 +406,7 @@ async def test_openapi_includes_hops(http_client):
     assert "accessUntil" in schemas["ReceiptResponse"]["properties"]
     assert "payTo" in schemas["IntentResponse"]["properties"]
     schemes = spec["components"]["securitySchemes"]
-    assert "ApiKeyAuth" in schemes
-    assert schemes["ApiKeyAuth"]["name"] == "X-Api-Key"
+    assert "ApiKeyAuth" not in schemes
+    assert schemes["BearerAuth"]["bearerFormat"] == "exchange JWT"
     assert "Stripe" not in spec["info"]["description"] or "NOT" in spec["info"]["description"]
     assert "core/payment-service" in spec["info"]["description"]

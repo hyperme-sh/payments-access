@@ -31,7 +31,7 @@ from payments_service.upstream import PaymentsUpstream, default_upstream
 
 router = APIRouter(prefix="/payments", tags=["payments"])
 
-_PAYMENTS_SECURITY = [{"ApiKeyAuth": []}, {"BearerAuth": []}]
+_PAYMENTS_SECURITY = [{"BearerAuth": []}]
 
 
 def _upstream(request: Request) -> PaymentsUpstream:
@@ -73,7 +73,7 @@ def _load_settings_or_503():
     description=(
         "Returns a mockable quote (pay-to + memo). Optional hop — a client "
         "that already knows the pay-to can skip this and POST /receipt. "
-        "Product API key or purpose=service exchange JWT. Not Stripe. "
+        "Verified tenant-bound purpose=service exchange JWT. Not Stripe. "
         "Does not write Gun or mint SociACL."
     ),
 )
@@ -125,7 +125,7 @@ async def create_intent(request: Request, body: IntentRequest) -> IntentResponse
     description=(
         "Verifies a mockable USDC transfer and, on success, records an "
         "in-memory accessUntil. This is an access grant *record*, not a "
-        "SociACL see-grant. Product API key or purpose=service exchange "
+        "SociACL see-grant. Verified tenant-bound purpose=service exchange "
         "JWT. Not Stripe / core/payment-service. Does not write Gun."
     ),
 )

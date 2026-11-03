@@ -6,8 +6,9 @@ entry point `python -m payments_service.main`.
 
 `POST /api/v1/payments/v0/intent` returns a quote;
 `POST /api/v1/payments/v0/receipt` checks a seeded mock transfer.
-Both require a marketplace tenant and a product API key or purpose=`service`
-exchange token. Health is `GET /api/v1/health/`. The edge routing contract is
+Both require a marketplace tenant and a verified purpose=`service` exchange JWT
+whose tenant claim matches `X-Tenant-ID`. Raw API keys must first be validated
+and exchanged by the credential owner; this service rejects raw keys. Health is `GET /api/v1/health/`. The edge routing contract is
 `edge-routes.json`; `/api/v1/payments/v0` must take precedence over the separate
 cash service's `/api/v1/payments` route.
 

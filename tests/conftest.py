@@ -95,7 +95,7 @@ def tenant_a() -> uuid.UUID:
 
 @pytest.fixture
 def tenant_headers(tenant_a: uuid.UUID) -> dict[str, str]:
-    return {
-        "X-Tenant-ID": str(tenant_a),
-        "X-Api-Key": "pk_test.payments-service",
-    }
+    from controlplane_identity.security.api_key_exchange_jwt import mint_api_key_session_jwt
+    token = mint_api_key_session_jwt(key_record_id=tenant_a, tenant_id=tenant_a,
+                                     scopes=["payments:access"], purpose="service")
+    return {"X-Tenant-ID": str(tenant_a), "Authorization": f"Bearer {token}"}

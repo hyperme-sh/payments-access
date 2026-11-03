@@ -1,12 +1,7 @@
-"""Product API-key / purpose-grant gate for payments hops.
+"""Verified, tenant-bound service exchange JWT gate for payments hops.
 
-Reuses the TURN / oracles pattern: marketplace tenant +
-machine/service API key (X-Api-Key or Bearer) or an API-key
-exchange JWT with purpose=service. Format-only on the raw key.
-
-Does not invent SIWE-as-Panopticon-login. Does not accept Keycloak
-as s3r.ch login. Hypermesh renter/ir purposes and hm_* identities
-stay out. This is not a Hypermesh lease door.
+Raw API keys must be validated and exchanged by the credential owner first.
+This service never infers authorization from a credential's shape.
 """
 
 from __future__ import annotations
@@ -36,7 +31,7 @@ class PaymentsUnauthorized(HTTPException):
 
 @dataclass(frozen=True)
 class ServiceGrant:
-    kind: Literal["api_key", "exchange_jwt"]
+    kind: Literal["exchange_jwt"]
     subject: str
     purpose: str
 
@@ -46,17 +41,6 @@ def looks_like_jwt(token: str) -> bool:
         return False
     parts = token.split(".")
     return len(parts) == 3 and all(parts)
-
-
-def looks_like_api_key(token: str) -> bool:
-    if token.startswith((GATEWAY_SECRET_HEAD, DEVICE_SECRET_HEAD, SITE_TOKEN_HEAD, TICKET_PREFIX)):
-        return False
-    if looks_like_jwt(token):
-        return False
-    if "." not in token:
-        return False
-    prefix, secret = token.split(".", 1)
-    return bool(prefix) and bool(secret)
 
 
 def _bearer(request: Request) -> str | None:
@@ -69,21 +53,6 @@ def _bearer(request: Request) -> str | None:
     return token.strip()
 
 
-def _api_key_header(request: Request) -> str | None:
-    raw = request.headers.get("X-Api-Key") or request.headers.get("x-api-key")
-    if not raw or not raw.strip():
-        return None
-    return raw.strip()
-
-
-def _forbidden_identity(token: str) -> bool:
-    return token.startswith((GATEWAY_SECRET_HEAD, DEVICE_SECRET_HEAD, SITE_TOKEN_HEAD, TICKET_PREFIX))
-
-
-def _subject_from_api_key(token: str) -> str:
-    return token.split(".", 1)[0]
-
-
 def _subject_from_jwt(claims: dict[str, Any]) -> str:
     raw = claims.get("sub")
     if raw:
@@ -92,10 +61,11 @@ def _subject_from_jwt(claims: dict[str, Any]) -> str:
 
 
 def _tenant_matches(claims: dict[str, Any], tenant_id: str) -> bool:
-    raw = claims.get(TENANT_CLAIM) or claims.get("tenant_id")
-    if raw is None:
-        return True
-    return str(raw) == tenant_id
+    # Require the issuer's canonical tenant claim; reject conflicting aliases.
+    return (
+        claims.get(TENANT_CLAIM) == tenant_id
+        and ("tenant_id" not in claims or claims["tenant_id"] == tenant_id)
+    )
 
 
 def _exchange_jwt_claims(token: str) -> dict[str, Any] | None:
@@ -111,42 +81,18 @@ def _exchange_jwt_claims(token: str) -> dict[str, Any] | None:
 
 
 def require_service_grant(request: Request) -> ServiceGrant:
-    """Machine/service product credential. Tenant header is required separately."""
-
+    """Require a signed exchange credential with explicit service and tenant binding."""
     tenant_id = require_tenant_id(request)
     bearer = _bearer(request)
-    header_key = _api_key_header(request)
-
-    if bearer:
-        if _forbidden_identity(bearer):
-            raise PaymentsUnauthorized()
-        if looks_like_jwt(bearer):
-            claims = _exchange_jwt_claims(bearer)
-            if claims is None or not _tenant_matches(claims, str(tenant_id)):
-                raise PaymentsUnauthorized()
-            purpose = str(claims.get("purpose") or "").strip().lower()
-            if purpose != PAYMENTS_PURPOSE_SERVICE:
-                raise PaymentsUnauthorized(PAYMENTS_PURPOSE_REQUIRED)
-            return ServiceGrant(
-                kind="exchange_jwt",
-                subject=_subject_from_jwt(claims),
-                purpose=PAYMENTS_PURPOSE_SERVICE,
-            )
-        if looks_like_api_key(bearer):
-            return ServiceGrant(
-                kind="api_key",
-                subject=_subject_from_api_key(bearer),
-                purpose=PAYMENTS_PURPOSE_SERVICE,
-            )
+    if not bearer or not looks_like_jwt(bearer):
         raise PaymentsUnauthorized()
-
-    if header_key:
-        if _forbidden_identity(header_key) or not looks_like_api_key(header_key):
-            raise PaymentsUnauthorized()
-        return ServiceGrant(
-            kind="api_key",
-            subject=_subject_from_api_key(header_key),
-            purpose=PAYMENTS_PURPOSE_SERVICE,
-        )
-
-    raise PaymentsUnauthorized()
+    claims = _exchange_jwt_claims(bearer)
+    if claims is None or not _tenant_matches(claims, str(tenant_id)):
+        raise PaymentsUnauthorized()
+    if claims.get("purpose") != PAYMENTS_PURPOSE_SERVICE:
+        raise PaymentsUnauthorized(PAYMENTS_PURPOSE_REQUIRED)
+    return ServiceGrant(
+        kind="exchange_jwt",
+        subject=_subject_from_jwt(claims),
+        purpose=PAYMENTS_PURPOSE_SERVICE,
+    )

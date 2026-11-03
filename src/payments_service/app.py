@@ -121,25 +121,13 @@ def create_app(
             routes=app.routes,
         )
         schemes = schema.setdefault("components", {}).setdefault("securitySchemes", {})
-        schemes["ApiKeyAuth"] = {
-            "type": "apiKey",
-            "in": "header",
-            "name": "X-Api-Key",
-            "description": (
-                "Product API key (prefix.secret) plus X-Tenant-ID. "
-                "Machine/service credential for integrators. "
-                "s3r.ch later hops SIWE on its own Next origin, then calls "
-                "intent/receipt with this key — Keycloak is not s3r.ch login. "
-                "Not core/payment-service."
-            ),
-        }
         schemes["BearerAuth"] = {
             "type": "http",
             "scheme": "bearer",
-            "bearerFormat": "API key or exchange JWT",
+            "bearerFormat": "exchange JWT",
             "description": (
-                "Same product API key as Bearer, or a gateway-minted "
-                "API-key exchange JWT with purpose=service. "
+                "Verified gateway-minted "
+                "API-key exchange JWT with purpose=service and matching tenant claim. "
                 "Not Keycloak-as-s3r.ch-login. Not SIWE-as-Panopticon-login. "
                 "Not a Hypermesh lease / hm_gw_ identity."
             ),
