@@ -1,0 +1,156 @@
+from __future__ import annotations
+
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI, Request, status
+from fastapi.responses import JSONResponse
+from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
+
+from controlplane_api.exceptions import ForbiddenException, UnauthorizedException
+from controlplane_api.logging import configure_logging
+from controlplane_api.utils import get_logger
+from controlplane_api.config import settings
+from api.infrastructure.messaging.tenant_event_publisher import (
+    install_tenant_event_publisher,
+    set_tenant_event_publisher,
+    shutdown_tenant_event_publisher,
+)
+from controlplane_tenancy.db_session import configure_session_maker
+from controlplane_api.service_cors import add_optional_service_cors
+from controlplane_api.health import router as health_router
+from controlplane_api.version import router as version_router
+from controlplane_db.session import normalize_database_url
+from payments_service.domain.grants import AccessGrantStore
+from payments_service.interfaces.api.routes import router as payments_router
+from payments_service.middleware import PaymentsServiceDbMiddleware
+from payments_service.upstream import PaymentsUpstream
+
+logger = get_logger(__name__)
+
+
+def create_app(
+    *,
+    test_event_sink: list | None = None,
+    enable_db_middleware: bool = True,
+    service_name: str | None = None,
+    payments_upstream: PaymentsUpstream | None = None,
+    access_grants: AccessGrantStore | None = None,
+) -> FastAPI:
+    svc_name = service_name or settings.service_name
+
+    @asynccontextmanager
+    async def lifespan(app: FastAPI):
+        configure_logging()
+        engine = None
+        if enable_db_middleware:
+            engine = create_async_engine(normalize_database_url(settings.database_url))
+            maker = async_sessionmaker(engine, expire_on_commit=False, autoflush=False)
+            configure_session_maker(maker)
+            app.state.async_engine = engine
+
+        if test_event_sink is not None:
+
+            class _ListSink:
+                async def publish(
+                    self,
+                    *,
+                    tenant_id,
+                    event_type: str,
+                    payload: dict,
+                    correlation_id: str | None = None,
+                ) -> None:
+                    test_event_sink.append(
+                        {
+                            "tenant_id": tenant_id,
+                            "event_type": event_type,
+                            "payload": payload,
+                            "correlation_id": correlation_id,
+                        }
+                    )
+
+            set_tenant_event_publisher(_ListSink())
+        else:
+            await install_tenant_event_publisher(service_name=svc_name)
+
+        yield
+
+        await shutdown_tenant_event_publisher()
+        if engine is not None:
+            await engine.dispose()
+
+    app = FastAPI(
+        lifespan=lifespan,
+        title="Panopticon payments",
+        description=(
+            "Open product: POST /api/v1/payments/v0/intent quotes a USDC "
+            "pay-to; POST /api/v1/payments/v0/receipt verifies a mockable "
+            "transfer and records accessUntil. This is NOT Hypermesh Phase 1 "
+            "not core/payment-service (cash path stays). "
+            "Does not write Gun, mint SociACL, or invent a protocol token."
+        ),
+        version="0.1.0",
+    )
+
+    if payments_upstream is not None:
+        app.state.payments_upstream = payments_upstream
+    app.state.access_grants = access_grants if access_grants is not None else AccessGrantStore()
+
+    @app.exception_handler(UnauthorizedException)
+    async def _unauthorized(_: Request, ex: UnauthorizedException) -> JSONResponse:
+        return JSONResponse(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            content={"error": ex.message},
+        )
+
+    @app.exception_handler(ForbiddenException)
+    async def _forbidden(_: Request, ex: ForbiddenException) -> JSONResponse:
+        return JSONResponse(
+            status_code=status.HTTP_403_FORBIDDEN,
+            content={"error": ex.message},
+        )
+
+    def custom_openapi() -> dict:
+        if app.openapi_schema:
+            return app.openapi_schema
+        from fastapi.openapi.utils import get_openapi
+
+        schema = get_openapi(
+            title=app.title,
+            version=app.version,
+            description=app.description or "",
+            routes=app.routes,
+        )
+        schemes = schema.setdefault("components", {}).setdefault("securitySchemes", {})
+        schemes["BearerAuth"] = {
+            "type": "http",
+            "scheme": "bearer",
+            "bearerFormat": "exchange JWT",
+            "description": (
+                "Verified gateway-minted "
+                "API-key exchange JWT with purpose=service and matching tenant claim. "
+                "Not Keycloak-as-s3r.ch-login. Not SIWE-as-Panopticon-login. "
+                "Not a Hypermesh lease / hm_gw_ identity."
+            ),
+        }
+        app.openapi_schema = schema
+        return app.openapi_schema
+
+    app.openapi = custom_openapi
+
+    if enable_db_middleware:
+        app.add_middleware(PaymentsServiceDbMiddleware)
+    app.include_router(health_router, prefix="/api/v1")
+    app.include_router(version_router)
+    app.include_router(payments_router, prefix="/api/v1")
+    add_optional_service_cors(app, env_var="PAYMENTS_SERVICE_CORS_ORIGINS")
+    logger.info(
+        "Payments service: health + /api/v1/payments/v0/intent + "
+        "/api/v1/payments/v0/receipt + optional CORS"
+    )
+    from controlplane_api.metrics import install_http_metrics
+
+    install_http_metrics(app)
+    return app
+
+
+app = create_app()
