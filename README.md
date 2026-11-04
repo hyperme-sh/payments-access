@@ -34,6 +34,6 @@ Settings include `PAYMENTS_PAY_TO`, `PAYMENTS_ACCESS_TTL_SEC` (default 3600),
 and `PAYMENTS_QUOTE_TTL_SEC` (default 900). The default recipient is a mock
 placeholder; do not send funds to quote addresses from this implementation.
 
-The main-only hosted workflow uses pinned actions, read-only contents and exact
+The main-only shared-runner workflow uses pinned actions, read-only contents and exact
 repository credential headers. Actions remains disabled pending scoped
-`DEPENDENCY_READ_TOKEN` access and hosted-worker policy.
+`DEPENDENCY_READ_TOKEN` access and shared-runner qualification.
