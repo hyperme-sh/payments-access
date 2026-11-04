@@ -16,7 +16,7 @@ from payments_service.tenant import require_tenant_id
 PAYMENTS_AUTH_REQUIRED = "product API key required"
 PAYMENTS_PURPOSE_REQUIRED = "purpose service API key required"
 PAYMENTS_PURPOSE_SERVICE = "service"
-TENANT_CLAIM = "https://panopticon.dev/tenant_id"
+TENANT_CLAIM = "https://spanopticon.dev/tenant_id"
 
 DEVICE_SECRET_HEAD = "hm_dev_"
 GATEWAY_SECRET_HEAD = "hm_gw_"

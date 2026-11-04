@@ -13,7 +13,7 @@ from controlplane_identity.security.api_key_exchange_jwt import ISSUER
 async def test_verified_tenant_service_credential(http_client, tenant_a, app, endpoint, credential):
     now = int(time.time())
     claims = {'sub': 'apikey:test', 'iss': ISSUER, 'exp': now + 300,
-              'panopticon_auth': 'api_key', 'purpose': 'service', TENANT_CLAIM: str(tenant_a)}
+              'spanopticon_auth': 'api_key', 'purpose': 'service', TENANT_CLAIM: str(tenant_a)}
     secret = 'test-api-key-exchange-secret-min-32-chars!!'
     if credential == 'missing_tenant':
         claims.pop(TENANT_CLAIM)
