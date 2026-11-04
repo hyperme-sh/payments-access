@@ -80,7 +80,7 @@ def create_app(
 
     app = FastAPI(
         lifespan=lifespan,
-        title="(s)panopticon payments",
+        title="spanopticon payments",
         description=(
             "Open product: POST /api/v1/payments/v0/intent quotes a USDC "
             "pay-to; POST /api/v1/payments/v0/receipt verifies a mockable "
@@ -128,7 +128,7 @@ def create_app(
             "description": (
                 "Verified gateway-minted "
                 "API-key exchange JWT with purpose=service and matching tenant claim. "
-                "Not Keycloak-as-s3r.ch-login. Not SIWE-as-(s)panopticon-login. "
+                "Not Keycloak-as-s3r.ch-login. Not SIWE-as-spanopticon-login. "
                 "Not a Hypermesh lease / hm_gw_ identity."
             ),
         }
