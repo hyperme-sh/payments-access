@@ -23,7 +23,11 @@ jobs:
           output=$(mktemp -d "$RUNNER_TEMP/prepared-package.XXXXXX")
           export RELEASE_ARTIFACT_DIR="$output/dist"
           export PREPARATION_EVIDENCE_DIR="$output/evidence"
-          echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
+          else
+            trap 'rm -rf -- "$output"' EXIT
+          fi
           bash scripts/check-package.sh --fixtures
       - name: Retain tested preparation bytes
         if: github.event_name == 'workflow_dispatch'
@@ -34,11 +38,3 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           compression-level: 0
-      - name: Clean preparation output
-        if: always() && env.PREPARED_OUTPUT != ''
-        shell: bash
-        run: |
-          case "$PREPARED_OUTPUT" in
-            "$RUNNER_TEMP"/prepared-package.*) rm -rf -- "$PREPARED_OUTPUT" ;;
-            *) exit 1 ;;
-          esac
