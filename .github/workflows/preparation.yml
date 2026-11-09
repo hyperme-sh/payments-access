@@ -1,6 +1,7 @@
 name: Package preparation
 on:
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -25,6 +26,7 @@ jobs:
           echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
           bash scripts/check-package.sh --fixtures
       - name: Retain tested preparation bytes
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: prepared-dist
@@ -32,3 +34,11 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           compression-level: 0
+      - name: Clean preparation output
+        if: always() && env.PREPARED_OUTPUT != ''
+        shell: bash
+        run: |
+          case "$PREPARED_OUTPUT" in
+            "$RUNNER_TEMP"/prepared-package.*) rm -rf -- "$PREPARED_OUTPUT" ;;
+            *) exit 1 ;;
+          esac
