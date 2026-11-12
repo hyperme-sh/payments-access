@@ -35,6 +35,9 @@ class AccessAccounting:
         if (result.resource != resource or result.entitlement_id != reference
                 or result.allowed is not True):
             raise AccountingError('forbidden')
+        if (result.quantity is None or result.quantity.unit != quantity.unit
+                or result.quantity.amount < quantity.amount):
+            raise AccountingError('forbidden')
         if result.expires_at <= self.clock():
             raise AccountingError('expired')
         return result

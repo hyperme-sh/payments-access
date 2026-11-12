@@ -11,7 +11,7 @@ RESOURCE = 'listing:one'
 
 def backend():
     return AsyncMock(capabilities=AsyncMock(return_value=Capabilities(SCOPE, ('access',), ('entitlement',))),
-                     entitlement=AsyncMock(return_value=Entitlement(SCOPE, 'purchase-1', RESOURCE, True, 200)))
+                     entitlement=AsyncMock(return_value=Entitlement(SCOPE, 'purchase-1', RESOURCE, True, 200, Quantity(1,'access'))))
 
 
 @pytest.mark.asyncio
@@ -66,7 +66,7 @@ async def test_http_scope_is_authenticated_and_outage_is_sanitized(http_client, 
     scope = Scope(tenant_headers['X-Tenant-ID'], claims['sub'])
     owner = backend()
     owner.capabilities.return_value = Capabilities(scope, ('access',), ('entitlement',))
-    owner.entitlement.return_value = Entitlement(scope,'purchase-1',RESOURCE,True,2**40)
+    owner.entitlement.return_value = Entitlement(scope,'purchase-1',RESOURCE,True,2**40,Quantity(1,'access'))
     app.state.access_accounting = AccessAccounting(owner)
     body = {'resource':RESOURCE,'reference':'purchase-1','quantity':{'amount':1,'unit':'access'}}
     response = await http_client.post('/api/v1/payments/v0/access',headers=tenant_headers,json=body)
@@ -90,3 +90,16 @@ def test_access_wire_legacy_mapping_and_no_ambiguous_units():
         AccessRequest(**body, quantity={'amount':1,'unit':'tokens'})
     with pytest.raises(ValidationError):
         AccessRequest(resource=RESOURCE,reference='purchase-1')
+
+
+@pytest.mark.asyncio
+async def test_quantity_cannot_authorize_wrong_unit_excess_or_old_peer():
+    owner=backend()
+    owner.capabilities.return_value=Capabilities(SCOPE,('access','tokens'),('entitlement',))
+    client=AccessAccounting(owner,clock=lambda:100)
+    for quantity in (Quantity(2,'access'),Quantity(2**63-1,'tokens')):
+        with pytest.raises(AccountingError,match='forbidden'):
+            await client.check(SCOPE,RESOURCE,'purchase-1',quantity)
+    owner.entitlement.return_value=replace(owner.entitlement.return_value,quantity=None)
+    with pytest.raises(AccountingError,match='forbidden'):
+        await client.check(SCOPE,RESOURCE,'purchase-1',Quantity(1,'access'))

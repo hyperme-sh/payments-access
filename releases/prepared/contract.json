@@ -3,7 +3,7 @@
   "entry_points": null,
   "packaged_file_sha256": {
     "payments_service/__init__.py": "9c52d4100ede5d87afbe1068e4d88900a8f27c96b608f0455ccf68b5f62569a6",
-    "payments_service/accounting.py": "7dd16a304912501f80da84ff5c47d8595ce35aab8c538fecce79ae1c210ccc17",
+    "payments_service/accounting.py": "6dbd74151fde15b06ac918c95315de801780d7c1b29d1f874f156db2f6d01427",
     "payments_service/app.py": "357851bf852ec0faac615217347dac761f5129a72fb67fe0abeb1460cb7dda64",
     "payments_service/auth.py": "ba2ea8fa23b9b27945f2f54f3d37bba77a413bf611fa05f0d0c28de85706af5c",
     "payments_service/domain/__init__.py": "07ebd000a0b1ad9d46891fae77c9118260d20936b3dab63a0e4b53a645e0ec44",
@@ -21,7 +21,7 @@
   },
   "provides_extra": [],
   "requires_dist": [
-    "controlplane-accounting @ git+https://github.com/hyperme-sh/controlplane-billing.git@eca63b0d3621430c661b7187a616b0ee2be8f3e2#subdirectory=packages/controlplane-accounting",
+    "controlplane-accounting @ git+https://github.com/hyperme-sh/controlplane-billing.git@5ea0460ef0ee672f35660f74a12db56cdf11d418#subdirectory=packages/controlplane-accounting",
     "controlplane-api @ git+https://github.com/hyperme-sh/controlplane-api.git@82fc8c2ca21531f1a3f7a695257b3465c4a347da",
     "controlplane-core @ git+https://github.com/hyperme-sh/controlplane-core.git@c46bf282a8f1a605cfb8acb9beafb474c0b1b0c8",
     "controlplane-db @ git+https://github.com/hyperme-sh/controlplane-db.git@95ef61433374274f4a4fc287e15982be6357e1cc",

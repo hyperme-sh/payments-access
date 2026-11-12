@@ -111,7 +111,8 @@ approval prerequisite is introduced by this correction.
 reference; request bodies cannot select a different identity. Every request
 rechecks the current entitlement, including repeated requests after revocation.
 This endpoint is read-only and does not charge or create persistent grants.
-Quantity declares the client's unit requirement, not proof of payment or a price.
+Quantity is checked against the current entitlement's amount and unit; older peers
+that omit quantity are refused. It is not a client-supplied price.
 
 Select `PAYMENTS_ACCOUNTING_BACKEND=internal|none|http` explicitly. The default
 `disabled` rejects accounting access and preserves the existing empty mock path.
