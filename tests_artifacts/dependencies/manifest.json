@@ -98,6 +98,21 @@
       "source_archive_sha256": "24dbc5d1e93171afff50196afb69dcb2a32f675f9d95b4343d0efd4f0d50ee60",
       "source_tree": "d5fcfbeee33a3fb9e278fc3dc71113e541b6672f",
       "build_command": "uv build --wheel <exact clean pinned git archive>"
+    },
+    {
+      "declared_git_requirements": [],
+      "distribution": "controlplane-accounting",
+      "version": "0.6.0",
+      "dependency_revision": "eca63b0d3621430c661b7187a616b0ee2be8f3e2",
+      "artifact_revision": "eca63b0d3621430c661b7187a616b0ee2be8f3e2",
+      "wheel": "controlplane_accounting-0.6.0-py3-none-any.whl",
+      "sha256": "67e0e2e85cd39d7244c21d376383c42abba1b84232cd5c78a0de6ae85d908655",
+      "source_url": "https://github.com/hyperme-sh/controlplane-billing/tree/eca63b0d3621430c661b7187a616b0ee2be8f3e2/packages/controlplane-accounting",
+      "source_archive_sha256": "95e55550fda905be372ba5a90d6b06e1e9092e9dd1ebfaaa51a41746507f57c4",
+      "source_tree": "3d3a625557891a35ed2b9174a080a3663bb36050",
+      "build_command": "uv build --wheel --no-sources <exact clean pinned git archive>",
+      "delivery": "local_build_from_exact_clean_git_revision",
+      "qualification": "Exact-source development fixture; no publication claimed"
     }
   ]
 }

@@ -103,3 +103,26 @@ publisher independently verifies a real immutable stable baseline and refuses
 qualification snapshots, even if a caller job reports success. Existing valid
 stable records are retained; no release, version change, deployment or human
 approval prerequisite is introduced by this correction.
+
+## Neutral accounting access
+
+`POST /api/v1/payments/v0/access` accepts `resource`, `reference`, and
+`quantity: {amount, unit}`. The authenticated exchange subject and tenant own the
+reference; request bodies cannot select a different identity. Every request
+rechecks the current entitlement, including repeated requests after revocation.
+This endpoint is read-only and does not charge or create persistent grants.
+Quantity declares the client's unit requirement, not proof of payment or a price.
+
+Select `PAYMENTS_ACCOUNTING_BACKEND=internal|none|http` explicitly. The default
+`disabled` rejects accounting access and preserves the existing empty mock path.
+Internal/none use an operator-provisioned `ACCOUNTING_DATABASE_URL`; HTTP uses
+`ACCOUNTING_URL` and `ACCOUNTING_TOKEN`. No fallback occurs on backend failure.
+`PAYMENTS_ACCOUNTING_UNITS` lists compatible units (default
+`access,tokens,milliseconds`). None is an isolated lab backend, not authorization
+bypass. Backend schema and quota provisioning belong to Infra.
+
+For legacy input, the new endpoint alternatively accepts explicit `asset: USDC`
+and `amount`, mapping exactly to integer `micro-USDC` (six decimals). This must
+be advertised by the configured backend. Mixing that form with `quantity` is
+rejected. Existing legacy endpoints retain their behavior; no live provider or
+chain adapter is added. Neutral access emits no payment or grant events.

@@ -173,3 +173,29 @@ async def verify_receipt(request: Request, body: ReceiptRequest) -> ReceiptRespo
         access_until=observation.access_until,
         upstream=observation.upstream,
     )
+
+
+from controlplane_accounting import AccountingError, Quantity, Scope
+from payments_service.domain.models import AccessRequest, AccessResponse
+
+
+@router.post('/v0/access', response_model=AccessResponse,
+             openapi_extra={'security': _PAYMENTS_SECURITY})
+async def check_access(request: Request, body: AccessRequest) -> AccessResponse:
+    tenant = require_tenant_id(request)
+    grant = require_service_grant(request)
+    # No anonymous fallback subject is permitted for accounting references.
+    if not grant.subject or grant.subject == 'service':
+        raise HTTPException(status_code=401, detail='accounting subject required')
+    accounting = getattr(request.app.state, 'access_accounting', None)
+    if accounting is None:
+        raise HTTPException(status_code=503, detail='accounting unavailable')
+    try:
+        result = await accounting.check(Scope(str(tenant), grant.subject), body.resource,
+            body.reference, Quantity(body.quantity.amount, body.quantity.unit))
+    except AccountingError as exc:
+        raise HTTPException(status_code=exc.status_code, detail=exc.code) from None
+    except Exception:
+        raise HTTPException(status_code=503, detail='accounting unavailable') from None
+    return AccessResponse(allowed=True, resource=result.resource,
+        reference=result.entitlement_id, expires_at=result.expires_at)
