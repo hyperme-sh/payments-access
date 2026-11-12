@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 Asset = Literal["USDC"]
 IntentStatus = Literal["quoted", "unavailable", "error"]
@@ -100,3 +100,39 @@ class ReceiptResponse(BaseModel):
         serialization_alias="accessUntil",
     )
     upstream: str
+
+
+class AccessQuantity(BaseModel):
+    model_config = ConfigDict(extra='forbid', strict=True)
+    amount: int = Field(gt=0, le=2**63-1)
+    unit: str = Field(pattern=r'^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}$')
+
+
+class AccessRequest(BaseModel):
+    """A scoped accounting reference, not client-asserted authorization."""
+    model_config = ConfigDict(extra='forbid')
+    resource: str = Field(pattern=r'^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}$')
+    reference: str = Field(pattern=r'^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}$')
+    quantity: AccessQuantity | None = None
+    asset: Literal['USDC'] | None = None
+    amount: str | None = Field(default=None, max_length=32)
+
+    @model_validator(mode='after')
+    def normalize_quantity(self):
+        if self.quantity is not None:
+            if self.asset is not None or self.amount is not None:
+                raise ValueError('quantity and legacy asset/amount are mutually exclusive')
+        elif self.asset is not None and self.amount is not None:
+            from payments_service.accounting import legacy_quantity
+            result = legacy_quantity(self.asset, self.amount)
+            self.quantity = AccessQuantity(amount=result.amount, unit=result.unit)
+        else:
+            raise ValueError('quantity or explicit legacy asset/amount required')
+        return self
+
+
+class AccessResponse(BaseModel):
+    allowed: bool
+    resource: str
+    reference: str
+    expires_at: int

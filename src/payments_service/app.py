@@ -24,6 +24,7 @@ from payments_service.domain.grants import AccessGrantStore
 from payments_service.interfaces.api.routes import router as payments_router
 from payments_service.middleware import PaymentsServiceDbMiddleware
 from payments_service.upstream import PaymentsUpstream
+from payments_service.accounting import AccessAccounting, configured_access
 
 logger = get_logger(__name__)
 
@@ -35,6 +36,7 @@ def create_app(
     service_name: str | None = None,
     payments_upstream: PaymentsUpstream | None = None,
     access_grants: AccessGrantStore | None = None,
+    access_accounting: AccessAccounting | None = None,
 ) -> FastAPI:
     svc_name = service_name or settings.service_name
 
@@ -72,11 +74,17 @@ def create_app(
         else:
             await install_tenant_event_publisher(service_name=svc_name)
 
-        yield
-
-        await shutdown_tenant_event_publisher()
-        if engine is not None:
-            await engine.dispose()
+        app.state.access_accounting = access_accounting or configured_access()
+        try:
+            yield
+        finally:
+            try:
+                if app.state.access_accounting is not None:
+                    await app.state.access_accounting.aclose()
+            finally:
+                await shutdown_tenant_event_publisher()
+                if engine is not None:
+                    await engine.dispose()
 
     app = FastAPI(
         lifespan=lifespan,
