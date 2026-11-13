@@ -66,6 +66,14 @@ uv run --frozen "${run_options[@]}" python scripts/verify_wheel.py "$scratch/reb
 uv pip install --no-config --python "$scratch/venv/bin/python" --no-deps --reinstall "$scratch"/rebuilt/*.whl
 (cd "$scratch" && "$scratch/venv/bin/python" -I -m pytest -c /dev/null -o asyncio_mode=auto -o asyncio_default_fixture_loop_scope=function tests)
 
+# Qualify the clean source tree with the same installed unit/contract consumers.
+python3 scripts/prepare_snapshot.py "$scratch/snapshot"
+uv build "$scratch/snapshot" --out-dir "$scratch/snapshot-dist"
+python3 scripts/prepare_snapshot.py "$scratch/snapshot" --verify-dist "$scratch/snapshot-dist"
+uv run --frozen "${run_options[@]}" python scripts/verify_wheel.py "$scratch/snapshot-dist"
+uv pip install --no-config --python "$scratch/venv/bin/python" --no-deps --reinstall "$scratch"/snapshot-dist/*.whl
+(cd "$scratch" && "$scratch/venv/bin/python" -I -m pytest -c /dev/null -o asyncio_mode=auto -o asyncio_default_fixture_loop_scope=function tests)
+
 # Bind the declared candidate to the bytes exercised by every consumer.
 python3 scripts/export_release_contract.py "$scratch"/dist/*.whl --output "$scratch/contract"
 python3 scripts/verify_release_candidate.py releases/prepared/release.json "$scratch/contract/contract.json" "$scratch/contract/evidence.json" payments-access
@@ -78,8 +86,14 @@ cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
 if [[ -n "${RELEASE_ARTIFACT_DIR:-}" ]]; then
   mkdir -p "$RELEASE_ARTIFACT_DIR"
   cp "$scratch/dist"/* "$RELEASE_ARTIFACT_DIR/"
+
 fi
 
 if [[ -n "${PREPARATION_EVIDENCE_DIR:-}" ]]; then
   python3 scripts/export_release_contract.py "$scratch"/dist/*.whl --output "$PREPARATION_EVIDENCE_DIR"
+fi
+
+if [[ -n "${PREPARED_SNAPSHOT_DIR:-}" ]]; then
+  mkdir -p "$PREPARED_SNAPSHOT_DIR"
+  cp "$scratch/snapshot-dist"/* "$PREPARED_SNAPSHOT_DIR/"
 fi

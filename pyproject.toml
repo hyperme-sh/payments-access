@@ -32,7 +32,7 @@ dev = [
 packages = ["src/payments_service"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/releases/prepared", "/releases/qualification", "/tests_artifacts", "/tests_tools", "/src", "/nightly", "/tests", "/scripts", "/edge-routes.json", "/pyproject.toml", "/uv.lock", "/README.md"]
+include = ["/distribution", "/releases/prepared", "/releases/qualification", "/tests_artifacts", "/tests_tools", "/src", "/nightly", "/tests", "/scripts", "/edge-routes.json", "/pyproject.toml", "/uv.lock", "/README.md"]
 
 [tool.hatch.metadata]
 allow-direct-references = true

@@ -409,4 +409,6 @@ async def test_openapi_includes_hops(http_client):
     assert "ApiKeyAuth" not in schemes
     assert schemes["BearerAuth"]["bearerFormat"] == "exchange JWT"
     assert "Stripe" not in spec["info"]["description"] or "NOT" in spec["info"]["description"]
-    assert "core/payment-service" in spec["info"]["description"]
+    assert "No live fund transfer is supported" in spec["info"]["description"]
+    assert "core/payment-service" not in spec["info"]["description"]
+    assert spec["info"]["title"] == "Payments access"
