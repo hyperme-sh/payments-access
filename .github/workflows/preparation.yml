@@ -26,23 +26,6 @@ jobs:
           echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
           export PREPARED_SNAPSHOT_DIR="$output/snapshot"
           bash scripts/check-package.sh --fixtures
-      - name: Retain tested preparation bytes
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: prepared-dist
-          path: ${{ env.PREPARED_OUTPUT }}/*
-          if-no-files-found: error
-          retention-days: 30
-          compression-level: 0
-      - name: Retain unpublished neutral snapshot
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: neutral-snapshot
-          path: ${{ env.PREPARED_OUTPUT }}/snapshot/*
-          if-no-files-found: error
-          retention-days: 30
-          compression-level: 0
       - name: Remove owned preparation directory
         if: always()
         shell: bash
