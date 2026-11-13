@@ -5,11 +5,11 @@
     "payments-access": {
       "version": "0.1.0",
       "contract": "contract.json",
-      "contract_sha256": "b9bb5ef793ce30bf939d5cd6253e4dce0ce89662d7d808bc91b530a07edf0f49",
+      "contract_sha256": "1956f3d791289749bbc1510fd62833bed383a473ee97f9e08fe3296374a24890",
       "artifact": {
         "kind": "package",
-        "uri": "urn:sha256:0a5e079856aaef1c277001d8acd7c110726d5b8c0b8b502e904178679bc86330",
-        "sha256": "0a5e079856aaef1c277001d8acd7c110726d5b8c0b8b502e904178679bc86330"
+        "uri": "urn:sha256:23f090abe8017f11a8dbb688ab7b916faef733ae2982b83f4bad57805dd7ce38",
+        "sha256": "23f090abe8017f11a8dbb688ab7b916faef733ae2982b83f4bad57805dd7ce38"
       }
     }
   }

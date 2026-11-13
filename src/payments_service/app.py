@@ -88,13 +88,12 @@ def create_app(
 
     app = FastAPI(
         lifespan=lifespan,
-        title="spanopticon payments",
+        title="Payments access",
         description=(
             "Open product: POST /api/v1/payments/v0/intent quotes a USDC "
             "pay-to; POST /api/v1/payments/v0/receipt verifies a mockable "
-            "transfer and records accessUntil. This is NOT Hypermesh Phase 1 "
-            "not core/payment-service (cash path stays). "
-            "Does not write Gun, mint SociACL, or invent a protocol token."
+            "transfer and records accessUntil. Neutral accounting access checks "
+            "the authenticated tenant and subject. No live fund transfer is supported."
         ),
         version="0.1.0",
     )
@@ -136,8 +135,7 @@ def create_app(
             "description": (
                 "Verified gateway-minted "
                 "API-key exchange JWT with purpose=service and matching tenant claim. "
-                "Not Keycloak-as-s3r.ch-login. Not SIWE-as-spanopticon-login. "
-                "Not a Hypermesh lease / hm_gw_ identity."
+                "Raw API keys, browser sessions and lease credentials are not accepted."
             ),
         }
         app.openapi_schema = schema

@@ -23,11 +23,8 @@ jobs:
           output=$(mktemp -d "$RUNNER_TEMP/prepared-package.XXXXXX")
           export RELEASE_ARTIFACT_DIR="$output/dist"
           export PREPARATION_EVIDENCE_DIR="$output/evidence"
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
-            echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
-          else
-            trap 'rm -rf -- "$output"' EXIT
-          fi
+          echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
+          export PREPARED_SNAPSHOT_DIR="$output/snapshot"
           bash scripts/check-package.sh --fixtures
       - name: Retain tested preparation bytes
         if: github.event_name == 'workflow_dispatch'
@@ -38,3 +35,18 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           compression-level: 0
+      - name: Retain unpublished neutral snapshot
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: neutral-snapshot
+          path: ${{ env.PREPARED_OUTPUT }}/snapshot/*
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+      - name: Remove owned preparation directory
+        if: always()
+        shell: bash
+        run: |
+          if [[ -n "${PREPARED_OUTPUT:-}" ]]; then
+            rm -rf -- "$PREPARED_OUTPUT"
+          fi

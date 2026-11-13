@@ -127,3 +127,19 @@ and `amount`, mapping exactly to integer `micro-USDC` (six decimals). This must
 be advertised by the configured backend. Mixing that form with `quantity` is
 rejected. Existing legacy endpoints retain their behavior; no live provider or
 chain adapter is added. Neutral access emits no payment or grant events.
+
+## Unpublished neutral snapshot
+
+`python scripts/prepare_snapshot.py OUTPUT` prepares an allowlisted source tree
+without private fixture wheels, deployment files, release records or hosted
+provider modules. It retains neutral contributor guidance and exact dependency
+pins. The package harness builds this tree and runs the existing installed unit
+and contract consumers against its wheel. The same harness is used by the
+registered `payments-access-installed` nightly adapter; accounting coverage
+continues in its existing adapter.
+
+The snapshot's `distribution.json` inventories dependencies and unresolved license
+and notice decisions. No owner license is recorded and private dependencies still
+require authorized access. Redistribution and anonymous installation are not
+established. A bounded credential-pattern scan runs over every prepared file;
+this preparation changes no visibility, history, version or publication policy.
