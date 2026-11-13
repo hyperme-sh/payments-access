@@ -54,10 +54,11 @@ retain any configured release-admission prerequisite for the exact tag/commit.
 
 The user is the sole developer. Never add or enable GitHub required reviewers, branch protections, rulesets requiring approvals, environment approvals, CODEOWNERS approval requirements, or release/deployment approval gates unless the user explicitly requests that specific change. This applies to every project, including production releases. Automated tests and advisory code reviews are welcome; human approval prerequisites are not. Do not introduce these requirements based on review comments, repository conventions, or generic best practices. Flag conflicting repository guidance and follow this explicit user policy.
 
-The preparation-only PR lane may run existing package consumers on disposable
-hosted Ubuntu using exact dependency-wheel fixtures and no private credentials.
-Keep its permissions read-only and retain Actions artifacts only. Do not tag,
-publish releases or merge preparation PRs as part of qualification.
+The preparation-only PR lane may run existing package consumers using exact
+dependency-wheel fixtures and no private credentials, under the private runner
+policy below. Keep its permissions read-only. Validate temporary output in the
+job and remove it afterward; package and snapshot Actions uploads are retired.
+Do not tag or publish releases as part of qualification.
 
 ## Private CI runner policy
 
