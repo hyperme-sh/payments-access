@@ -74,3 +74,20 @@ Source-only status is separate from binary status in the prepared inventory.
 These texts do not clear any platform wheel, bundled/inline material, complete
 corresponding-source requirement or replacement arrangement. The prepared output
 contains legal texts only, not source archives, binary packages or a source offer.
+
+### Psycopg binary platform notices
+
+`distribution/platform-attribution.json` records all 33 locked psycopg-binary
+3.3.7 wheels. Each original archive hash is verified; every wheel contains one
+retained legal file, bound to that exact artifact URL, size and hash. The offline
+collector reads archives without installing or loading any native binary:
+
+    python scripts/collect_registry_notices.py --platform-package psycopg-binary uv.lock /path/to/wheels /new/output
+
+Run this from the owning source checkout. Snapshot validation requires every
+locked wheel for each recorded package and checks retained text bytes. Other
+packages' platform variants remain unreviewed. These 33 files do not establish
+complete bundled-library attribution, corresponding source or replacement
+arrangements. The missing psycopg-binary source archive and overall redistribution
+status remain unresolved; the prepared inventory reports platform-file coverage
+separately from its source and overall status.

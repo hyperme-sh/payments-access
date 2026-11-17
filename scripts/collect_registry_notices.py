@@ -73,13 +73,51 @@ def collect(lock: dict, wheel_directory, output) -> dict:
     return report
 
 
+def collect_platform(lock: dict, package_name: str, wheel_directory, output) -> dict:
+    import json
+    from pathlib import Path
+    output = Path(output)
+    if output.exists():
+        raise ValueError("output must not exist")
+    matches = [p for p in lock["package"] if p["name"] == package_name and "registry" in p.get("source", {})]
+    if len(matches) != 1 or not matches[0].get("wheels"):
+        raise ValueError("exact registry package with wheels required")
+    package = matches[0]
+    artifacts, files = [], {}
+    for artifact in package["wheels"]:
+        filename = artifact["url"].rsplit("/", 1)[-1]
+        texts = inspect_wheel(artifact, (Path(wheel_directory) / filename).read_bytes())
+        row = {"artifact": artifact, "texts": []}
+        for member, content in sorted(texts.items()):
+            target = PurePosixPath("distribution/platform-licenses") / package_name / filename.removesuffix(".whl") / member
+            if target.is_absolute() or ".." in target.parts or "\\" in str(target):
+                raise ValueError("unsafe package path")
+            files[str(target)] = content
+            row["texts"].append({"source_path": member, "retained": str(target), "sha256": hashlib.sha256(content).hexdigest()})
+        artifacts.append(row)
+    report = {"schema_version": 1, "publication_allowed": False,
+              "scope": "All locked wheels for the selected package only. Original legal files retained; native source/replacement and complete bundled/inline attribution remain unreviewed. No build or deployment qualification.",
+              "dependencies": [{"name": package_name, "version": package["version"], "source": package["source"], "artifacts": artifacts}]}
+    files["distribution/platform-attribution.json"] = (json.dumps(report, indent=2) + "\n").encode()
+    for name, content in files.items():
+        target = output / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(content)
+    return report
+
+
 if __name__ == "__main__":
     import argparse
     import tomllib
     from pathlib import Path
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--platform-package")
     parser.add_argument("lock", type=Path)
     parser.add_argument("wheels", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    collect(tomllib.loads(args.lock.read_text()), args.wheels, args.output)
+    lock = tomllib.loads(args.lock.read_text())
+    if args.platform_package:
+        collect_platform(lock, args.platform_package, args.wheels, args.output)
+    else:
+        collect(lock, args.wheels, args.output)
