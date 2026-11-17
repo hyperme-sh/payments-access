@@ -43,7 +43,9 @@ The other 33 packages and all platform-specific artifacts remain unreviewed.
 Inline copyright and bundled/transitive obligations are not cleared by this scan.
 Psycopg's LGPL text alone does not satisfy source/replacement obligations.
 
-The offline collector reads existing archives without installation or execution:
+From the owning repository checkout, the offline collector reads existing
+archives without installation or execution (the collector itself is not bundled
+in the prepared source snapshot):
 
     python scripts/collect_registry_notices.py uv.lock /path/to/wheels /new/output
 
