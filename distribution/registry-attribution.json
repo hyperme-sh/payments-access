@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_allowed": false,
+  "scope": "Two direct pure-Python registry wheels only; psycopg-binary platform artifacts and all other registry dependencies remain unreviewed. Retained texts do not establish redistribution clearance.",
+  "dependencies": [
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl",
+        "hash": "sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+        "size": 73517,
+        "upload-time": "2024-12-06T15:37:21.509Z"
+      },
+      "texts": [
+        {
+          "source_path": "httpx-0.28.1.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/httpx/httpx-0.28.1.dist-info/licenses/LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.7",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b0/2a/2e05cc01b2817b8baff419823774bb928efd0a36de12da78f19482cfa329/psycopg-3.3.7-py3-none-any.whl",
+        "hash": "sha256:d592e88a077e01ff57f22d59f16e828b92f2b2d9f439b6679d582b48d74cf306",
+        "size": 216207,
+        "upload-time": "2026-11-03T03:51:21.09Z"
+      },
+      "texts": [
+        {
+          "source_path": "psycopg-3.3.7.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/psycopg/psycopg-3.3.7.dist-info/licenses/LICENSE.txt",
+          "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    }
+  ]
+}

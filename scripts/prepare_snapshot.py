@@ -53,6 +53,40 @@ def dependency_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
     return {r["name"]: r for r in rows}, files
 
 
+def registry_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/registry-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid registry attribution boundary")
+    expected = {p["name"]: p for p in lock["package"] if "registry" in p.get("source", {})}
+    rows, files = {}, {manifest_path: raw}
+    for row in report["dependencies"]:
+        name = row["name"]
+        if name in rows or name not in expected:
+            raise ValueError("duplicate or unknown registry attribution")
+        item = expected[name]
+        if row["version"] != item["version"] or row["source"] != item["source"] or row["artifact"] not in item.get("wheels", []):
+            raise ValueError("registry artifact differs from lock")
+        if not row["texts"]:
+            raise ValueError("registry attribution has no legal text")
+        for text in row["texts"]:
+            relative = Path(text["retained"])
+            target = root / relative
+            boundary = (root / "distribution/registry-licenses" / name).resolve()
+            if relative.is_absolute() or ".." in relative.parts or target.is_symlink() or not target.resolve().is_relative_to(boundary):
+                raise ValueError("registry legal path escapes boundary")
+            source_path = Path(text["source_path"])
+            if source_path.is_absolute() or ".." in source_path.parts or relative != Path("distribution/registry-licenses") / name / source_path:
+                raise ValueError("registry source path differs")
+            data = target.read_bytes()
+            if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                raise ValueError("registry legal text differs")
+            files[relative.as_posix()] = data
+        rows[name] = row
+    return rows, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -88,6 +122,9 @@ def prepare(root: Path, output: Path) -> dict:
             raise ValueError("owner legal text is empty")
     attribution, attribution_files = dependency_attribution(root, lock)
     files.update(attribution_files)
+    registry, registry_files = registry_attribution(root, lock)
+    files.update(registry_files)
+    attribution.update(registry)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
