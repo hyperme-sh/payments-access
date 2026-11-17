@@ -5,6 +5,8 @@ build-backend = "hatchling.build"
 [project]
 name = "payments-service"
 version = "0.1.0"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.13"
 description = "Mock receipt and intent protocol for paid content access"
 dependencies = [
@@ -32,7 +34,7 @@ dev = [
 packages = ["src/payments_service"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/distribution", "/releases/prepared", "/releases/qualification", "/tests_artifacts", "/tests_tools", "/src", "/nightly", "/tests", "/scripts", "/edge-routes.json", "/pyproject.toml", "/uv.lock", "/README.md"]
+include = ["/LICENSE", "/NOTICE", "/distribution", "/releases/prepared", "/releases/qualification", "/tests_artifacts", "/tests_tools", "/src", "/nightly", "/tests", "/scripts", "/edge-routes.json", "/pyproject.toml", "/uv.lock", "/README.md"]
 
 [tool.hatch.metadata]
 allow-direct-references = true

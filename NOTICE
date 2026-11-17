@@ -1,0 +1,10 @@
+Payments Access
+Copyright 2026 Fyber Labs
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Third-party dependencies retain their own license and attribution requirements.
+This notice covers this repository's owner code only; it does not relicense
+controlplane dependencies, bundle them, or clear their redistribution. The
+prepared distribution.json inventories exact dependency versions and sources;
+dependency notice review remains incomplete under FyberLabs/infra#993.

@@ -18,7 +18,4 @@ Installation requires authorized dependency access; anonymous installation has
 not been established. No private dependency wheels are bundled.
 
 `distribution.json` lists the locked dependency graph, declared requirements and
-unresolved distribution decisions. No root license has been granted in this
-repository. Redistribution is blocked pending the owner's license choice and
-review of every dependency's license and required notices. This preparation does
-not change licenses, repository visibility, history, tags or release authority.
+unresolved distribution decisions. Owner code is licensed under Apache-2.0; LICENSE and NOTICE are retained in source and built distributions. Dependency redistribution remains blocked pending review of every dependency's license and required notices. This preparation does not change repository visibility, history, tags or release authority.
