@@ -66,10 +66,12 @@ def registry_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
         if name in rows or name not in expected:
             raise ValueError("duplicate or unknown registry attribution")
         item = expected[name]
-        if row["version"] != item["version"] or row["source"] != item["source"] or row["artifact"] not in item.get("wheels", []):
+        if row["version"] != item["version"] or row["source"] != item["source"] or row["artifact"] not in item.get("wheels", []) or not row["artifact"]["url"].endswith("-none-any.whl"):
             raise ValueError("registry artifact differs from lock")
-        if not row["texts"]:
-            raise ValueError("registry attribution has no legal text")
+        status = ("selected locked wheel legal texts retained; bundled and transitive obligations unreviewed" if row["texts"] else
+                  "selected locked wheel has no legal text; redistribution unresolved")
+        if row["status"] != status:
+            raise ValueError("registry attribution status differs")
         for text in row["texts"]:
             relative = Path(text["retained"])
             target = root / relative
@@ -84,6 +86,9 @@ def registry_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
                 raise ValueError("registry legal text differs")
             files[relative.as_posix()] = data
         rows[name] = row
+    universal = {name for name, item in expected.items() if any(w["url"].endswith("-none-any.whl") for w in item.get("wheels", []))}
+    if set(rows) != universal:
+        raise ValueError("registry universal coverage differs from lock")
     return rows, files
 
 

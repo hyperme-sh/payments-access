@@ -1,8 +1,1125 @@
 {
   "schema_version": 1,
   "publication_allowed": false,
-  "scope": "Two direct pure-Python registry wheels only; psycopg-binary platform artifacts and all other registry dependencies remain unreviewed. Retained texts do not establish redistribution clearance.",
+  "scope": "All locked universal wheels only; platform-specific artifacts, inline copyright and bundled/transitive obligations remain unreviewed. Retained texts do not establish redistribution clearance.",
   "dependencies": [
+    {
+      "name": "agent-detector",
+      "version": "2.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/72/15/504337e302d070bd2ff2f39418bb17d2ad73c662c403a4f37cb4e5c5b237/agent_detector-2.0.0-py3-none-any.whl",
+        "hash": "sha256:22c6a1c9c23894a12f55aea625f060b8d3330fba774de72d02d5442bb580417f",
+        "size": 9352,
+        "upload-time": "2026-09-02T14:19:50.971Z"
+      },
+      "texts": [
+        {
+          "source_path": "agent_detector-2.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/agent-detector/agent_detector-2.0.0.dist-info/licenses/LICENSE",
+          "sha256": "a4581222ec03661fc20353ae443435936a03d48764583c282f0e31419d3a43ee"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "aiofiles",
+      "version": "25.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/bc/8a/340a1555ae33d7354dbca4faa54948d76d89a27ceef032c8c3bc661d003e/aiofiles-25.1.0-py3-none-any.whl",
+        "hash": "sha256:abe311e527c862958650f9438e859c1fa7568a141b22abcd015e120e86a85695",
+        "size": 14668,
+        "upload-time": "2025-10-09T20:51:03.174Z"
+      },
+      "texts": [
+        {
+          "source_path": "aiofiles-25.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/aiofiles/aiofiles-25.1.0.dist-info/licenses/LICENSE",
+          "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+        },
+        {
+          "source_path": "aiofiles-25.1.0.dist-info/licenses/NOTICE",
+          "retained": "distribution/registry-licenses/aiofiles/aiofiles-25.1.0.dist-info/licenses/NOTICE",
+          "sha256": "104c58d1d450bd6474c09d8b64bc0182733a60ac3d8c253e334cde8294520ff1"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "aiosmtplib",
+      "version": "5.1.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9c/0a/b56ab8163d54960337fdca475d3dfd56c8badf6172e79cf2ad00d5335dc1/aiosmtplib-5.1.3-py3-none-any.whl",
+        "hash": "sha256:f7d76ce3d4995a65a178c1f11e1bd1607706b921d00cb768e7a2c7f7ef5517a8",
+        "size": 30116,
+        "upload-time": "2026-09-08T02:11:19.352Z"
+      },
+      "texts": [
+        {
+          "source_path": "aiosmtplib-5.1.3.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/aiosmtplib/aiosmtplib-5.1.3.dist-info/licenses/LICENSE.txt",
+          "sha256": "4096585cf0343b0713e8e7d6df73e90bb97797428b160f305e4c326f93c9b802"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "alembic",
+      "version": "1.20.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/11/3c/8740f5b4e1bd57333e4f84265b9b6363da4f7cf70f5622dd1e2fde7a0bd5/alembic-1.20.1-py3-none-any.whl",
+        "hash": "sha256:9970712cfb81ea26c8658d378aaa5b8f6ff9146e5bb111d70497c164016cf598",
+        "size": 270355,
+        "upload-time": "2026-10-22T03:24:37.667Z"
+      },
+      "texts": [
+        {
+          "source_path": "alembic-1.20.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/alembic/alembic-1.20.1.dist-info/licenses/LICENSE",
+          "sha256": "6e68d94a03a0e3e327ddf3e86d1ebedc14eece3922022618fc246a36296fd0cc"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "altair",
+      "version": "6.3.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ca/b9/10a8bb13a0462e0bc4e02c0b7b8237dc24ab590f5bb4be94bec5e8f1d532/altair-6.3.0-py3-none-any.whl",
+        "hash": "sha256:7defb6ca730676dfc99a299768e2769f51585fcb3dc960ea71aacc368929d65e",
+        "size": 797192,
+        "upload-time": "2026-09-15T06:38:01.791Z"
+      },
+      "texts": [
+        {
+          "source_path": "altair-6.3.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/altair/altair-6.3.0.dist-info/licenses/LICENSE",
+          "sha256": "648332da6631555f71f18305b96e9a2c409e73d73613b6c96587cdc0a449e054"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "amqp",
+      "version": "5.4.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e1/1d/2da3a059d2736e2ad8104762f93ad2145b6b0586aaa6be5290bab5d96c68/amqp-5.4.2-py3-none-any.whl",
+        "hash": "sha256:e6e756b15c89c86818b48a4947a424706238afbf67d457428d3269bc4590db9e",
+        "size": 51956,
+        "upload-time": "2026-11-02T10:34:16.66Z"
+      },
+      "texts": [
+        {
+          "source_path": "amqp-5.4.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/amqp/amqp-5.4.2.dist-info/licenses/LICENSE",
+          "sha256": "f5ef5f1282eae1931c74645f8719b6c69b3d6a2cf277bfda249a8270cd473af3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3e/30/e900b21425a860e195f32e37657aa1f7c7f2b1bfb26f03ca209b90933c06/annotated_doc-0.0.5-py3-none-any.whl",
+        "hash": "sha256:117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101",
+        "size": 5302,
+        "upload-time": "2026-07-28T13:50:57.239Z"
+      },
+      "texts": [
+        {
+          "source_path": "annotated_doc-0.0.5.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/annotated-doc/annotated_doc-0.0.5.dist-info/licenses/LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+        "hash": "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+        "size": 13427,
+        "upload-time": "2026-07-23T20:16:12.938Z"
+      },
+      "texts": [
+        {
+          "source_path": "annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+        "hash": "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+        "size": 134521,
+        "upload-time": "2026-11-01T11:20:05.59Z"
+      },
+      "texts": [
+        {
+          "source_path": "anyio-4.16.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/anyio/anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "asgi-lifespan",
+      "version": "2.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/2f/f5/c36551e93acba41a59939ae6a0fb77ddb3f2e8e8caa716410c65f7341f72/asgi_lifespan-2.1.0-py3-none-any.whl",
+        "hash": "sha256:ed840706680e28428c01e14afb3875d7d76d3206f3d5b2f2294e059b5c23804f",
+        "size": 10895,
+        "upload-time": "2023-03-28T17:35:47.772Z"
+      },
+      "texts": [
+        {
+          "source_path": "asgi_lifespan-2.1.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/asgi-lifespan/asgi_lifespan-2.1.0.dist-info/LICENSE",
+          "sha256": "cb5192c1942aa96164a70e86d25f9b1a67180daf4f0725a3c1ad9bc5563ea6e0"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl",
+        "hash": "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+        "size": 67548,
+        "upload-time": "2026-03-19T14:22:23.645Z"
+      },
+      "texts": [
+        {
+          "source_path": "attrs-26.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/attrs/attrs-26.1.0.dist-info/licenses/LICENSE",
+          "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "azure-core",
+      "version": "1.41.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/5b/db/325c6d7312d2200251c52323878281045aaffcb5586612296484e4280eaa/azure_core-1.41.0-py3-none-any.whl",
+        "hash": "sha256:522b4011e8180b1a3dcd2024396a4e7fe9ac37fb8597db47163d230b5efe892d",
+        "size": 220920,
+        "upload-time": "2026-05-07T23:30:56.357Z"
+      },
+      "texts": [
+        {
+          "source_path": "azure_core-1.41.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/azure-core/azure_core-1.41.0.dist-info/licenses/LICENSE",
+          "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "azure-storage-blob",
+      "version": "12.31.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/1a/93/b9f0dc477827887aef64012946bdba65e9aad67084ad38044661a72fe47d/azure_storage_blob-12.31.1-py3-none-any.whl",
+        "hash": "sha256:9e012d5f4ab658b7cb8a4581329d7a7aa2bf5f39b4d63baeefaae7f9e90fe6f0",
+        "size": 455904,
+        "upload-time": "2026-10-29T23:34:07.459Z"
+      },
+      "texts": [
+        {
+          "source_path": "azure_storage_blob-12.31.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/azure-storage-blob/azure_storage_blob-12.31.1.dist-info/licenses/LICENSE",
+          "sha256": "fd532481d828e13a0b13ccb598e02338a3617740675a862ee6bdc1541b68e93d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "billiard",
+      "version": "4.3.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/21/05/3d445479b3f7e4ae0901cdf2c45f561b436d1a5b8ed1c5c97e260152ae50/billiard-4.3.2-py3-none-any.whl",
+        "hash": "sha256:37735a7b4117aafa73532b3b493db4c02fb85c0e69d5f3447f113fd30ff27872",
+        "size": 90632,
+        "upload-time": "2026-11-02T09:12:43.707Z"
+      },
+      "texts": [
+        {
+          "source_path": "billiard-4.3.2.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/billiard/billiard-4.3.2.dist-info/licenses/LICENSE.txt",
+          "sha256": "6632e59acabdbbbec262837d44724a065318949f002efd0602d642711ae3a457"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "blinker",
+      "version": "1.9.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/10/cb/f2ad4230dc2eb1a74edf38f1a38b9b52277f75bef262d8908e60d957e13c/blinker-1.9.0-py3-none-any.whl",
+        "hash": "sha256:ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc",
+        "size": 8458,
+        "upload-time": "2024-11-08T17:25:46.184Z"
+      },
+      "texts": [
+        {
+          "source_path": "blinker-1.9.0.dist-info/LICENSE.txt",
+          "retained": "distribution/registry-licenses/blinker/blinker-1.9.0.dist-info/LICENSE.txt",
+          "sha256": "9eb73a1f38597a4aa17025d2ae1be3839624c795e985d4f0e9769ce29faca467"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "boto3",
+      "version": "1.43.123",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/96/b2/a7986c327f80aa6f1544f4cb8f2fa7da4e1fccd472379a21cad0508b8a0e/boto3-1.43.123-py3-none-any.whl",
+        "hash": "sha256:d18d66e1e13faa0c25d0b1b8c5ce946e29fb5fc0b6456b655a93a678ff4cc313",
+        "size": 140044,
+        "upload-time": "2026-10-30T19:18:47.734Z"
+      },
+      "texts": [
+        {
+          "source_path": "boto3-1.43.123.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/boto3/boto3-1.43.123.dist-info/LICENSE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "source_path": "boto3-1.43.123.dist-info/NOTICE",
+          "retained": "distribution/registry-licenses/boto3/boto3-1.43.123.dist-info/NOTICE",
+          "sha256": "04fb1e61484a7810f1ba09bb42bc01ca58c9af33927d7c5a21556e4c4d1c7fa4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "botocore",
+      "version": "1.43.123",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/db/96/4f2dffd304425c07160ab2c12cb13322d852fd956fe9d4386228c93f02ea/botocore-1.43.123-py3-none-any.whl",
+        "hash": "sha256:e30580f9c1282c321529238ff8ff75066096a2adbd0a293c8ae592c21d1733a3",
+        "size": 16185987,
+        "upload-time": "2026-10-30T19:18:39.794Z"
+      },
+      "texts": [
+        {
+          "source_path": "botocore-1.43.123.dist-info/LICENSE.txt",
+          "retained": "distribution/registry-licenses/botocore/botocore-1.43.123.dist-info/LICENSE.txt",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "source_path": "botocore-1.43.123.dist-info/NOTICE",
+          "retained": "distribution/registry-licenses/botocore/botocore-1.43.123.dist-info/NOTICE",
+          "sha256": "1d1c5a6f3d68cb11f4fad1afa86a7450d0286f15c176ef0ea048f255b46d95b0"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "celery",
+      "version": "5.6.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/cf/c9/6eccdda96e098f7ae843162db2d3c149c6931a24fda69fe4ab84d0027eb5/celery-5.6.3-py3-none-any.whl",
+        "hash": "sha256:0808f42f80909c4d5833202360ffafb2a4f83f4d8e23e1285d926610e9a7afa6",
+        "size": 451235,
+        "upload-time": "2026-03-26T12:14:49.491Z"
+      },
+      "texts": [
+        {
+          "source_path": "celery-5.6.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/celery/celery-5.6.3.dist-info/licenses/LICENSE",
+          "sha256": "c358cdf77f28bbab50d4a754e123118339c15230349e82bf66489cece3ac093a"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.23",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/32/d1/a3652fe2c19134d0d15922177821d863cbd7e842d53a21bbe7e8e3a1b5ac/certifi-2026.10.23-py3-none-any.whl",
+        "hash": "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1",
+        "size": 135082,
+        "upload-time": "2026-10-23T11:36:14.763Z"
+      },
+      "texts": [
+        {
+          "source_path": "certifi-2026.10.23.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/certifi/certifi-2026.10.23.dist-info/licenses/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fc/ad/d07d7862a62ffa6d79d68074d14823243dd235a77c45262acbf6adeb28bf/charset_normalizer-3.5.2-py3-none-any.whl",
+        "hash": "sha256:b6b751274acb69d77b3323d6b7dbaa3c7fdfc1eb829b7eb61d262f32e1af9685",
+        "size": 68872,
+        "upload-time": "2026-09-30T04:39:21.828Z"
+      },
+      "texts": [
+        {
+          "source_path": "charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/charset-normalizer/charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "click",
+      "version": "8.5.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl",
+        "hash": "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+        "size": 125251,
+        "upload-time": "2026-08-26T13:33:12.928Z"
+      },
+      "texts": [
+        {
+          "source_path": "click-8.5.0.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/click/click-8.5.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "click-didyoumean",
+      "version": "0.3.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/1b/5b/974430b5ffdb7a4f1941d13d83c64a0395114503cc357c6b9ae4ce5047ed/click_didyoumean-0.3.1-py3-none-any.whl",
+        "hash": "sha256:5c4bb6007cfea5f2fd6583a2fb6701a22a41eb98957e63d0fac41c10e7c3117c",
+        "size": 3631,
+        "upload-time": "2024-03-24T08:22:06.356Z"
+      },
+      "texts": [
+        {
+          "source_path": "click_didyoumean-0.3.1.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/click-didyoumean/click_didyoumean-0.3.1.dist-info/LICENSE",
+          "sha256": "efc74f255dd6fd4289363b1bfe71cd0ed70b2926c8258d6152204e6a89041c0a"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "click-plugins",
+      "version": "1.1.1.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3d/9a/2abecb28ae875e39c8cad711eb1186d8d14eab564705325e77e4e6ab9ae5/click_plugins-1.1.1.2-py2.py3-none-any.whl",
+        "hash": "sha256:008d65743833ffc1f5417bf0e78e8d2c23aab04d9745ba817bd3e71b0feb6aa6",
+        "size": 11051,
+        "upload-time": "2025-06-25T00:47:36.731Z"
+      },
+      "texts": [
+        {
+          "source_path": "click_plugins-1.1.1.2.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/click-plugins/click_plugins-1.1.1.2.dist-info/licenses/LICENSE.txt",
+          "sha256": "fa1986d06c7d3ba7763524604dbab39faf5b1a89c7812a8d5d932e7dd70036d2"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "click-repl",
+      "version": "0.4.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a4/f6/12dc0f2e0159c2b416818b7fedcda15b520043773364a81d7389809a5af5/click_repl-0.4.1-py3-none-any.whl",
+        "hash": "sha256:5cb10881d4c5ebaa8695eceb69911af3062ee78342812b713564b17aad333eb5",
+        "size": 14988,
+        "upload-time": "2026-10-05T06:01:55.611Z"
+      },
+      "texts": [
+        {
+          "source_path": "click_repl-0.4.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/click-repl/click_repl-0.4.1.dist-info/licenses/LICENSE",
+          "sha256": "c39a97224173e617907a62d7568484bd83e05a5a655ea942407dc35a321eb431"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+        "hash": "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+        "size": 25335,
+        "upload-time": "2022-10-25T02:36:20.889Z"
+      },
+      "texts": [
+        {
+          "source_path": "colorama-0.4.6.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/colorama/colorama-0.4.6.dist-info/licenses/LICENSE.txt",
+          "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "colorlog",
+      "version": "6.12.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d4/19/0b6647bf5e331521e55d2b63bfbdc210bd9cd605189273f03614a05f702d/colorlog-6.12.0-py3-none-any.whl",
+        "hash": "sha256:30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e",
+        "size": 12239,
+        "upload-time": "2026-07-23T13:40:39.562Z"
+      },
+      "texts": [
+        {
+          "source_path": "colorlog-6.12.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/colorlog/colorlog-6.12.0.dist-info/licenses/LICENSE",
+          "sha256": "b1d9082bc483623fd59fc7279b457f0e40d942a76426cde257239e04dfe4125a"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "coverage",
+      "version": "7.17.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/18/61/7ad3e5f92557c73044d3dfaf88cc65fb7b1ad589c744e8629af8e6370224/coverage-7.17.1-py3-none-any.whl",
+        "hash": "sha256:fda1023828e4a9f4a40ef06783e005f3630f805f839edc679c87f597f33e041f",
+        "size": 219074,
+        "upload-time": "2026-11-03T12:38:46.229Z"
+      },
+      "texts": [
+        {
+          "source_path": "coverage-7.17.1.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/coverage/coverage-7.17.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "source_path": "coverage-7.17.1.dist-info/licenses/NOTICE.txt",
+          "retained": "distribution/registry-licenses/coverage/coverage-7.17.1.dist-info/licenses/NOTICE.txt",
+          "sha256": "80e177ab397d5f332954693a52abc1b34b06c5792dd57297608b6d68a2f6af11"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "deprecation",
+      "version": "2.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/02/c3/253a89ee03fc9b9682f1541728eb66db7db22148cd94f89ab22528cd1e1b/deprecation-2.1.0-py2.py3-none-any.whl",
+        "hash": "sha256:a10811591210e1fb0e768a8c25517cabeabcba6f0bf96564f8ff45189f90b14a",
+        "size": 11178,
+        "upload-time": "2020-04-20T14:23:36.581Z"
+      },
+      "texts": [
+        {
+          "source_path": "deprecation-2.1.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/deprecation/deprecation-2.1.0.dist-info/LICENSE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "detect-installer",
+      "version": "0.2.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/61/fe/a245e1d579e7abf47208f7c1ce5684caa2cd956ede5ff646d66d0299d9e8/detect_installer-0.2.1-py3-none-any.whl",
+        "hash": "sha256:87e2ce7d05cb108b178f8e45bb80d3d88c0cb4b397983345c18ad6562e02e620",
+        "size": 5371,
+        "upload-time": "2026-09-02T14:14:38.106Z"
+      },
+      "texts": [
+        {
+          "source_path": "detect_installer-0.2.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/detect-installer/detect_installer-0.2.1.dist-info/licenses/LICENSE",
+          "sha256": "38ebe0649a2848f937a58df67602b9c56f7fe02ce4d2d6b296c3608a22bc3ca7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl",
+        "hash": "sha256:7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2",
+        "size": 20277,
+        "upload-time": "2023-12-24T09:54:30.421Z"
+      },
+      "texts": [
+        {
+          "source_path": "distro-1.9.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/distro/distro-1.9.0.dist-info/LICENSE",
+          "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.9.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/61/55/f90405bbbbd3dd8f788e92cec2d39964f5c09783f0570fc35f3bb3381485/dnspython-2.9.1-py3-none-any.whl",
+        "hash": "sha256:7c81caf8de1ed57b8cfc7e0ad4f528a0b8ceace473c7eb946df195dc9def751f",
+        "size": 360364,
+        "upload-time": "2026-10-29T18:05:10.206Z"
+      },
+      "texts": [
+        {
+          "source_path": "dnspython-2.9.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/dnspython/dnspython-2.9.1.dist-info/licenses/LICENSE",
+          "sha256": "c3ea3ff5654b329c19d3bc5f7481af623c3dded4a6145585499f843ad3d741cd"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "email-validator",
+      "version": "2.3.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/de/15/545e2b6cf2e3be84bc1ed85613edd75b8aea69807a71c26f4ca6a9258e82/email_validator-2.3.0-py3-none-any.whl",
+        "hash": "sha256:80f13f623413e6b197ae73bb10bf4eb0908faf509ad8362c5edeb0be7fd450b4",
+        "size": 35604,
+        "upload-time": "2025-08-26T13:09:05.858Z"
+      },
+      "texts": [
+        {
+          "source_path": "email_validator-2.3.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/email-validator/email_validator-2.3.0.dist-info/licenses/LICENSE",
+          "sha256": "672179752e109134a3fb2bdd0780b29fdb7a03974f0f586a13aead5129562d4c"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/c1/8b/5fe2cc11fee489817272089c4203e679c63b570a5aaeb18d852ae3cbba6a/et_xmlfile-2.0.0-py3-none-any.whl",
+        "hash": "sha256:7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+        "size": 18059,
+        "upload-time": "2024-10-25T17:25:39.051Z"
+      },
+      "texts": [
+        {
+          "source_path": "et_xmlfile-2.0.0.dist-info/LICENCE.python",
+          "retained": "distribution/registry-licenses/et-xmlfile/et_xmlfile-2.0.0.dist-info/LICENCE.python",
+          "sha256": "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2"
+        },
+        {
+          "source_path": "et_xmlfile-2.0.0.dist-info/LICENCE.rst",
+          "retained": "distribution/registry-licenses/et-xmlfile/et_xmlfile-2.0.0.dist-info/LICENCE.rst",
+          "sha256": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-abi",
+      "version": "6.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7d/ec/dd7efe731fb2b3bd22501b61af73d7f8c1076fbf0b4b81b1b283b0afca50/eth_abi-6.0.0-py3-none-any.whl",
+        "hash": "sha256:05ad63b50bd5448cfac0079b3cc5464de7464b4336a2496bf368d5808c7f9e9f",
+        "size": 53064,
+        "upload-time": "2026-08-22T22:37:31.062Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_abi-6.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-abi/eth_abi-6.0.0.dist-info/licenses/LICENSE",
+          "sha256": "3ffceb8556b43972befd7b80d1117777783030b5d1481927d9f5ab682e0214ba"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-account",
+      "version": "0.14.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d3/9d/1e28b566ec2da18fd3d8410731b551518333cdf66b7fbeb1ad87c64b8145/eth_account-0.14.0-py3-none-any.whl",
+        "hash": "sha256:efdcb57f32f133e9152510e44772a4bcfe519317dfd8f7e7c5ead8189f73a2b6",
+        "size": 586264,
+        "upload-time": "2026-08-23T01:42:05.106Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_account-0.14.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-account/eth_account-0.14.0.dist-info/licenses/LICENSE",
+          "sha256": "13d2884c02755253a17800472a7d6062a9b84a41a46babf1c6d40a1fde1f0537"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-hash",
+      "version": "0.8.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/87/87/b36792150ca0b28e4df683a34be15a61461ca0e349e5b5cf3ec8f694edb9/eth_hash-0.8.0-py3-none-any.whl",
+        "hash": "sha256:523718a51b369ab89866b929a5c93c52978cd866ea309192ad980dd8271f9fac",
+        "size": 7965,
+        "upload-time": "2026-03-25T16:36:54.205Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_hash-0.8.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-hash/eth_hash-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "7b19be588a3307e22e58d7cc2b8b786a3c3f0db4157653af4c84647478f48551"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-keyfile",
+      "version": "0.10.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/5c/8d/3a4b86db08c99d0b43b2e4e37ddd658252fb8794e447eb64c9c84d2960dc/eth_keyfile-0.10.0-py3-none-any.whl",
+        "hash": "sha256:6b8b1e2528ecd3c53f9f733c061a8ddc7aa40b689f15c2f38b73ee6fc5d274fd",
+        "size": 9484,
+        "upload-time": "2026-08-21T17:21:45.855Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_keyfile-0.10.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-keyfile/eth_keyfile-0.10.0.dist-info/licenses/LICENSE",
+          "sha256": "493ab39d0e80f0e789ca53eb4c0edd96c32d1f48ac410c9b4659c364e28656b3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-keys",
+      "version": "0.8.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/f9/f5/24806598664a2fbc65d5ed4f0e9e986e7f9061e3b43738412c8df7ba1cbd/eth_keys-0.8.0-py3-none-any.whl",
+        "hash": "sha256:a7b94222638cccbdf2b5dae5c365d883a96826d82bb0faeb56baa65375f514ae",
+        "size": 20461,
+        "upload-time": "2026-08-21T17:01:20.767Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_keys-0.8.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-keys/eth_keys-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "493ab39d0e80f0e789ca53eb4c0edd96c32d1f48ac410c9b4659c364e28656b3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-rlp",
+      "version": "3.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ab/35/a3071f2a7ee701f99c8562865edbc426991d0964543d2947901b4135f259/eth_rlp-3.0.0-py3-none-any.whl",
+        "hash": "sha256:32f355261c36ad2c369db098170f873123795667e50d496b034f369e2c9d2346",
+        "size": 15221,
+        "upload-time": "2026-08-22T22:01:50.235Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_rlp-3.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-rlp/eth_rlp-3.0.0.dist-info/licenses/LICENSE",
+          "sha256": "7b19be588a3307e22e58d7cc2b8b786a3c3f0db4157653af4c84647478f48551"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-typing",
+      "version": "6.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/aa/0d/e756622fab29f404d846d7464f929d642a7ee6eff5b38bcc79e7c64ac630/eth_typing-6.0.0-py3-none-any.whl",
+        "hash": "sha256:ee74fb641eb36dd885e1c42c2a3055314efa532b3e71480816df70a94d35cfb9",
+        "size": 19191,
+        "upload-time": "2026-03-25T16:41:55.544Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_typing-6.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-typing/eth_typing-6.0.0.dist-info/licenses/LICENSE",
+          "sha256": "7b19be588a3307e22e58d7cc2b8b786a3c3f0db4157653af4c84647478f48551"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "eth-utils",
+      "version": "6.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/53/45/a20b907227b9d1aea2e36f7b12818d055629ca9bc65fc282b45738f28ca3/eth_utils-6.0.0-py3-none-any.whl",
+        "hash": "sha256:63cf48ee32c45541cb5748751909a8345c470432fb6f0fed4bd7c53fd6400469",
+        "size": 102473,
+        "upload-time": "2026-03-25T17:11:49.953Z"
+      },
+      "texts": [
+        {
+          "source_path": "eth_utils-6.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/eth-utils/eth_utils-6.0.0.dist-info/licenses/LICENSE",
+          "sha256": "493ab39d0e80f0e789ca53eb4c0edd96c32d1f48ac410c9b4659c364e28656b3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "faker",
+      "version": "40.44.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/58/9e/3da962809aefa00ddf457d1b11bba41d7766373a0ad9e537fa0804604361/faker-40.44.0-py3-none-any.whl",
+        "hash": "sha256:db808a3ec33fe9ce5caf40b9fb61f85f46e429a56966f765209272adec83e4c6",
+        "size": 2069747,
+        "upload-time": "2026-10-28T17:06:39.109Z"
+      },
+      "texts": [
+        {
+          "source_path": "faker-40.44.0.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/faker/faker-40.44.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "cd5a5fbc8bacca52b88158ca562ac5f7c2e9adb27371cead51aaf4e61a657928"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.162.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b4/4f/3f2c25c9b43970b5e9a08beb5e04776247edea684ddc0930f4f02f0bb6cb/fastapi-0.162.0-py3-none-any.whl",
+        "hash": "sha256:3785963de305dd09912426cb81f2d230fce98ab3521cdfe97265c8d14983128c",
+        "size": 148912,
+        "upload-time": "2026-10-23T18:47:31.734Z"
+      },
+      "texts": [
+        {
+          "source_path": "fastapi-0.162.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/fastapi/fastapi-0.162.0.dist-info/licenses/LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "fastapi-cli",
+      "version": "0.0.32",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d5/53/56ae5ae17bb0a5d89d1d31e5320eb1865553ebbfbde91cdc4c221245f2a8/fastapi_cli-0.0.32-py3-none-any.whl",
+        "hash": "sha256:8dcc286fa32f01bbd3f65dd09cfd5a2540ed5f2230b77db7fd30978d6165f3c4",
+        "size": 14670,
+        "upload-time": "2026-07-16T12:16:57.297Z"
+      },
+      "texts": [
+        {
+          "source_path": "fastapi_cli-0.0.32.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/fastapi-cli/fastapi_cli-0.0.32.dist-info/licenses/LICENSE",
+          "sha256": "16a0f907855b5c99de7e9ad0b1e13453c9652fa171a230be8bc9ae672ed89925"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "fastapi-cloud-cli",
+      "version": "0.26.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/30/96/0e527b3aa93c0ade8b4edc959eb064df49f816469d4781312374b4ce1bab/fastapi_cloud_cli-0.26.0-py3-none-any.whl",
+        "hash": "sha256:94029f92f3dc4289b376e1213f0d6cc7c30d4f32de7e47b5effc6dc754ab9ce9",
+        "size": 108653,
+        "upload-time": "2026-09-10T16:52:13.493Z"
+      },
+      "texts": [
+        {
+          "source_path": "fastapi_cloud_cli-0.26.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/fastapi-cloud-cli/fastapi_cloud_cli-0.26.0.dist-info/licenses/LICENSE",
+          "sha256": "16a0f907855b5c99de7e9ad0b1e13453c9652fa171a230be8bc9ae672ed89925"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "fastapi-mail",
+      "version": "1.6.8",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fd/7f/659ef0ebb06112def6a17370ece99c37feaed8428c71a20645325338588e/fastapi_mail-1.6.8-py3-none-any.whl",
+        "hash": "sha256:b3b354770572e476a2bc6b482539855cdacb351d33bde44fc4c7057507ba3845",
+        "size": 16171,
+        "upload-time": "2026-08-22T11:59:01.476Z"
+      },
+      "texts": [
+        {
+          "source_path": "fastapi_mail-1.6.8.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/fastapi-mail/fastapi_mail-1.6.8.dist-info/licenses/LICENSE",
+          "sha256": "35a9020e6bfc0f485b812e6e0bfc77c907b3895d095e2e4f1b2edf3649cffa96"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "flower",
+      "version": "2.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b1/b6/650f730380002b78bcb488c0df96477dbdc57470731682587d6bc4951abf/flower-2.2.0-py2.py3-none-any.whl",
+        "hash": "sha256:374cbdd92282576ffab66b0da3c3038a2ba1ec34b343b8197dca2e85ce4209f1",
+        "size": 407554,
+        "upload-time": "2026-09-22T14:15:01.656Z"
+      },
+      "texts": [
+        {
+          "source_path": "flower-2.2.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/flower/flower-2.2.0.dist-info/licenses/LICENSE",
+          "sha256": "34450db3dcea2b122a2b8d5eb772a8ba5999279a8048b22520c19c716a352dd9"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version": "1.76.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/05/6d/78dc67a9e779e594b49bf62604034d3a6aa428a55afc729cafda4b7333e1/googleapis_common_protos-1.76.0-py3-none-any.whl",
+        "hash": "sha256:59e13344a9f3651aa201a03e2bee815a3bf43a4baf1f9ff8a9b62a840ce25fac",
+        "size": 307707,
+        "upload-time": "2026-10-22T23:43:10.445Z"
+      },
+      "texts": [
+        {
+          "source_path": "googleapis_common_protos-1.76.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/googleapis-common-protos/googleapis_common_protos-1.76.0.dist-info/licenses/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+        "hash": "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+        "size": 37515,
+        "upload-time": "2025-04-24T03:35:24.344Z"
+      },
+      "texts": [
+        {
+          "source_path": "h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/h11/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "hexbytes",
+      "version": "2.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e8/72/c7049aabd9e05efebc29b10208b11e5ae5cf819f48685ffced6abf871d10/hexbytes-2.0.0-py3-none-any.whl",
+        "hash": "sha256:5425bd7ac83cdd9791c13a5bf97cfe9b9609a304b1ef3ab146adfd50de06cf0e",
+        "size": 18866,
+        "upload-time": "2026-08-21T20:22:08.654Z"
+      },
+      "texts": [
+        {
+          "source_path": "hexbytes-2.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/hexbytes/hexbytes-2.0.0.dist-info/licenses/LICENSE",
+          "sha256": "13d2884c02755253a17800472a7d6062a9b84a41a46babf1c6d40a1fde1f0537"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+        "hash": "sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+        "size": 78784,
+        "upload-time": "2025-04-24T22:06:20.566Z"
+      },
+      "texts": [
+        {
+          "source_path": "httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/httpcore/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/af/c2/ce417c397afa5181f0e3c6ff01a4d01639414e1adef08730d97571297151/httpcore2-2.16.0-py3-none-any.whl",
+        "hash": "sha256:5c4358319f2602d984ad93182c9fee5160f22e9da7babdda870a5e7c4e2dc34f",
+        "size": 85070,
+        "upload-time": "2026-10-21T07:09:42.802Z"
+      },
+      "texts": [
+        {
+          "source_path": "httpcore2-2.16.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/httpcore2/httpcore2-2.16.0.dist-info/licenses/LICENSE.md",
+          "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
     {
       "name": "httpx",
       "version": "0.28.1",
@@ -25,6 +1142,1023 @@
       "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
     },
     {
+      "name": "httpx2",
+      "version": "2.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7b/3d/2e4bc4fd1ef9770871669adb348d612a6e4786b303a23f9935b81c48dd60/httpx2-2.16.0-py3-none-any.whl",
+        "hash": "sha256:fd2c5d7909e8d86fe92d53020c310ca0e4e431b838c207c5754b9bbf0308d49a",
+        "size": 97880,
+        "upload-time": "2026-10-21T07:09:44.01Z"
+      },
+      "texts": [
+        {
+          "source_path": "httpx2-2.16.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/httpx2/httpx2-2.16.0.dist-info/licenses/LICENSE.md",
+          "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "httpx2-jsfetch",
+      "version": "1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9b/43/832f631d32e4f1211caa2ba368317739fe71f0b8530e4c9d15dc454bac2a/httpx2_jsfetch-1.0-py3-none-any.whl",
+        "hash": "sha256:cb916b707601e69a07721aabc8f3f6659be3a6893bc1ff5c6f9e02241df2da32",
+        "size": 6382,
+        "upload-time": "2026-08-07T00:13:06.567Z"
+      },
+      "texts": [
+        {
+          "source_path": "httpx2_jsfetch-1.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/httpx2-jsfetch/httpx2_jsfetch-1.0.dist-info/licenses/LICENSE.md",
+          "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "humanize",
+      "version": "4.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b0/aa/0b7365d30fed43e7a3449aba1fe20a0a7174d9cf13e282af4e69ac825441/humanize-4.16.0-py3-none-any.whl",
+        "hash": "sha256:353eb2f34c09d098b2880eee8bef21832eae6d174f48c5762fff7e5fcb74d01d",
+        "size": 137209,
+        "upload-time": "2026-06-30T16:17:28.36Z"
+      },
+      "texts": [
+        {
+          "source_path": "humanize-4.16.0.dist-info/licenses/LICENCE",
+          "retained": "distribution/registry-licenses/humanize/humanize-4.16.0.dist-info/licenses/LICENCE",
+          "sha256": "8ba6c18112a431400ad3c743f70670079b302545d98884fc2f28a91c383a0380"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+        "hash": "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+        "size": 69583,
+        "upload-time": "2026-09-17T14:11:03.168Z"
+      },
+      "texts": [
+        {
+          "source_path": "idna-3.20.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/idna/idna-3.20.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl",
+        "hash": "sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+        "size": 7552,
+        "upload-time": "2026-10-06T22:48:36.959Z"
+      },
+      "texts": [
+        {
+          "source_path": "iniconfig-2.3.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE",
+          "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "isodate",
+      "version": "0.7.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/15/aa/0aca39a37d3c7eb941ba736ede56d689e7be91cab5d9ca846bde3999eba6/isodate-0.7.2-py3-none-any.whl",
+        "hash": "sha256:28009937d8031054830160fce6d409ed342816b543597cece116d966c6d99e15",
+        "size": 22320,
+        "upload-time": "2024-10-08T23:04:09.501Z"
+      },
+      "texts": [
+        {
+          "source_path": "isodate-0.7.2.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/isodate/isodate-0.7.2.dist-info/LICENSE",
+          "sha256": "ce5fe4893fb6ab843de77b367bfa9db974d7b00ab9033fcca8d7760a97fe1b43"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/04/96/92447566d16df59b2a776c0fb82dbc4d9e07cd95062562af01e408583fc4/itsdangerous-2.2.0-py3-none-any.whl",
+        "hash": "sha256:c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+        "size": 16234,
+        "upload-time": "2024-04-16T21:28:14.499Z"
+      },
+      "texts": [
+        {
+          "source_path": "itsdangerous-2.2.0.dist-info/LICENSE.txt",
+          "retained": "distribution/registry-licenses/itsdangerous/itsdangerous-2.2.0.dist-info/LICENSE.txt",
+          "sha256": "63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+        "hash": "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+        "size": 134899,
+        "upload-time": "2025-03-05T20:05:00.369Z"
+      },
+      "texts": [
+        {
+          "source_path": "jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/jinja2/jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+          "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl",
+        "hash": "sha256:a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64",
+        "size": 20419,
+        "upload-time": "2026-01-22T16:35:24.919Z"
+      },
+      "texts": [
+        {
+          "source_path": "jmespath-1.1.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/jmespath/jmespath-1.1.0.dist-info/LICENSE",
+          "sha256": "6eefacfa4d71b82d08408c751470ac8d9854538da2142cb27be0287fb13d0ab9"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.41",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ad/0b/7e683efbfa0df2110323ff364cf7d37286f681f33c5012f2806ccf618f85/jsonpatch-1.41-py3-none-any.whl",
+        "hash": "sha256:fd493e82a57da7dd60e22ff2521f75d2be3ce41d76a845799d898de6da682922",
+        "size": 20261,
+        "upload-time": "2026-11-02T22:20:46.099Z"
+      },
+      "texts": [
+        {
+          "source_path": "jsonpatch-1.41.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/jsonpatch/jsonpatch-1.41.dist-info/licenses/LICENSE",
+          "sha256": "4393eb6733fa1e367f41769b382f4f1be7bf0daeb1e243ed92b3f5d8bafd236f"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.8",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/76/61/20f3a497beac4c8f869b8161b468b31c0f05d9d73600da0313eb759bad8a/jsonpointer-3.8-py3-none-any.whl",
+        "hash": "sha256:d69af85adaea202111bbc931067ead68dc16bca4592c74e1a1953152e2a330ab",
+        "size": 10233,
+        "upload-time": "2026-11-02T21:52:17.617Z"
+      },
+      "texts": [
+        {
+          "source_path": "jsonpointer-3.8.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/jsonpointer/jsonpointer-3.8.dist-info/licenses/LICENSE.txt",
+          "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl",
+        "hash": "sha256:d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+        "size": 90630,
+        "upload-time": "2026-01-07T13:41:05.306Z"
+      },
+      "texts": [
+        {
+          "source_path": "jsonschema-4.26.0.dist-info/licenses/COPYING",
+          "retained": "distribution/registry-licenses/jsonschema/jsonschema-4.26.0.dist-info/licenses/COPYING",
+          "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+        "hash": "sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+        "size": 18437,
+        "upload-time": "2025-09-08T01:34:57.871Z"
+      },
+      "texts": [
+        {
+          "source_path": "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+          "retained": "distribution/registry-licenses/jsonschema-specifications/jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+          "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "jwcrypto",
+      "version": "1.6.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/31/a4/ee780473e42a3edaf65da1ad37f5c601a9c740e215c1e09db36bf90f3f59/jwcrypto-1.6.1-py3-none-any.whl",
+        "hash": "sha256:77e856818e514cb3d64a1043b6885a7d52f5cc37773f5e944de02103c8d3a54f",
+        "size": 121267,
+        "upload-time": "2026-09-15T21:22:32.27Z"
+      },
+      "texts": [
+        {
+          "source_path": "jwcrypto-1.6.1.data/data/share/doc/jwcrypto/LICENSE",
+          "retained": "distribution/registry-licenses/jwcrypto/jwcrypto-1.6.1.data/data/share/doc/jwcrypto/LICENSE",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "source_path": "jwcrypto-1.6.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/jwcrypto/jwcrypto-1.6.1.dist-info/licenses/LICENSE",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "kombu",
+      "version": "5.7.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/84/20/f73d8e0bff9708b0f2337220be1b5d7ebd738bc3a89b63cf44d257157014/kombu-5.7.0-py3-none-any.whl",
+        "hash": "sha256:dede73bff4c89175be382c4203d2f167cf7017c384396ec75c36a1b5678f1587",
+        "size": 266635,
+        "upload-time": "2026-11-03T05:58:31.475Z"
+      },
+      "texts": [
+        {
+          "source_path": "kombu-5.7.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/kombu/kombu-5.7.0.dist-info/licenses/LICENSE",
+          "sha256": "72216de09e6340d2c1aa67f833c3b6aeeee2e6922721366699811b632640fd3b"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langchain",
+      "version": "1.4.8",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/5e/9c/fce50ccf34389a69125120c018dc9a1a4ca436149eddc7145ab49ca30bc3/langchain-1.4.8-py3-none-any.whl",
+        "hash": "sha256:31ddb8688db67f9eb1fd4e77594573ef863b2e3c086397273d4a7a3ff4245b45",
+        "size": 170580,
+        "upload-time": "2026-11-02T15:44:45.251Z"
+      },
+      "texts": [
+        {
+          "source_path": "langchain-1.4.8.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langchain/langchain-1.4.8.dist-info/licenses/LICENSE",
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.7.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/99/dc/8c0e82e0171187f3425b3f7ef962858991ad731b4618d7e814eb72715091/langchain_core-1.7.4-py3-none-any.whl",
+        "hash": "sha256:20963807aa074366a3820a5d980399009ac05e17b77105c1e847db3ea3b4829f",
+        "size": 577184,
+        "upload-time": "2026-11-02T15:31:16.286Z"
+      },
+      "texts": [
+        {
+          "source_path": "langchain_core-1.7.4.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langchain-core/langchain_core-1.7.4.dist-info/licenses/LICENSE",
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langchain-ollama",
+      "version": "1.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/2c/b2/c2acb076590a98bee2816ed5f285e00df162a34238f9e276e175e14ebc35/langchain_ollama-1.1.0-py3-none-any.whl",
+        "hash": "sha256:43ac83a6eacb0f43855810739794dd55019e0d9b17bdcf3ecb3b1991ac3b59dd",
+        "size": 31413,
+        "upload-time": "2026-04-07T02:47:59.642Z"
+      },
+      "texts": [
+        {
+          "source_path": "langchain_ollama-1.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langchain-ollama/langchain_ollama-1.1.0.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langchain-openai",
+      "version": "1.7.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/c4/52/5bcba40b1d7e46f352a727c57c231b820069bc83310f97933e10eccbd935/langchain_openai-1.7.3-py3-none-any.whl",
+        "hash": "sha256:0ab77cc4579b87c50823b7ccb5d8af48d6c6ae2084f156dcdc37151fcc0717e6",
+        "size": 146342,
+        "upload-time": "2026-10-26T23:08:32.577Z"
+      },
+      "texts": [
+        {
+          "source_path": "langchain_openai-1.7.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langchain-openai/langchain_openai-1.7.3.dist-info/licenses/LICENSE",
+          "sha256": "0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.20",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/02/4b/f1c99a0b27c5ff8b4b131c0d6e62012c17cc424089efe213767db927afd2/langchain_protocol-0.0.20-py3-none-any.whl",
+        "hash": "sha256:3c935e5e46b0f6f9cb52f45ba7cfa53d1b9fa80c82c4a277d47f03e07f7385b1",
+        "size": 7347,
+        "upload-time": "2026-10-20T11:13:49.566Z"
+      },
+      "texts": [
+        {
+          "source_path": "langchain_protocol-0.0.20.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langchain-protocol/langchain_protocol-0.0.20.dist-info/licenses/LICENSE",
+          "sha256": "893e6e30275896912c21c77f9f7c112aba85fd985d05b26a29424cf7e511d177"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langgraph",
+      "version": "1.2.19",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d7/9e/bd29e368fb16feea8d24270d377d56c34b49afea371717124f19cdfa890c/langgraph-1.2.19-py3-none-any.whl",
+        "hash": "sha256:6094a5cbed52a77d8c74c276fcd2056abde7b2836eab1c7a6b74bacbd1a269b3",
+        "size": 262285,
+        "upload-time": "2026-10-30T22:23:31.334Z"
+      },
+      "texts": [
+        {
+          "source_path": "langgraph-1.2.19.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langgraph/langgraph-1.2.19.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.3.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/f3/40/4251d676b5c585d42175c901175d4bff56e22939625e18bcef781fc3e893/langgraph_checkpoint-4.3.1-py3-none-any.whl",
+        "hash": "sha256:215a826935c8db4d9676e79fd95943e5b3847d78604390898e1d98581cc594e5",
+        "size": 58093,
+        "upload-time": "2026-10-26T19:57:30.361Z"
+      },
+      "texts": [
+        {
+          "source_path": "langgraph_checkpoint-4.3.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langgraph-checkpoint/langgraph_checkpoint-4.3.1.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/38/26/4da2c6ae8b9fe73c3c09cf32c058415c5041e773fd00219c5e0d76588c23/langgraph_prebuilt-1.1.1-py3-none-any.whl",
+        "hash": "sha256:fae17c22562e501940eb7aa052a15c58a431febbabf33f8ad172e1b44354a7e4",
+        "size": 42254,
+        "upload-time": "2026-10-15T04:32:24.1Z"
+      },
+      "texts": [
+        {
+          "source_path": "langgraph_prebuilt-1.1.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langgraph-prebuilt/langgraph_prebuilt-1.1.1.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.12",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fb/7c/3789d5bfa872f87ed8443177baf5fe51da5840ccbabdbe87dac3fc65e9bd/langgraph_sdk-0.4.12-py3-none-any.whl",
+        "hash": "sha256:cfc2e659a3daa615062a29cfa39eea00b5ea58d2683dbf2f4487fc4244a98078",
+        "size": 170444,
+        "upload-time": "2026-11-03T18:10:15.309Z"
+      },
+      "texts": [
+        {
+          "source_path": "langgraph_sdk-0.4.12.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langgraph-sdk/langgraph_sdk-0.4.12.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "langsmith",
+      "version": "0.14.17",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a8/11/4da3faa7fd20c487c4770f14aa2b4247871e787ad305c2ba528fcf0f2bcc/langsmith-0.14.17-py3-none-any.whl",
+        "hash": "sha256:0aa2c79936c93c7cea9c55656f05e21cc5da715fecbdbda439d084adc08429be",
+        "size": 940828,
+        "upload-time": "2026-11-02T00:58:43.727Z"
+      },
+      "texts": [
+        {
+          "source_path": "langsmith-0.14.17.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/langsmith/langsmith-0.14.17.dist-info/licenses/LICENSE",
+          "sha256": "b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "mako",
+      "version": "1.4.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/6d/a0/053d6af3e8f871e0073b4a36732d9e65be77a72e5434c31b94f6af78a6bb/mako-1.4.3-py3-none-any.whl",
+        "hash": "sha256:723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f",
+        "size": 80164,
+        "upload-time": "2026-09-22T20:54:33.128Z"
+      },
+      "texts": [
+        {
+          "source_path": "mako-1.4.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/mako/mako-1.4.3.dist-info/licenses/LICENSE",
+          "sha256": "8c1d171bc5d341ad9cd33d5e2c39b96a82c7bd49b3ae89a470c37e5822232054"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl",
+        "hash": "sha256:9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+        "size": 91687,
+        "upload-time": "2026-05-07T12:08:27.182Z"
+      },
+      "texts": [
+        {
+          "source_path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/markdown-it-py/markdown_it_py-4.2.0.dist-info/licenses/LICENSE",
+          "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+        },
+        {
+          "source_path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE.markdown-it",
+          "retained": "distribution/registry-licenses/markdown-it-py/markdown_it_py-4.2.0.dist-info/licenses/LICENSE.markdown-it",
+          "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+        "hash": "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+        "size": 9979,
+        "upload-time": "2022-08-14T12:40:09.779Z"
+      },
+      "texts": [
+        {
+          "source_path": "mdurl-0.1.2.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/mdurl/mdurl-0.1.2.dist-info/LICENSE",
+          "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.28.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/cf/82/8ef9c7e0f50493307a49c09cfa7f00c5a778b6d1921f7b2dabe1d3a5809e/narwhals-2.28.0-py3-none-any.whl",
+        "hash": "sha256:1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f",
+        "size": 490591,
+        "upload-time": "2026-10-27T12:19:31.649Z"
+      },
+      "texts": [
+        {
+          "source_path": "narwhals-2.28.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/narwhals/narwhals-2.28.0.dist-info/licenses/LICENSE.md",
+          "sha256": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "ollama",
+      "version": "0.6.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/4d/64/87505d9e006461233c21c8e66dc1ecee49c996090584b216abd0dd4a8322/ollama-0.6.3-py3-none-any.whl",
+        "hash": "sha256:6a20bc42c1a5f889295d7ec490d35e5132fc31f339561530f43a8abd4dbfe508",
+        "size": 16603,
+        "upload-time": "2026-09-29T01:26:50.451Z"
+      },
+      "texts": [
+        {
+          "source_path": "ollama-0.6.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/ollama/ollama-0.6.3.dist-info/licenses/LICENSE",
+          "sha256": "5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "openai",
+      "version": "3.44.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/89/b5/45dea1c284d11de6c291763d826c03ff4d0713094feedd1a06d6abbe167f/openai-3.44.0-py3-none-any.whl",
+        "hash": "sha256:0eebe25581773461fe7ad0e5fa53713b5e9f59c40fccbc9246cf82fff72bffd9",
+        "size": 2422175,
+        "upload-time": "2026-11-03T20:28:11.445Z"
+      },
+      "texts": [
+        {
+          "source_path": "openai-3.44.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/openai/openai-3.44.0.dist-info/licenses/LICENSE",
+          "sha256": "636eb7d79da9bb6d515a4b3fd417aa26679eb3cf16396ddab4bc55fa74e616e4"
+        },
+        {
+          "source_path": "openai/_vendor/httpx_aiohttp/LICENSE",
+          "retained": "distribution/registry-licenses/openai/openai/_vendor/httpx_aiohttp/LICENSE",
+          "sha256": "154759c1e9eb58e42643ee43ec59d556def4d1d702d911a484c469e02f85dd5d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl",
+        "hash": "sha256:5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+        "size": 250910,
+        "upload-time": "2024-06-28T14:03:41.161Z"
+      },
+      "texts": [
+        {
+          "source_path": "openpyxl-3.1.5.dist-info/LICENCE.rst",
+          "retained": "distribution/registry-licenses/openpyxl/openpyxl-3.1.5.dist-info/LICENCE.rst",
+          "sha256": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a9/2d/610db864d7513158cebb8f36cc88e67e73bd6c7aa1905ef18d89e1281c81/opentelemetry_api-1.45.2-py3-none-any.whl",
+        "hash": "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34",
+        "size": 60335,
+        "upload-time": "2026-10-29T17:29:06.955Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_api-1.45.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-api/opentelemetry_api-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-exporter-http-transport",
+      "version": "0.66b2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a1/b2/c622a101f31c0e6670b82f4264c4e77c161bce415bc6fc158fda0b82e218/opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl",
+        "hash": "sha256:fd5f5b490c099acda1cd7b909d5e8981436bf18cc8c6098d302d114c271720e9",
+        "size": 12154,
+        "upload-time": "2026-10-29T17:29:10.244Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_exporter_http_transport-0.66b2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-exporter-http-transport/opentelemetry_exporter_http_transport-0.66b2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-common",
+      "version": "0.66b2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a8/47/b3049e30b339c82e3c7ec1fc692185a5d5a3ba65a94c570bb39b2c0b8424/opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl",
+        "hash": "sha256:ace86efb75489f925f1ef809856ae5f0c7db534e4afdc624530222228b1236a5",
+        "size": 12385,
+        "upload-time": "2026-10-29T17:29:13.667Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_exporter_otlp_common-0.66b2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-exporter-otlp-common/opentelemetry_exporter_otlp_common-0.66b2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "version": "1.45.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e6/d6/0f30d38120a949aef70528f845bf539f80df62abb4b8e62fdf69c2b6df5a/opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl",
+        "hash": "sha256:af483b24217028892f017096731b794b196b785025d2e6808874720fd0b05a80",
+        "size": 15392,
+        "upload-time": "2026-10-29T17:29:17.913Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_exporter_otlp_proto_common-1.45.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-exporter-otlp-proto-common/opentelemetry_exporter_otlp_proto_common-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-http",
+      "version": "1.45.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/32/65/f64d7d2450217e2989714e1dee15e19bf79a77a313387abac0cac77bc10e/opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl",
+        "hash": "sha256:6e4d025138829d0ee57946930c2ccad6491ad4d92a958e9c7eea69278fe60cfc",
+        "size": 22180,
+        "upload-time": "2026-10-29T17:29:20.154Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_exporter_otlp_proto_http-1.45.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-exporter-otlp-proto-http/opentelemetry_exporter_otlp_proto_http-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-proto",
+      "version": "1.45.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7e/0d/a0b8f2b9efe2ec1abdf639d3696db9b1563ebeb11d91aac08ba7341e9122/opentelemetry_proto-1.45.2-py3-none-any.whl",
+        "hash": "sha256:03a7ca1b43f89fd5b965d5975902bb2515c0c86e2428b456836e9a6149c6235a",
+        "size": 72484,
+        "upload-time": "2026-10-29T17:29:31.403Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_proto-1.45.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-proto/opentelemetry_proto-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.45.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9f/a5/9a3b793ef48245f2336a16beb2324c2397dbb3f987cd68942f77cca06156/opentelemetry_sdk-1.45.2-py3-none-any.whl",
+        "hash": "sha256:ff974ea70ee4f1d51e2ec152db37c2b626c7bf82bb3f7d86114fd8704e7199c6",
+        "size": 141756,
+        "upload-time": "2026-10-29T17:29:33.722Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_sdk-1.45.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-sdk/opentelemetry_sdk-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.66b2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/67/bd/6bf33ed31521c565931c037e9e81bac47c1acb000e850c6e24220e2a0c00/opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl",
+        "hash": "sha256:4cbe61e5f9275d57ab31708446e7938ef4291ebbe6a7fca6f7a629c5acae87d8",
+        "size": 206280,
+        "upload-time": "2026-10-29T17:29:35.062Z"
+      },
+      "texts": [
+        {
+          "source_path": "opentelemetry_semantic_conventions-0.66b2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/opentelemetry-semantic-conventions/opentelemetry_semantic_conventions-0.66b2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+        "hash": "sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+        "size": 129956,
+        "upload-time": "2026-08-04T18:15:27.159Z"
+      },
+      "texts": [
+        {
+          "source_path": "packaging-26.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/packaging/packaging-26.3.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "source_path": "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+          "retained": "distribution/registry-licenses/packaging/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "source_path": "packaging-26.3.dist-info/licenses/LICENSE.BSD",
+          "retained": "distribution/registry-licenses/packaging/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "parsimonious",
+      "version": "0.10.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/aa/0f/c8b64d9b54ea631fcad4e9e3c8dbe8c11bb32a623be94f22974c88e71eaf/parsimonious-0.10.0-py3-none-any.whl",
+        "hash": "sha256:982ab435fabe86519b57f6b35610aa4e4e977e9f02a14353edf4bbc75369fc0f",
+        "size": 48427,
+        "upload-time": "2022-09-03T17:01:13.814Z"
+      },
+      "texts": [
+        {
+          "source_path": "parsimonious-0.10.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/parsimonious/parsimonious-0.10.0.dist-info/LICENSE",
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "passlib",
+      "version": "1.7.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3b/a4/ab6b7589382ca3df236e03faa71deac88cae040af60c071a78d254a62172/passlib-1.7.4-py2.py3-none-any.whl",
+        "hash": "sha256:aa6bca462b8d8bda89c70b382f0c298a20b5560af6cbfa2dce410c0a2fb669f1",
+        "size": 525554,
+        "upload-time": "2020-10-08T19:00:49.856Z"
+      },
+      "texts": [
+        {
+          "source_path": "passlib-1.7.4.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/passlib/passlib-1.7.4.dist-info/LICENSE",
+          "sha256": "a95ba8f1af88ff8d5f0d0c33519f430b7f9d8992b69d4bc369ac0423a7a05a89"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl",
+        "hash": "sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+        "size": 27082,
+        "upload-time": "2026-10-15T09:50:56.808Z"
+      },
+      "texts": [
+        {
+          "source_path": "pluggy-1.7.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE",
+          "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "prometheus-client",
+      "version": "0.26.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/eb/a3/b69efbf4143b5b9859b977770bbbabcc2796b702fa69dc40271e45cd5a56/prometheus_client-0.26.0-py3-none-any.whl",
+        "hash": "sha256:fa93d06737aa02bacd05794768508bb97d2fbee28cb3bca04eaae92f0ca953d6",
+        "size": 64494,
+        "upload-time": "2026-07-24T19:36:40.854Z"
+      },
+      "texts": [
+        {
+          "source_path": "prometheus_client-0.26.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/prometheus-client/prometheus_client-0.26.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "source_path": "prometheus_client-0.26.0.dist-info/licenses/NOTICE",
+          "retained": "distribution/registry-licenses/prometheus-client/prometheus_client-0.26.0.dist-info/licenses/NOTICE",
+          "sha256": "4efa1874aeaa60f365f5797e617f1ff933e15e508eaf751e9848ed4413d7a7ae"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "prompt-toolkit",
+      "version": "3.0.53",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/54/6f/84908cad2d6aa5144abcf7b42709fe4fdb459bc640ec7ac5786e7693dabc/prompt_toolkit-3.0.53-py3-none-any.whl",
+        "hash": "sha256:01c0891d7f9237d5e339f7d3e42cdae80b7534abb1c7c0e3352efba6231492f2",
+        "size": 392288,
+        "upload-time": "2026-07-26T20:56:12.512Z"
+      },
+      "texts": [
+        {
+          "source_path": "prompt_toolkit-3.0.53.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/prompt-toolkit/prompt_toolkit-3.0.53.dist-info/licenses/LICENSE",
+          "sha256": "303574d9bdd85c757d6025017942bf17baeedf2778f62bd7f425d07d880f4c4a"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e4/04/d52c7016b04b6c5108f26691f9d33ec82a9b65d041f1a9c771137693d618/protobuf-7.36.2-py3-none-any.whl",
+        "hash": "sha256:bdb3a345d48db958e6ce1f18e508beb0cc981d64f24088427549c866cd039f1e",
+        "size": 179806,
+        "upload-time": "2026-09-17T20:07:58.211Z"
+      },
+      "texts": [
+        {
+          "source_path": "protobuf-7.36.2.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/protobuf/protobuf-7.36.2.dist-info/LICENSE",
+          "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
       "name": "psycopg",
       "version": "3.3.7",
       "source": {
@@ -41,6 +2175,1085 @@
           "source_path": "psycopg-3.3.7.dist-info/licenses/LICENSE.txt",
           "retained": "distribution/registry-licenses/psycopg/psycopg-3.3.7.dist-info/licenses/LICENSE.txt",
           "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "punq",
+      "version": "0.9.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/4f/e3/f668dbcfd7f2fda95b850989640417e692a346bda688415801063dcf2504/punq-0.9.0-py3-none-any.whl",
+        "hash": "sha256:c8a3cc778776982cab170853c09a8712d98daae77bdd6516740c1360d41dc28c",
+        "size": 9644,
+        "upload-time": "2026-09-08T06:21:07.261Z"
+      },
+      "texts": [
+        {
+          "source_path": "punq-0.9.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/punq/punq-0.9.0.dist-info/licenses/LICENSE",
+          "sha256": "4e01fb573ced431baf65d003538b04649a5d35114eff4ba598f2ff88b24b7bae"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "py-ecc",
+      "version": "8.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/81/58/383335eac96d2f1aba78741c6ce128c54e7eba2ea1dc47408257d751d35c/py_ecc-8.0.0-py3-none-any.whl",
+        "hash": "sha256:c0b2dfc4bde67a55122a392591a10e851a986d5128f680628c80b405f7663e13",
+        "size": 47814,
+        "upload-time": "2025-04-14T16:14:01.827Z"
+      },
+      "texts": [
+        {
+          "source_path": "py_ecc-8.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/py-ecc/py_ecc-8.0.0.dist-info/licenses/LICENSE",
+          "sha256": "29e1254f1df58829e3474ab81752b18097d2086f890843f0235331ac953af9ba"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pyasn1",
+      "version": "0.6.5",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/19/1f/3eefd5c84c35cae44549ce1c7f7e58f7945b34f5a6bce07a135438522073/pyasn1-0.6.5-py3-none-any.whl",
+        "hash": "sha256:4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587",
+        "size": 84807,
+        "upload-time": "2026-10-27T06:32:48.045Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyasn1-0.6.5.dist-info/licenses/LICENSE.rst",
+          "retained": "distribution/registry-licenses/pyasn1/pyasn1-0.6.5.dist-info/licenses/LICENSE.rst",
+          "sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/47/8d/d529b5d697919ba8c11ad626e835d4039be708a35b0d22de83a269a6682c/pyasn1_modules-0.4.2-py3-none-any.whl",
+        "hash": "sha256:29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a",
+        "size": 181259,
+        "upload-time": "2025-03-28T02:41:19.028Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyasn1_modules-0.4.2.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/pyasn1-modules/pyasn1_modules-0.4.2.dist-info/licenses/LICENSE.txt",
+          "sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+        "hash": "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+        "size": 62600,
+        "upload-time": "2026-10-22T13:40:02.021Z"
+      },
+      "texts": [
+        {
+          "source_path": "pycparser-3.12.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pycparser/pycparser-3.12.dist-info/licenses/LICENSE",
+          "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/97/01/c71a71258b58659c72504e5fd65b451f6e36e34dc931d0b237ded213c814/pydantic-2.14.2-py3-none-any.whl",
+        "hash": "sha256:7efbf7507b937931cd32a5755acb00ea1cf5ccb1d4e8067a5850d5069e382118",
+        "size": 490403,
+        "upload-time": "2026-10-29T16:37:10.181Z"
+      },
+      "texts": [
+        {
+          "source_path": "pydantic-2.14.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pydantic/pydantic-2.14.2.dist-info/licenses/LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pydantic-extra-types",
+      "version": "2.11.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/17/c1/3226e6d7f5a4f736f38ac11a6fbb262d701889802595cdb0f53a885ac2e0/pydantic_extra_types-2.11.1-py3-none-any.whl",
+        "hash": "sha256:1722ea2bddae5628ace25f2aa685b69978ef533123e5638cfbddb999e0100ec1",
+        "size": 79526,
+        "upload-time": "2026-03-16T08:08:02.533Z"
+      },
+      "texts": [
+        {
+          "source_path": "pydantic_extra_types-2.11.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pydantic-extra-types/pydantic_extra_types-2.11.1.dist-info/licenses/LICENSE",
+          "sha256": "a09bbbbb46be63e89ef39a5a6f72d610da47b2a6b6ba0eef1442327f1cf23eeb"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.16.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/39/88/4131c51ff87b7cd7f82a1194d0c0a2b7ca68c72d9da04c3b7e69ab91a79f/pydantic_settings-2.16.2-py3-none-any.whl",
+        "hash": "sha256:8d523e5c129b097686bde019bd6109bff53f4c8c3f63f1ddf9933ffa42e5ab4f",
+        "size": 81994,
+        "upload-time": "2026-10-28T11:14:26.716Z"
+      },
+      "texts": [
+        {
+          "source_path": "pydantic_settings-2.16.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pydantic-settings/pydantic_settings-2.16.2.dist-info/licenses/LICENSE",
+          "sha256": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pydeck",
+      "version": "0.9.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/6f/34/3998411437aff304a9ed4fa37a6fe1ef3132bcd2b5eac59851b80c86123c/pydeck-0.9.3-py2.py3-none-any.whl",
+        "hash": "sha256:d8a47c11c81fb12d51b1feb42427ff4f0e13cb599e48931021b2cba98b6849a6",
+        "size": 11428091,
+        "upload-time": "2026-07-02T23:27:06.399Z"
+      },
+      "texts": [
+        {
+          "source_path": "pydeck-0.9.3.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/pydeck/pydeck-0.9.3.dist-info/licenses/LICENSE.txt",
+          "sha256": "fa22bc5599b857a628e0757d4a95024f4c392aa2a4321053d61f34ce505d6d90"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+        "hash": "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+        "size": 1250147,
+        "upload-time": "2026-08-17T08:02:44.912Z"
+      },
+      "texts": [
+        {
+          "source_path": "pygments-2.21.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pygments/pygments-2.21.0.dist-info/licenses/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/50/ca/44de4e75f8aadc457f0634be3b542815078ded46dca30efb960edeecad6e/pyjwt-2.15.1-py3-none-any.whl",
+        "hash": "sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+        "size": 33860,
+        "upload-time": "2026-09-28T18:40:41.429Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyjwt-2.15.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pyjwt/pyjwt-2.15.1.dist-info/licenses/LICENSE",
+          "sha256": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pyopenssl",
+      "version": "26.4.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/51/ad/2cf6d3fa2fae5c79e1ed9960c0d42badd0f94d81dd12b50604cdc839e648/pyopenssl-26.4.0-py3-none-any.whl",
+        "hash": "sha256:f0eb0cb2d581d3ad2b9c489468485e7f2ab6727d08401bcf9d824c3caddf3c1c",
+        "size": 56026,
+        "upload-time": "2026-08-01T19:50:48.94Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyopenssl-26.4.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pyopenssl/pyopenssl-26.4.0.dist-info/licenses/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl",
+        "hash": "sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+        "size": 411776,
+        "upload-time": "2026-10-27T21:30:19.131Z"
+      },
+      "texts": [
+        {
+          "source_path": "pytest-9.2.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pytest/pytest-9.2.0.dist-info/licenses/LICENSE",
+          "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version": "1.4.1.post1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e3/de/adbc7578959cfab07e5e7c05cf6d54224a51e7667ea2c07458b6bc571e75/pytest_asyncio-1.4.1.post1-py3-none-any.whl",
+        "hash": "sha256:0755e488cc0a2b9bd2eab7292cc6390d4cbb8390f1020745647bae5a708e0165",
+        "size": 17140,
+        "upload-time": "2026-11-01T18:26:02.168Z"
+      },
+      "texts": [
+        {
+          "source_path": "pytest_asyncio-1.4.1.post1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pytest-asyncio/pytest_asyncio-1.4.1.post1.dist-info/licenses/LICENSE",
+          "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pytest-cov",
+      "version": "7.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9d/7a/d968e294073affff457b041c2be9868a40c1c71f4a35fcc1e45e5493067b/pytest_cov-7.1.0-py3-none-any.whl",
+        "hash": "sha256:a0461110b7865f9a271aa1b51e516c9a95de9d696734a2f71e3e78f46e1d4678",
+        "size": 22876,
+        "upload-time": "2026-03-21T20:11:14.438Z"
+      },
+      "texts": [
+        {
+          "source_path": "pytest_cov-7.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/pytest-cov/pytest_cov-7.1.0.dist-info/licenses/LICENSE",
+          "sha256": "835586ae156766a24e3c103fbc55d9af6b1a16df57ca932c97482a2737fd83d5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+        "hash": "sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+        "size": 229892,
+        "upload-time": "2024-03-01T18:36:18.57Z"
+      },
+      "texts": [
+        {
+          "source_path": "python_dateutil-2.9.0.post0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/python-dateutil/python_dateutil-2.9.0.post0.dist-info/LICENSE",
+          "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl",
+        "hash": "sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc",
+        "size": 23266,
+        "upload-time": "2026-10-01T05:36:08.633Z"
+      },
+      "texts": [
+        {
+          "source_path": "python_dotenv-1.2.4.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/python-dotenv/python_dotenv-1.2.4.dist-info/licenses/LICENSE",
+          "sha256": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "python-keycloak",
+      "version": "7.1.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/bc/9f/569a8bbdb0859498d33d8b86273bc82849bd0b445ac01416ad34996ca3d8/python_keycloak-7.1.1-py3-none-any.whl",
+        "hash": "sha256:d8295bec6c4805ab7335b03bc92753c8c6258d5511b080cac061da20ae77f61c",
+        "size": 87607,
+        "upload-time": "2026-02-15T08:45:57.054Z"
+      },
+      "texts": [
+        {
+          "source_path": "python_keycloak-7.1.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/python-keycloak/python_keycloak-7.1.1.dist-info/licenses/LICENSE",
+          "sha256": "22e48f87c6002585bd8f1b16dc61dacb1cc46299ef1b7d102a3f20578f44c28f"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.33",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/dd/1b/6b1b4164ec734cac911460ab599bfbe46afedd42c5c9627fe4235942c314/python_multipart-0.0.33-py3-none-any.whl",
+        "hash": "sha256:8f16c07b36add9da6b2ee87d3efcaf0a45a6de9c3d0a5dd94e9ccf7675a7bc45",
+        "size": 32253,
+        "upload-time": "2026-10-31T14:23:46.33Z"
+      },
+      "texts": [
+        {
+          "source_path": "python_multipart-0.0.33.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/python-multipart/python_multipart-0.0.33.dist-info/licenses/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl",
+        "hash": "sha256:7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+        "size": 506321,
+        "upload-time": "2026-10-29T09:05:45.14Z"
+      },
+      "texts": [
+        {
+          "source_path": "pytz-2026.6.dist-info/LICENSE.txt",
+          "retained": "distribution/registry-licenses/pytz/pytz-2026.6.dist-info/LICENSE.txt",
+          "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "redis",
+      "version": "8.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/66/9d/c5731f6e3608663d4d3656fd8d3aecee8b509c3082818f5a13eae925baea/redis-8.1.0-py3-none-any.whl",
+        "hash": "sha256:a4fe1aac3d3b3cc791d4b3d5931c5a956045dc951ee74d1c913ee3ac4d2ee9fb",
+        "size": 560618,
+        "upload-time": "2026-07-30T08:50:58.497Z"
+      },
+      "texts": [
+        {
+          "source_path": "redis-8.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/redis/redis-8.1.0.dist-info/licenses/LICENSE",
+          "sha256": "a57b250a5bf03d7afe55b74063313f2adb7b00d546c0ab149a89398333fe3cc8"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl",
+        "hash": "sha256:381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+        "size": 26766,
+        "upload-time": "2025-10-13T15:30:47.625Z"
+      },
+      "texts": [
+        {
+          "source_path": "referencing-0.37.0.dist-info/licenses/COPYING",
+          "retained": "distribution/registry-licenses/referencing/referencing-0.37.0.dist-info/licenses/COPYING",
+          "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+        "hash": "sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+        "size": 73075,
+        "upload-time": "2026-05-14T19:25:26.443Z"
+      },
+      "texts": [
+        {
+          "source_path": "requests-2.34.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/requests/requests-2.34.2.dist-info/licenses/LICENSE",
+          "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+        },
+        {
+          "source_path": "requests-2.34.2.dist-info/licenses/NOTICE",
+          "retained": "distribution/registry-licenses/requests/requests-2.34.2.dist-info/licenses/NOTICE",
+          "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3f/51/d4db610ef29373b879047326cbf6fa98b6c1969d6f6dc423279de2b1be2c/requests_toolbelt-1.0.0-py2.py3-none-any.whl",
+        "hash": "sha256:cccfdd665f0a24fcf4726e690f65639d272bb0637b9b92dfd91a5568ccf6bd06",
+        "size": 54481,
+        "upload-time": "2023-05-01T04:11:28.427Z"
+      },
+      "texts": [
+        {
+          "source_path": "requests_toolbelt-1.0.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/requests-toolbelt/requests_toolbelt-1.0.0.dist-info/LICENSE",
+          "sha256": "1f8cf8bdacd98ed6d36d0fec0c07f7765acebd6e81205962ab5146023b3c858d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl",
+        "hash": "sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+        "size": 310654,
+        "upload-time": "2026-04-12T08:24:02.83Z"
+      },
+      "texts": [
+        {
+          "source_path": "rich-15.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/rich/rich-15.0.0.dist-info/licenses/LICENSE",
+          "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "rich-toolkit",
+      "version": "0.20.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/79/fc/7c296a563a893b0a23a73923ce27965ae15f658dcb58c0bcdd463e1671a2/rich_toolkit-0.20.6-py3-none-any.whl",
+        "hash": "sha256:465453ba6f94f99401f59f79fb562827ba5f6b4d4759015d40019f5c67750262",
+        "size": 39466,
+        "upload-time": "2026-10-08T08:51:00.412Z"
+      },
+      "texts": [
+        {
+          "source_path": "rich_toolkit-0.20.6.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/rich-toolkit/rich_toolkit-0.20.6.dist-info/licenses/LICENSE",
+          "sha256": "71579251fc27ee0d14b1686288608807e3ca46bf85badf4648de4d283cd8a532"
+        },
+        {
+          "source_path": "rich_toolkit-0.20.6.dist-info/licenses/LICENSE-THIRD-PARTY",
+          "retained": "distribution/registry-licenses/rich-toolkit/rich_toolkit-0.20.6.dist-info/licenses/LICENSE-THIRD-PARTY",
+          "sha256": "512631a0a7f2fad4e4d5f33e09851ea2afc0ce09d40e37c318df7f3187ccbe16"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "rlp",
+      "version": "5.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a7/35/26ea7adca149e506bb03c50ade0c4d96cf269e6fc13a2b3f726d65905ffb/rlp-5.0.0-py3-none-any.whl",
+        "hash": "sha256:9525fb895d3a6540b7401eadd11c1b64740a5eccb82e543ac7e9735d319b0977",
+        "size": 19832,
+        "upload-time": "2026-08-21T21:48:50.355Z"
+      },
+      "texts": [
+        {
+          "source_path": "rlp-5.0.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/rlp/rlp-5.0.0.dist-info/licenses/LICENSE",
+          "sha256": "79f663f43dae27c6f1633676aebdaf44a7459b27f985a75f38d0b06c0f715d5f"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "s3transfer",
+      "version": "0.19.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e2/a4/88f9e10498759121060b8050a1554753dfc04df39bbbcc7aad9ecc8d9440/s3transfer-0.19.3-py3-none-any.whl",
+        "hash": "sha256:24eb7535804306355e31c952a90022bf5b2f9d760f9a11062c7493a217c08553",
+        "size": 90252,
+        "upload-time": "2026-10-19T19:19:48.309Z"
+      },
+      "texts": [
+        {
+          "source_path": "s3transfer-0.19.3.dist-info/LICENSE.txt",
+          "retained": "distribution/registry-licenses/s3transfer/s3transfer-0.19.3.dist-info/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "source_path": "s3transfer-0.19.3.dist-info/NOTICE.txt",
+          "retained": "distribution/registry-licenses/s3transfer/s3transfer-0.19.3.dist-info/NOTICE.txt",
+          "sha256": "d8354e0fa7fb762da7bc054a8a6774a0b310dfbbc78006393ee573a0e57612b5"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.73.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b2/88/cabf98d017d7b940720e514e5f8ee02e3e6f7495caf93c30735a38387ec4/sentry_sdk-2.73.0-py3-none-any.whl",
+        "hash": "sha256:0bcfa6928ea5adbb89591858b514d27adac27c7a3cccc31b20ed10e0b09eda9e",
+        "size": 549011,
+        "upload-time": "2026-10-22T09:08:47.88Z"
+      },
+      "texts": [
+        {
+          "source_path": "sentry_sdk-2.73.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/sentry-sdk/sentry_sdk-2.73.0.dist-info/licenses/LICENSE",
+          "sha256": "2a140d660f462812fa290bc740d04633126c5ec45d84b79b569e127b0eeddd0b"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl",
+        "hash": "sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+        "size": 9755,
+        "upload-time": "2023-10-24T04:13:38.866Z"
+      },
+      "texts": [
+        {
+          "source_path": "shellingham-1.5.4.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/shellingham/shellingham-1.5.4.dist-info/LICENSE",
+          "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+        "hash": "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+        "size": 11050,
+        "upload-time": "2024-12-04T17:35:26.475Z"
+      },
+      "texts": [
+        {
+          "source_path": "six-1.17.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/six/six-1.17.0.dist-info/LICENSE",
+          "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+        "hash": "sha256:2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+        "size": 10235,
+        "upload-time": "2024-02-25T23:20:01.196Z"
+      },
+      "texts": [
+        {
+          "source_path": "sniffio-1.3.1.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/sniffio/sniffio-1.3.1.dist-info/LICENSE",
+          "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+        },
+        {
+          "source_path": "sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+          "retained": "distribution/registry-licenses/sniffio/sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "source_path": "sniffio-1.3.1.dist-info/LICENSE.MIT",
+          "retained": "distribution/registry-licenses/sniffio/sniffio-1.3.1.dist-info/LICENSE.MIT",
+          "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.1.7",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/32/f6/5e770262e8c1102dce5818425f6b095dd2212882d5afd306b8b2790cd7b2/sqlalchemy-2.1.7-py3-none-any.whl",
+        "hash": "sha256:fe04e9b7d346c705626677e79b7aee31334ff319f31b0acfaef941375fbcae34",
+        "size": 2067639,
+        "upload-time": "2026-11-03T22:27:04.857Z"
+      },
+      "texts": [
+        {
+          "source_path": "sqlalchemy-2.1.7.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/sqlalchemy/sqlalchemy-2.1.7.dist-info/licenses/LICENSE",
+          "sha256": "e862bb5b904fb5513c3e14288d7a25a12eb0ecc7847a0a965d310e9a955e7cb9"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl",
+        "hash": "sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+        "size": 80571,
+        "upload-time": "2026-10-24T15:04:10.371Z"
+      },
+      "texts": [
+        {
+          "source_path": "starlette-1.10.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/starlette/starlette-1.10.0.dist-info/licenses/LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "streamlit",
+      "version": "1.66.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/4a/eb/f12286b0b5c30e3fd8e45ca47f05a6cd14cb6e583d04ef4409974a17d371/streamlit-1.66.1-py3-none-any.whl",
+        "hash": "sha256:29607190a589fe1fa9bd7e154635d335d47dc09b4010c6cc273daa6e4430ee31",
+        "size": 10364948,
+        "upload-time": "2026-10-21T17:02:55.973Z"
+      },
+      "texts": [],
+      "status": "selected locked wheel has no legal text; redistribution unresolved"
+    },
+    {
+      "name": "stripe",
+      "version": "16.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/94/50/4ecff21d2ff5f867aa05c48b5f4338c80bae51d9dcbd943b373cb52ca71c/stripe-16.1.0-py3-none-any.whl",
+        "hash": "sha256:3798e07a0603c8923710414cd1942ae847ed43cebbf34c3258417c189711ea70",
+        "size": 2645741,
+        "upload-time": "2026-10-29T19:53:39.094Z"
+      },
+      "texts": [
+        {
+          "source_path": "stripe-16.1.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/stripe/stripe-16.1.0.dist-info/licenses/LICENSE",
+          "sha256": "8b28bcffabe88a728cc48d37d907bd75febd0ee725fd774946912dca31bc6027"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "tenacity",
+      "version": "9.2.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d6/26/1ff2b0721ac66a3ec5b1402b333110b352ab0a8724052ac279a7b82d40c4/tenacity-9.2.1-py3-none-any.whl",
+        "hash": "sha256:9e56f17539296baab7beabb08b92f6ee3d7be92d8be72d763360677c2ad6580e",
+        "size": 32310,
+        "upload-time": "2026-10-07T12:13:00.102Z"
+      },
+      "texts": [
+        {
+          "source_path": "tenacity-9.2.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/tenacity/tenacity-9.2.1.dist-info/licenses/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "toolz",
+      "version": "1.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/db/17/4c8beb6c8c4176c6bf143bfd7e1e4dd6719b00ced90738c7ac471b71c1df/toolz-1.2.0-py3-none-any.whl",
+        "hash": "sha256:890f820b1cb8152785aaf9386d8707770110809035800985ca65cb24ce1120ef",
+        "size": 60789,
+        "upload-time": "2026-10-07T04:16:24.173Z"
+      },
+      "texts": [
+        {
+          "source_path": "toolz-1.2.0.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/toolz/toolz-1.2.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "053664057b295b2f0c1332291a77102f01a099d87926e449e08a117eea9660bf"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+        "hash": "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+        "size": 19017,
+        "upload-time": "2026-10-12T22:27:30.377Z"
+      },
+      "texts": [
+        {
+          "source_path": "truststore-0.10.5.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/truststore/truststore-0.10.5.dist-info/licenses/LICENSE",
+          "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "typer",
+      "version": "0.27.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/07/ea/2e31b67051e91a133189e9c000c222502ddc6969856416de0d095de4c0b0/typer-0.27.3-py3-none-any.whl",
+        "hash": "sha256:e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff",
+        "size": 123312,
+        "upload-time": "2026-10-06T17:24:15.054Z"
+      },
+      "texts": [
+        {
+          "source_path": "typer-0.27.3.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/typer/typer-0.27.3.dist-info/licenses/LICENSE",
+          "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49"
+        },
+        {
+          "source_path": "typer/_click/LICENSE.txt",
+          "retained": "distribution/registry-licenses/typer/typer/_click/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+        "hash": "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "size": 45571,
+        "upload-time": "2026-07-02T08:40:04.659Z"
+      },
+      "texts": [
+        {
+          "source_path": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/typing-extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/67/81/4add07e5172b7ac40d8ed5ff580409a7801a4fe26d529bdd915401dabfbe/typing_inspection-0.4.4-py3-none-any.whl",
+        "hash": "sha256:65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+        "size": 14750,
+        "upload-time": "2026-08-12T12:37:24.648Z"
+      },
+      "texts": [
+        {
+          "source_path": "typing_inspection-0.4.4.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/typing-inspection/typing_inspection-0.4.4.dist-info/licenses/LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+        "hash": "sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+        "size": 348210,
+        "upload-time": "2026-10-28T09:57:07.276Z"
+      },
+      "texts": [
+        {
+          "source_path": "tzdata-2026.6.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/tzdata/tzdata-2026.6.dist-info/licenses/LICENSE",
+          "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46"
+        },
+        {
+          "source_path": "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE",
+          "retained": "distribution/registry-licenses/tzdata/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "tzlocal",
+      "version": "5.4.5",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7b/c1/9be4e1a8a30db8729a86628073910e56f85aaf8a659e053f376a2e6ea5a8/tzlocal-5.4.5-py3-none-any.whl",
+        "hash": "sha256:ecab534f6d65d9deb4c4ea52c121ab6dd5958e9b878e71dcb102578269752454",
+        "size": 18215,
+        "upload-time": "2026-10-22T09:09:24.447Z"
+      },
+      "texts": [
+        {
+          "source_path": "tzlocal-5.4.5.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/tzlocal/tzlocal-5.4.5.dist-info/licenses/LICENSE.txt",
+          "sha256": "d99ab209aeb16aad2c25c90ffd83c1a981e290ffff76a420a2ab03e03f041b8c"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+        "hash": "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+        "size": 135717,
+        "upload-time": "2026-09-15T19:29:34.577Z"
+      },
+      "texts": [
+        {
+          "source_path": "urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+          "retained": "distribution/registry-licenses/urllib3/urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl",
+        "hash": "sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+        "size": 87427,
+        "upload-time": "2026-09-25T06:52:35.829Z"
+      },
+      "texts": [
+        {
+          "source_path": "uvicorn-0.54.0.dist-info/licenses/LICENSE.md",
+          "retained": "distribution/registry-licenses/uvicorn/uvicorn-0.54.0.dist-info/licenses/LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "vine",
+      "version": "5.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/03/ff/7c0c86c43b3cbb927e0ccc0255cb4057ceba4799cd44ae95174ce8e8b5b2/vine-5.1.0-py3-none-any.whl",
+        "hash": "sha256:40fdf3c48b2cfe1c38a49e9ae2da6fda88e4794c810050a728bd7413811fb1dc",
+        "size": 9636,
+        "upload-time": "2023-11-05T08:46:51.205Z"
+      },
+      "texts": [
+        {
+          "source_path": "vine-5.1.0.dist-info/LICENSE",
+          "retained": "distribution/registry-licenses/vine/vine-5.1.0.dist-info/LICENSE",
+          "sha256": "177f62f5352b9321f802cead0c2247663d37895304f9c434698446be90c5aaf8"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.9.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/6f/0c/309b1813b230d1dbbd6f2c2ab2bb21ef68992358977605d9ef289bbfedcc/wcwidth-0.9.4-py3-none-any.whl",
+        "hash": "sha256:901eace6d2dd25ebb917d0ce5db18e5c537e1504c905cf32f0d006c12098b05d",
+        "size": 301806,
+        "upload-time": "2026-10-24T18:10:52.651Z"
+      },
+      "texts": [
+        {
+          "source_path": "wcwidth-0.9.4.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/wcwidth/wcwidth-0.9.4.dist-info/licenses/LICENSE",
+          "sha256": "70b98a95a2144eb70af8017fa8c6d95ce247e40867436e8bc649e137fe13d21a"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "webauthn",
+      "version": "3.0.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ea/5e/cc651030a1d43010234247ab4361aac17276f62b185975100ba62aa00cf7/webauthn-3.0.1-py3-none-any.whl",
+        "hash": "sha256:9927b2f530773bd1d7f8194cd643a2e634a20995ea31f2d8f7a3e70b11c93e31",
+        "size": 73910,
+        "upload-time": "2026-09-25T16:18:36.405Z"
+      },
+      "texts": [
+        {
+          "source_path": "webauthn-3.0.1.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/webauthn/webauthn-3.0.1.dist-info/licenses/LICENSE",
+          "sha256": "5922ad23a214080d72535c733f69aa36de0f0135f7e5859239758a550042de81"
+        }
+      ],
+      "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"
+    },
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/eb/27/9db924cb0dbf22eade78d98fbae77790f9bf6bc729e6ab29aef9d68e4156/websockets-17.4-py3-none-any.whl",
+        "hash": "sha256:c6bd2c9781915592b209160d0f017d4c7c82ad53075e6b0c24d2a89299e7f9e9",
+        "size": 212900,
+        "upload-time": "2026-10-30T15:10:34.482Z"
+      },
+      "texts": [
+        {
+          "source_path": "websockets-17.4.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/websockets/websockets-17.4.dist-info/licenses/LICENSE",
+          "sha256": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8"
         }
       ],
       "status": "selected locked wheel legal texts retained; bundled and transitive obligations unreviewed"

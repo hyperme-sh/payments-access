@@ -132,7 +132,10 @@ def test_attribution_rejects_drift(tmp_path, mutation):
 def test_registry_notices_are_retained_without_clearing_other_dependencies(tmp_path):
     import tomllib
     rows, files = snapshot.registry_attribution(ROOT, tomllib.loads((ROOT/'uv.lock').read_text()))
-    assert set(rows) == {'httpx', 'psycopg'}
+    assert len(rows) == 151
+    assert sum(bool(row['texts']) for row in rows.values()) == 150
+    assert rows['streamlit']['texts'] == []
+    assert 'unresolved' in rows['streamlit']['status']
     result = snapshot.prepare(ROOT, tmp_path/'snapshot')
     for name, data in files.items():
         assert (tmp_path/'snapshot'/name).read_bytes() == data
@@ -141,7 +144,7 @@ def test_registry_notices_are_retained_without_clearing_other_dependencies(tmp_p
     assert result['publication'] == 'not authorized'
 
 
-@pytest.mark.parametrize('mutation', ['version', 'artifact', 'duplicate', 'empty', 'bytes', 'escape', 'source'])
+@pytest.mark.parametrize('mutation', ['version', 'artifact', 'duplicate', 'empty', 'bytes', 'escape', 'source', 'missing'])
 def test_registry_notices_reject_drift(tmp_path, mutation):
     import json
     import tomllib
@@ -155,6 +158,7 @@ def test_registry_notices_reject_drift(tmp_path, mutation):
     elif mutation == 'empty': row['texts'] = []
     elif mutation == 'bytes': (tmp_path/row['texts'][0]['retained']).write_text('changed')
     elif mutation == 'escape': row['texts'][0]['retained'] = '../outside'
-    else: row['texts'][0]['source_path'] = '../outside'
+    elif mutation == 'source': row['texts'][0]['source_path'] = '../outside'
+    else: report['dependencies'].pop()
     path.write_text(json.dumps(report))
     with pytest.raises(ValueError): snapshot.registry_attribution(tmp_path, lock)
