@@ -133,3 +133,12 @@ building or executing either source revision:
     python scripts/verify_git_legal_binding.py distribution/matching-source-attribution.json /path/to/repository --package operator-ban-store
 
 The verifier and external runtime code are not bundled into the prepared snapshot.
+
+### Additional platform variants
+
+The platform inventory also retains original legal texts from every locked
+MarkupSafe (90), ckzg (24) and watchdog (10) wheel: 124 hash-checked archives
+and 134 legal files. These are artifact-specific texts, not clearance of bundled
+code, inline notices, corresponding source or replacement obligations. No wheels
+are installed or retained in the prepared snapshot. Existing source and overall
+blocked status remain separate from platform-file coverage.
