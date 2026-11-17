@@ -91,3 +91,23 @@ complete bundled-library attribution, corresponding source or replacement
 arrangements. The missing psycopg-binary source archive and overall redistribution
 status remain unresolved; the prepared inventory reports platform-file coverage
 separately from its source and overall status.
+
+### Streamlit upstream license supplement
+
+The original Streamlit LICENSE is retained from official tag 1.66.1, resolved to
+commit `ca6718b7d3d788c31c97d1bc9144fd8388168f57`. Three source files match byte-for-byte
+between that commit and each exact locked wheel/source archive: `__init__.py`,
+`errors.py` and `runtime/metrics_util.py`. The six hashes, artifact identities and
+original legal hash are recorded in `distribution/upstream-attribution.json`.
+This establishes a version-bound upstream text supplement, not complete bundled
+frontend or inline attribution. The original archives' missing-text results stay
+unchanged; `upstream_legal_status` reports the retained supplement separately.
+
+From the owning source checkout, recheck existing archives and an independently
+obtained copy of the recorded upstream files without installing or executing code:
+
+    python scripts/verify_upstream_notices.py distribution/upstream-attribution.json /path/to/upstream /path/to/streamlit.whl /path/to/streamlit.tar.gz --package streamlit
+
+Prepared output includes the public license and provenance only, not upstream
+Python code or archive binaries. The verifier itself is not in the prepared source
+snapshot. Complete redistribution, source-history and image review remain open.

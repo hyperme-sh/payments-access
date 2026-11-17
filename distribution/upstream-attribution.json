@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "publication_allowed": false,
+  "scope": "Upstream text supplements only; archive missing-text results, inline/bundled attribution and full redistribution review remain separate.",
+  "dependencies": [
+    {
+      "name": "streamlit",
+      "version": "1.66.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "repository": "streamlit/streamlit",
+      "revision": "ca6718b7d3d788c31c97d1bc9144fd8388168f57",
+      "tag": "1.66.1",
+      "artifacts": {
+        "wheel": {
+          "url": "https://files.pythonhosted.org/packages/4a/eb/f12286b0b5c30e3fd8e45ca47f05a6cd14cb6e583d04ef4409974a17d371/streamlit-1.66.1-py3-none-any.whl",
+          "hash": "sha256:29607190a589fe1fa9bd7e154635d335d47dc09b4010c6cc273daa6e4430ee31",
+          "size": 10364948,
+          "upload-time": "2026-10-21T17:02:55.973Z"
+        },
+        "sdist": {
+          "url": "https://files.pythonhosted.org/packages/7f/20/d6490a27b4985907364112f40511c8e575efe042fb05983d060c753daf1c/streamlit-1.66.1.tar.gz",
+          "hash": "sha256:7710a8b67469da7af7bf3503c9b68afca5676f832f62f9bda1221e0ce11941d1",
+          "size": 9826774,
+          "upload-time": "2026-10-21T17:02:58.805Z"
+        }
+      },
+      "anchors": [
+        {
+          "artifact_kind": "wheel",
+          "member": "streamlit/__init__.py",
+          "upstream_path": "lib/streamlit/__init__.py",
+          "sha256": "361d17d8d00e918a947c159de807a116fc9b3c671e518a922160bfb279f830f6"
+        },
+        {
+          "artifact_kind": "wheel",
+          "member": "streamlit/errors.py",
+          "upstream_path": "lib/streamlit/errors.py",
+          "sha256": "41e17d90a55b5014f4fb3177df5508717cfb0524af666fc33b75b65d2809283b"
+        },
+        {
+          "artifact_kind": "wheel",
+          "member": "streamlit/runtime/metrics_util.py",
+          "upstream_path": "lib/streamlit/runtime/metrics_util.py",
+          "sha256": "8329b63da65d4d639e7473e7e7d92b3a09c59efe6e784d7a012af200de0f06de"
+        },
+        {
+          "artifact_kind": "sdist",
+          "member": "streamlit-1.66.1/streamlit/__init__.py",
+          "upstream_path": "lib/streamlit/__init__.py",
+          "sha256": "361d17d8d00e918a947c159de807a116fc9b3c671e518a922160bfb279f830f6"
+        },
+        {
+          "artifact_kind": "sdist",
+          "member": "streamlit-1.66.1/streamlit/errors.py",
+          "upstream_path": "lib/streamlit/errors.py",
+          "sha256": "41e17d90a55b5014f4fb3177df5508717cfb0524af666fc33b75b65d2809283b"
+        },
+        {
+          "artifact_kind": "sdist",
+          "member": "streamlit-1.66.1/streamlit/runtime/metrics_util.py",
+          "upstream_path": "lib/streamlit/runtime/metrics_util.py",
+          "sha256": "8329b63da65d4d639e7473e7e7d92b3a09c59efe6e784d7a012af200de0f06de"
+        }
+      ],
+      "texts": [
+        {
+          "upstream_path": "LICENSE",
+          "retained": "distribution/upstream-licenses/streamlit/LICENSE",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+        }
+      ]
+    }
+  ]
+}

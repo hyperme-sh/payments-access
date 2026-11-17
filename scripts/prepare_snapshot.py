@@ -175,6 +175,54 @@ def platform_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
     return rows, files
 
 
+def upstream_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/upstream-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid upstream attribution boundary")
+    packages = {p["name"]: p for p in lock["package"] if "registry" in p.get("source", {})}
+    rows, files = {}, {manifest_path: raw}
+    for row in report["dependencies"]:
+        name = row["name"]
+        if name in rows or name not in packages:
+            raise ValueError("duplicate or unknown upstream package")
+        package = packages[name]
+        if row["version"] != package["version"] or row["source"] != package["source"] or row["tag"] != row["version"]:
+            raise ValueError("upstream package differs from lock")
+        artifacts = row["artifacts"]
+        if set(artifacts) != {"wheel", "sdist"} or artifacts["wheel"] not in package.get("wheels", []) or artifacts["sdist"] != package.get("sdist") or not artifacts["sdist"]:
+            raise ValueError("upstream artifacts differ from lock")
+        if not re.fullmatch(r"[a-f0-9]{40}", row["revision"]) or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", row["repository"]):
+            raise ValueError("invalid upstream source reference")
+        if not row["anchors"] or {a["artifact_kind"] for a in row["anchors"]} != set(artifacts):
+            raise ValueError("incomplete upstream binding")
+        for anchor in row["anchors"]:
+            if not re.fullmatch(r"[a-f0-9]{64}", anchor["sha256"]):
+                raise ValueError("invalid upstream anchor hash")
+            for field in ("member", "upstream_path"):
+                path = Path(anchor[field])
+                if path.is_absolute() or ".." in path.parts or "\\" in anchor[field]:
+                    raise ValueError("unsafe upstream anchor path")
+        if not row["texts"]:
+            raise ValueError("upstream legal texts missing")
+        for text in row["texts"]:
+            relative = Path(text["retained"])
+            target = root / relative
+            boundary = (root / "distribution/upstream-licenses" / name).resolve()
+            member = Path(text["upstream_path"])
+            if relative.is_absolute() or ".." in relative.parts or target.is_symlink() or not target.resolve().is_relative_to(boundary):
+                raise ValueError("upstream legal path escapes boundary")
+            if member.is_absolute() or ".." in member.parts or relative != Path("distribution/upstream-licenses") / name / member:
+                raise ValueError("upstream legal member differs")
+            data = target.read_bytes()
+            if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                raise ValueError("upstream legal text differs")
+            files[relative.as_posix()] = data
+        rows[name] = "version-bound upstream legal text retained; complete obligations unreviewed"
+    return rows, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -217,6 +265,8 @@ def prepare(root: Path, output: Path) -> dict:
     files.update(source_files)
     platforms, platform_files = platform_attribution(root, lock)
     files.update(platform_files)
+    upstream, upstream_files = upstream_attribution(root, lock)
+    files.update(upstream_files)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
@@ -231,7 +281,8 @@ def prepare(root: Path, output: Path) -> dict:
              "visibility": "private access required" if "git" in item.get("source", {}) else "registry or local; not independently verified",
              "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked",
              **({"source_legal_status": sources[item["name"]]["status"]} if item["name"] in sources else {}),
-             **({"platform_legal_inventory": platforms[item["name"]]} if item["name"] in platforms else {})}
+             **({"platform_legal_inventory": platforms[item["name"]]} if item["name"] in platforms else {}),
+             **({"upstream_legal_status": upstream[item["name"]]} if item["name"] in upstream else {})}
             for item in lock["package"]
         ],
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in sorted(files.items())},
