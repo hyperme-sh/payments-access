@@ -111,3 +111,25 @@ obtained copy of the recorded upstream files without installing or executing cod
 Prepared output includes the public license and provenance only, not upstream
 Python code or archive binaries. The verifier itself is not in the prepared source
 snapshot. Complete redistribution, source-history and image review remain open.
+
+### Operator contract matching-runtime supplement
+
+The pinned operator-ban-store revision has no legal text. The owning package at
+`a36ec82f83b4500c420316d2d59c575ac382b18b` now contains original LICENSE and NOTICE
+files. Its entire `src` tree is identical to the locked revision
+`4bac0ba16e029df058498b1926d57c10b9d66e16`; Git tree/blob identities and SHA-256
+values are recorded in `distribution/matching-source-attribution.json`.
+The original legal files are retained from that later licensed package revision.
+
+This is a matching-runtime-only supplement. Packaging metadata and tooling differ,
+and the pinned revision's missing-text status remains unchanged. Neither the pin
+nor the package version changes; complete historical-package, transitive and
+redistribution review remains open. The prepared inventory reports
+`matching_runtime_legal_status` separately, without asserting full clearance.
+
+From the owning checkout, verify existing local Git objects without checking out,
+building or executing either source revision:
+
+    python scripts/verify_git_legal_binding.py distribution/matching-source-attribution.json /path/to/repository --package operator-ban-store
+
+The verifier and external runtime code are not bundled into the prepared snapshot.

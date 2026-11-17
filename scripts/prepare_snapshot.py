@@ -223,6 +223,57 @@ def upstream_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
     return rows, files
 
 
+def matching_source_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/matching-source-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid matching-source attribution boundary")
+    packages = {p["name"]: p for p in lock["package"] if "git" in p.get("source", {})}
+    rows, files = {}, {manifest_path: raw}
+    for row in report["dependencies"]:
+        name = row["name"]
+        if name in rows or name not in packages:
+            raise ValueError("duplicate or unknown matching-source package")
+        package = packages[name]
+        if row["version"] != package["version"] or row["source"] != package["source"] or row["pinned_revision"] != package["source"]["git"].rsplit("#", 1)[-1]:
+            raise ValueError("matching source differs from lock")
+        for field in ("pinned_revision", "licensed_revision", "runtime_tree"):
+            if not re.fullmatch(r"[a-f0-9]{40}", row[field]):
+                raise ValueError("immutable matching-source references required")
+        for field in ("package_path", "runtime_path"):
+            path = Path(row[field])
+            if not row[field] or path.is_absolute() or ".." in path.parts:
+                raise ValueError("unsafe matching-source path")
+        if row["runtime_path"] != row["package_path"] + "/src" or not row["runtime_files"]:
+            raise ValueError("runtime source scope differs")
+        seen = set()
+        for source in row["runtime_files"]:
+            path = Path(source["path"])
+            if source["path"] in seen or path.is_absolute() or ".." in path.parts or not path.is_relative_to(row["runtime_path"]):
+                raise ValueError("runtime source inventory differs")
+            seen.add(source["path"])
+            if source["mode"] not in ("100644", "100755") or not re.fullmatch(r"[a-f0-9]{40}", source["git_blob"]) or not re.fullmatch(r"[a-f0-9]{64}", source["sha256"]):
+                raise ValueError("invalid runtime source hash")
+        if not row["texts"]:
+            raise ValueError("matching-source legal text missing")
+        for text in row["texts"]:
+            member = Path(text["source_path"])
+            relative = Path(text["retained"])
+            target = root / relative
+            boundary = (root / "distribution/matching-source-licenses" / name).resolve()
+            if member.parent != Path(row["package_path"]) or member.name not in ("LICENSE", "NOTICE"):
+                raise ValueError("matching-source legal member differs")
+            if target.is_symlink() or not target.resolve().is_relative_to(boundary) or relative != Path("distribution/matching-source-licenses") / name / member.name:
+                raise ValueError("matching-source legal path escapes boundary")
+            data = target.read_bytes()
+            if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                raise ValueError("matching-source legal text differs")
+            files[relative.as_posix()] = data
+        rows[name] = "matching runtime-only upstream legal texts retained; pinned packaging and complete obligations unreviewed"
+    return rows, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -267,6 +318,8 @@ def prepare(root: Path, output: Path) -> dict:
     files.update(platform_files)
     upstream, upstream_files = upstream_attribution(root, lock)
     files.update(upstream_files)
+    matching, matching_files = matching_source_attribution(root, lock)
+    files.update(matching_files)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
@@ -282,7 +335,8 @@ def prepare(root: Path, output: Path) -> dict:
              "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked",
              **({"source_legal_status": sources[item["name"]]["status"]} if item["name"] in sources else {}),
              **({"platform_legal_inventory": platforms[item["name"]]} if item["name"] in platforms else {}),
-             **({"upstream_legal_status": upstream[item["name"]]} if item["name"] in upstream else {})}
+             **({"upstream_legal_status": upstream[item["name"]]} if item["name"] in upstream else {}),
+             **({"matching_runtime_legal_status": matching[item["name"]]} if item["name"] in matching else {})}
             for item in lock["package"]
         ],
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in sorted(files.items())},
