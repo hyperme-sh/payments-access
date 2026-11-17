@@ -34,3 +34,12 @@ This inventory does not clear redistribution: registry dependencies, inline
 copyright notices and transitive or bundled obligations still need review.
 Fixture wheels exercise package contracts only and do not establish upstream
 licensing. Private access, history clearance and publication remain separate.
+
+`distribution/registry-attribution.json` starts registry attribution with the
+locked HTTPX 0.28.1 and Psycopg 3.3.7 pure-Python wheels. Their downloaded archive
+SHA-256 values were checked against `uv.lock`; the exact contained legal texts
+are retained with member paths and hashes. Snapshot validation binds each record
+to its locked wheel and checks retained bytes. This is two of 184 locked registry
+packages, not all registry distributions or platform variants. Psycopg's retained
+LGPL text does not clear corresponding-source or replacement obligations, nor
+the separate native `psycopg-binary` package and its bundled libraries.

@@ -127,3 +127,34 @@ def test_attribution_rejects_drift(tmp_path, mutation):
     else: report['dependencies'].pop()
     path.write_text(json.dumps(report))
     with pytest.raises(ValueError): snapshot.dependency_attribution(tmp_path, lock)
+
+
+def test_registry_notices_are_retained_without_clearing_other_dependencies(tmp_path):
+    import tomllib
+    rows, files = snapshot.registry_attribution(ROOT, tomllib.loads((ROOT/'uv.lock').read_text()))
+    assert set(rows) == {'httpx', 'psycopg'}
+    result = snapshot.prepare(ROOT, tmp_path/'snapshot')
+    for name, data in files.items():
+        assert (tmp_path/'snapshot'/name).read_bytes() == data
+    binary = next(r for r in result['dependencies'] if r['name'] == 'psycopg-binary')
+    assert binary['license'] == 'unreviewed; redistribution blocked'
+    assert result['publication'] == 'not authorized'
+
+
+@pytest.mark.parametrize('mutation', ['version', 'artifact', 'duplicate', 'empty', 'bytes', 'escape', 'source'])
+def test_registry_notices_reject_drift(tmp_path, mutation):
+    import json
+    import tomllib
+    shutil.copytree(ROOT/'distribution', tmp_path/'distribution')
+    lock = tomllib.loads((ROOT/'uv.lock').read_text())
+    path = tmp_path/'distribution/registry-attribution.json'
+    report = json.loads(path.read_text()); row = report['dependencies'][0]
+    if mutation == 'version': row['version'] = '0.0.0'
+    elif mutation == 'artifact': row['artifact']['hash'] = 'sha256:'+'0'*64
+    elif mutation == 'duplicate': report['dependencies'].append(row)
+    elif mutation == 'empty': row['texts'] = []
+    elif mutation == 'bytes': (tmp_path/row['texts'][0]['retained']).write_text('changed')
+    elif mutation == 'escape': row['texts'][0]['retained'] = '../outside'
+    else: row['texts'][0]['source_path'] = '../outside'
+    path.write_text(json.dumps(report))
+    with pytest.raises(ValueError): snapshot.registry_attribution(tmp_path, lock)
