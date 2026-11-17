@@ -14,6 +14,9 @@ with zipfile.ZipFile(wheel) as archive:
     names = archive.namelist()
     runtime = {name for name in names if '.dist-info/' not in name}
     assert len(names) == len(set(names)) and runtime == set(expected), 'Wheel inventory differs'
+    for legal in ('LICENSE', 'NOTICE'):
+        matches = [name for name in names if name.endswith('.dist-info/licenses/' + legal)]
+        assert len(matches) == 1 and archive.read(matches[0]) == (root/legal).read_bytes(), 'Wheel legal text differs'
     for name, data in expected.items():
         assert archive.read(name) == data, f'Wheel bytes differ: {name}'
 print('Wheel runtime and resources match the current source')

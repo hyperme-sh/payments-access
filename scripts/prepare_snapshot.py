@@ -43,7 +43,7 @@ def prepare(root: Path, output: Path) -> dict:
     config = (root / "pyproject.toml").read_text()
     config, count = re.subn(
         r'(\[tool\.hatch\.build\.targets\.sdist\]\n)include = \[[^\n]*\]',
-        r'\1include = ["/src", "/pyproject.toml", "/uv.lock", "/README.md", "/CONTRIBUTING.md", "/distribution.json"]',
+        r'\1include = ["/src", "/pyproject.toml", "/uv.lock", "/README.md", "/CONTRIBUTING.md", "/LICENSE", "/NOTICE", "/distribution.json"]',
         config,
     )
     if count != 1:
@@ -52,11 +52,15 @@ def prepare(root: Path, output: Path) -> dict:
     files["uv.lock"] = (root / "uv.lock").read_bytes()
     for name in ("README.md", "CONTRIBUTING.md"):
         files[name] = (root / "distribution" / name).read_bytes()
+    for name in ("LICENSE", "NOTICE"):
+        files[name] = (root / name).read_bytes()
+        if not files[name].strip():
+            raise ValueError("owner legal text is empty")
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
         "anonymous_install": "unverified; private dependency access required",
-        "owner_license": "unresolved; no redistribution grant recorded",
+        "owner_license": "Apache-2.0; owner code only; see LICENSE and NOTICE",
         "required_notices": "unresolved pending dependency license review",
         "requirements": project["project"]["dependencies"],
         "build_requirements": project["build-system"]["requires"],
@@ -88,6 +92,13 @@ def verify_artifacts(source: Path, dist: Path) -> None:
     with zipfile.ZipFile(wheel) as archive:
         for name in archive.namelist():
             scan(name, archive.read(name))
+        for legal in ("LICENSE", "NOTICE"):
+            if legal not in expected:
+                continue
+            matches = [name for name in archive.namelist()
+                       if name.endswith(".dist-info/licenses/" + legal)]
+            if len(matches) != 1 or archive.read(matches[0]) != expected[legal]:
+                raise ValueError("wheel owner legal text missing or changed")
     archive_path, = dist.glob("*.tar.gz")
     with tarfile.open(archive_path) as archive:
         members = [m for m in archive.getmembers() if not m.isdir()]

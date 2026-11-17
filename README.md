@@ -139,7 +139,7 @@ registered `payments-access-installed` nightly adapter; accounting coverage
 continues in its existing adapter.
 
 The snapshot's `distribution.json` inventories dependencies and unresolved license
-and notice decisions. No owner license is recorded and private dependencies still
+and notice decisions. Owner code now has Apache-2.0 LICENSE/NOTICE, retained in the prepared source and built distributions. Private dependencies still
 require authorized access. Redistribution and anonymous installation are not
 established. A bounded credential-pattern scan runs over every prepared file;
 this preparation changes no visibility, history, version or publication policy.

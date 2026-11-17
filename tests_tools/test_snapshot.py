@@ -17,7 +17,10 @@ def test_snapshot_excludes_private_material_and_preserves_runtime(tmp_path):
     assert not (target / ".github").exists()
     assert not (target / "releases").exists()
     assert (target / "CONTRIBUTING.md").is_file()
-    assert result["owner_license"].startswith("unresolved")
+    assert result["owner_license"].startswith("Apache-2.0")
+    for name in ("LICENSE", "NOTICE"):
+        assert (target/name).read_bytes() == (ROOT/name).read_bytes()
+    assert "unresolved" in result["required_notices"]
     for path in (ROOT / "src").rglob("*.py"):
         assert (target / path.relative_to(ROOT)).read_bytes() == path.read_bytes()
 
@@ -69,3 +72,28 @@ def test_built_archive_cannot_add_private_files(tmp_path):
     build({"private.whl": b"not allowed"})
     with pytest.raises(ValueError, match="differs"):
         snapshot.verify_artifacts(source, dist)
+
+
+def test_snapshot_refuses_missing_or_changed_wheel_license(tmp_path):
+    import io
+    import tarfile
+    import zipfile
+    source = tmp_path / "source"; source.mkdir()
+    dist = tmp_path / "dist"; dist.mkdir()
+    for name in ("LICENSE", "NOTICE"):
+        (source/name).write_bytes((ROOT/name).read_bytes())
+    with tarfile.open(dist/"sample.tar.gz", "w:gz") as archive:
+        for name in ("LICENSE", "NOTICE"):
+            data=(source/name).read_bytes()
+            item=tarfile.TarInfo("sample/"+name);item.size=len(data)
+            archive.addfile(item,io.BytesIO(data))
+    for mode in ("valid", "missing", "changed"):
+        with zipfile.ZipFile(dist/"sample.whl", "w") as archive:
+            for name in ("LICENSE", "NOTICE"):
+                if mode == "missing" and name == "NOTICE":continue
+                data=b"changed" if mode == "changed" and name == "LICENSE" else (source/name).read_bytes()
+                archive.writestr("sample.dist-info/licenses/"+name,data)
+        if mode == "valid":snapshot.verify_artifacts(source,dist)
+        else:
+            with pytest.raises(ValueError,match="wheel owner legal"):
+                snapshot.verify_artifacts(source,dist)
