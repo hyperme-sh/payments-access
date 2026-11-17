@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "publication_allowed": false,
+  "scope": "Pinned Git dependency legal files only; registry dependencies, inline notices and transitive obligations remain unreviewed. Repository visibility and artifact publication are unchanged.",
+  "dependencies": [
+    {
+      "name": "controlplane-accounting",
+      "version": "0.6.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-billing.git?subdirectory=packages%2Fcontrolplane-accounting&rev=5ea0460ef0ee672f35660f74a12db56cdf11d418#5ea0460ef0ee672f35660f74a12db56cdf11d418"
+      },
+      "repository": "hyperme-sh/controlplane-billing",
+      "revision": "5ea0460ef0ee672f35660f74a12db56cdf11d418",
+      "subdirectory": "packages/controlplane-accounting",
+      "legal_paths": [
+        "LICENSE",
+        "packages/controlplane-accounting/LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-accounting/LICENSE"
+        },
+        {
+          "path": "packages/controlplane-accounting/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-accounting/packages/controlplane-accounting/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-api",
+      "version": "0.23.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-api.git?rev=82fc8c2ca21531f1a3f7a695257b3465c4a347da#82fc8c2ca21531f1a3f7a695257b3465c4a347da"
+      },
+      "repository": "hyperme-sh/controlplane-api",
+      "revision": "82fc8c2ca21531f1a3f7a695257b3465c4a347da",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-api/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-core",
+      "version": "0.1.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-core.git?rev=c46bf282a8f1a605cfb8acb9beafb474c0b1b0c8#c46bf282a8f1a605cfb8acb9beafb474c0b1b0c8"
+      },
+      "repository": "hyperme-sh/controlplane-core",
+      "revision": "c46bf282a8f1a605cfb8acb9beafb474c0b1b0c8",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-core/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-db",
+      "version": "0.1.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-db.git?rev=95ef61433374274f4a4fc287e15982be6357e1cc#95ef61433374274f4a4fc287e15982be6357e1cc"
+      },
+      "repository": "hyperme-sh/controlplane-db",
+      "revision": "95ef61433374274f4a4fc287e15982be6357e1cc",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-db/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-events",
+      "version": "0.1.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-events.git?rev=2a49f9af5f6c4dc9d6c4ddebc83c41d6331e2c87#2a49f9af5f6c4dc9d6c4ddebc83c41d6331e2c87"
+      },
+      "repository": "hyperme-sh/controlplane-events",
+      "revision": "2a49f9af5f6c4dc9d6c4ddebc83c41d6331e2c87",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-events/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-identity",
+      "version": "0.15.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-identity.git?rev=127d15fce7c3af8d8f8e239fb306ce88de76f02a#127d15fce7c3af8d8f8e239fb306ce88de76f02a"
+      },
+      "repository": "hyperme-sh/controlplane-identity",
+      "revision": "127d15fce7c3af8d8f8e239fb306ce88de76f02a",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-identity/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "controlplane-tenancy",
+      "version": "0.14.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/controlplane-tenancy.git?rev=f252909af772b2c820555af36de456d46f17cfcb#f252909af772b2c820555af36de456d46f17cfcb"
+      },
+      "repository": "hyperme-sh/controlplane-tenancy",
+      "revision": "f252909af772b2c820555af36de456d46f17cfcb",
+      "subdirectory": "",
+      "legal_paths": [
+        "LICENSE"
+      ],
+      "texts": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "retained": "distribution/dependency-licenses/controlplane-tenancy/LICENSE"
+        }
+      ],
+      "status": "upstream legal texts retained; transitive attribution unreviewed"
+    },
+    {
+      "name": "operator-ban-store",
+      "version": "0.1.0",
+      "source": {
+        "git": "https://github.com/hyperme-sh/user-service.git?subdirectory=core%2Fuser-service%2Fcontracts&rev=4bac0ba16e029df058498b1926d57c10b9d66e16#4bac0ba16e029df058498b1926d57c10b9d66e16"
+      },
+      "repository": "hyperme-sh/user-service",
+      "revision": "4bac0ba16e029df058498b1926d57c10b9d66e16",
+      "subdirectory": "core/user-service/contracts",
+      "legal_paths": [],
+      "texts": [],
+      "status": "no legal text at pinned revision; redistribution unresolved"
+    }
+  ]
+}
