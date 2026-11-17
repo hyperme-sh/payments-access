@@ -131,6 +131,50 @@ def source_attribution(root: Path, lock: dict, wheels: dict) -> tuple[dict, dict
     return rows, files
 
 
+def platform_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/platform-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid platform attribution boundary")
+    packages = {p["name"]: p for p in lock["package"] if "registry" in p.get("source", {})}
+    rows, files = {}, {manifest_path: raw}
+    for row in report["dependencies"]:
+        name = row["name"]
+        if name in rows or name not in packages:
+            raise ValueError("duplicate or unknown platform package")
+        package = packages[name]
+        if row["version"] != package["version"] or row["source"] != package["source"]:
+            raise ValueError("platform package differs from lock")
+        expected = {w["url"]: w for w in package.get("wheels", [])}
+        seen = set()
+        for item in row["artifacts"]:
+            artifact = item["artifact"]
+            url = artifact["url"]
+            if url in seen or expected.get(url) != artifact:
+                raise ValueError("platform artifact differs from lock")
+            seen.add(url)
+            filename = url.rsplit("/", 1)[-1].removesuffix(".whl")
+            for text in item["texts"]:
+                relative = Path(text["retained"])
+                target = root / relative
+                boundary = (root / "distribution/platform-licenses" / name / filename).resolve()
+                member = Path(text["source_path"])
+                if relative.is_absolute() or ".." in relative.parts or target.is_symlink() or not target.resolve().is_relative_to(boundary):
+                    raise ValueError("platform legal path escapes boundary")
+                if member.is_absolute() or ".." in member.parts or relative != Path("distribution/platform-licenses") / name / filename / member:
+                    raise ValueError("platform legal member differs")
+                data = target.read_bytes()
+                if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                    raise ValueError("platform legal text differs")
+                files[relative.as_posix()] = data
+        if not expected or seen != set(expected):
+            raise ValueError("platform artifact coverage differs from lock")
+        rows[name] = {"artifacts": len(seen), "artifacts_with_legal_text": sum(bool(a["texts"]) for a in row["artifacts"]),
+                      "status": "artifact legal-file inventory only; source and complete obligations unreviewed"}
+    return rows, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -171,6 +215,8 @@ def prepare(root: Path, output: Path) -> dict:
     attribution.update(registry)
     sources, source_files = source_attribution(root, lock, registry)
     files.update(source_files)
+    platforms, platform_files = platform_attribution(root, lock)
+    files.update(platform_files)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
@@ -184,7 +230,8 @@ def prepare(root: Path, output: Path) -> dict:
              "source": item.get("source"),
              "visibility": "private access required" if "git" in item.get("source", {}) else "registry or local; not independently verified",
              "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked",
-             **({"source_legal_status": sources[item["name"]]["status"]} if item["name"] in sources else {})}
+             **({"source_legal_status": sources[item["name"]]["status"]} if item["name"] in sources else {}),
+             **({"platform_legal_inventory": platforms[item["name"]]} if item["name"] in platforms else {})}
             for item in lock["package"]
         ],
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in sorted(files.items())},
