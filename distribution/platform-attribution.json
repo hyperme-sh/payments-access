@@ -2443,6 +2443,2328 @@
           ]
         }
       ]
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifacts": [
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/9d/f4/035513d4117049066b4779dc3b7c0c0fdad175fa13731c9f4003f1cd1478/cffi-2.1.1-cp313-cp313-ios_13_0_arm64_iphoneos.whl",
+            "hash": "sha256:b5bdfd1c873d4e093aabc0ca84c4ca6dbc4f752afb5c86f146d9742580c9da2e",
+            "size": 194248,
+            "upload-time": "2026-08-03T21:19:59.399Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-ios_13_0_arm64_iphoneos/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/76/af/2aeb4dbb5fc41a04161ae9ff1518de7cec08e164f44a8ce6a4cf7fd2cd1d/cffi-2.1.1-cp313-cp313-ios_13_0_arm64_iphonesimulator.whl",
+            "hash": "sha256:31348097ff5bbe827ccc41795d4dd099d9f0625e7def00ee653c137a490c2a6c",
+            "size": 196908,
+            "upload-time": "2026-08-03T21:20:00.746Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-ios_13_0_arm64_iphonesimulator/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a7/46/2e5fdde8555706dd98139a910ca11be02809f3f605ce956f655d0214e100/cffi-2.1.1-cp313-cp313-macosx_10_15_x86_64.whl",
+            "hash": "sha256:9d2055050ea716bd38b7f7f1579c275386646b4894c155a3e2f3cd62ed41b7c6",
+            "size": 184805,
+            "upload-time": "2026-08-03T21:20:02.02Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-macosx_10_15_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/55/41/4c7042f317b9217502988f0873af87e16ad606dc20f84e546e3e6ce9764c/cffi-2.1.1-cp313-cp313-macosx_11_0_arm64.whl",
+            "hash": "sha256:19ee6127ee34de7d83ce3d371ebc5ed91addbdcc39f9ab15ce4eb35a4e534971",
+            "size": 184764,
+            "upload-time": "2026-08-03T21:20:03.141Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-macosx_11_0_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/43/1f/1c3d90d91811c8f86ced9ed637956c54bfe5b79ca98fe976d7f8c8979f6b/cffi-2.1.1-cp313-cp313-manylinux1_i686.manylinux2014_i686.manylinux_2_17_i686.manylinux_2_5_i686.whl",
+            "hash": "sha256:6a8dddef476fab96d066d578fc88526767b836ab5ab21754e1d5bf3879c31c7c",
+            "size": 214722,
+            "upload-time": "2026-08-03T21:20:04.377Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-manylinux1_i686.manylinux2014_i686.manylinux_2_17_i686.manylinux_2_5_i686/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/37/6f/3b5ce4c3b2192d250f04908f2bfd91ef34552ec8f7716a5d4abdb8d67bb2/cffi-2.1.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+            "hash": "sha256:f16c709686a78c727bbbf059f92b0bf41c6fc60deec706d2dc19f529175a6125",
+            "size": 222369,
+            "upload-time": "2026-08-03T21:20:05.544Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/02/10/4b3c75dde3d9663c9e02ba05c2668b954f671d4bbe346413ca8c696b295a/cffi-2.1.1-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl",
+            "hash": "sha256:fcd22650c908d7b7da162bbfaab594a1227a15d1643a98c68b122ac642fa2264",
+            "size": 210175,
+            "upload-time": "2026-08-03T21:20:06.75Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/df/62/14f74b9543e605d17701dc797b815958b8bb70b7624ce1b832ddad48ed6c/cffi-2.1.1-cp313-cp313-manylinux2014_s390x.manylinux_2_17_s390x.whl",
+            "hash": "sha256:aa9511c62d14da7aacc9b4bf51f3f697a621e83b2d6919008243c3aad168eea3",
+            "size": 208670,
+            "upload-time": "2026-08-03T21:20:08.04Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-manylinux2014_s390x.manylinux_2_17_s390x/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/95/95/86342356ff5953b3fb06f7ef7c5bee212d45e770abc7218d451b9148313c/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "hash": "sha256:a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+            "size": 221824,
+            "upload-time": "2026-08-03T21:20:09.274Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/eb/ff/7b3429ff53aafe931ed8a5fc69f481bbef7ba6de87ddcbb63d08f483f613/cffi-2.1.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:a2d7755bef5a12ed488f4ef1f1b69ee9191d7396083b755a5d2295f6edb4768b",
+            "size": 225148,
+            "upload-time": "2026-08-03T21:20:10.7Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-musllinux_1_2_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/34/34/a95870b9221e09cf4f2ce3178b1a210abdfe63a1bd357da940418d7b8d15/cffi-2.1.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:e0bcb7e0f677f543555d2adff3bf19c05f66cdb4796e5ff602442ab2fe3c4ef7",
+            "size": 223564,
+            "upload-time": "2026-08-03T21:20:12.165Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-musllinux_1_2_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/70/ea/839b50531021a647fb5e929f72cf97bc1ff702b5472166164b5b6e76b851/cffi-2.1.1-cp313-cp313-win32.whl",
+            "hash": "sha256:334644fbac4eff73d985a17a91226df55d0f394160c4cfb880e084c8f7161cac",
+            "size": 175263,
+            "upload-time": "2026-08-03T21:20:13.559Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-win32/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/60/a6/8b149b2c3f2e11aaa1618ef64500b45f50f22c57a977a4dff1aff1f91042/cffi-2.1.1-cp313-cp313-win_amd64.whl",
+            "hash": "sha256:1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d",
+            "size": 185688,
+            "upload-time": "2026-08-03T21:20:14.69Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-win_amd64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/01/9a/11f687cb39d6a3504060d5242f04f48c735afb4d3d533958a20594890cb2/cffi-2.1.1-cp313-cp313-win_arm64.whl",
+            "hash": "sha256:63bbfd5ded17c4840ac07cd8f1c21ba9d9708141f840b324f422f41b207e3973",
+            "size": 180078,
+            "upload-time": "2026-08-03T21:20:15.917Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp313-cp313-win_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/d3/7b/d6bbf82b8b96e7391438898c42f5bd96dd02030fd5b64937d248220003e2/cffi-2.1.1-cp314-cp314-ios_13_0_arm64_iphoneos.whl",
+            "hash": "sha256:7dbb61fe3a7699468030f71bbe5f8a0e326a151daa91beb11a6fc1f980c55e1c",
+            "size": 194064,
+            "upload-time": "2026-08-03T21:20:17.148Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-ios_13_0_arm64_iphoneos/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/94/e6/bcc91b283be94735e268487a054004f0aa19947b6348fa367db53230abc8/cffi-2.1.1-cp314-cp314-ios_13_0_arm64_iphonesimulator.whl",
+            "hash": "sha256:f24fb43132a4c6b4cb4eb029492919b2db645be6808d738f244fd146c03c32cb",
+            "size": 196720,
+            "upload-time": "2026-08-03T21:20:18.268Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-ios_13_0_arm64_iphonesimulator/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/d9/99/c4b0c17cacdc9c3b8f280026286a9826d6a208c0f047591a3c3ce99b91fd/cffi-2.1.1-cp314-cp314-macosx_10_15_x86_64.whl",
+            "hash": "sha256:d28630f5854ab07ab1fd4aba756de52326c82e6be15d414b12793f1975048b54",
+            "size": 184964,
+            "upload-time": "2026-08-03T21:20:19.708Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-macosx_10_15_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/b3/a9/9db617d05d7367c1ad0ab00b3aa6e6f9281edd689b4ee9ea0e5a84e89c97/cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl",
+            "hash": "sha256:661c298b4821edebead0c91edd2b00374d67ad7c5a1f7a91d4442633b79d6a72",
+            "size": 184962,
+            "upload-time": "2026-08-03T21:20:20.833Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-macosx_11_0_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/67/b8/b42132ca113dc567d37684437b46ca1dafc885902b02a110a02d5b511857/cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+            "hash": "sha256:58acb8ab8e295e6c5ea12f888cbb13cf21511ef2a3303a23f4325c29d17fe5c1",
+            "size": 222328,
+            "upload-time": "2026-08-03T21:20:22.118Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/80/10/c5c0cbf0a657aecf59ef511409734230bf556f05a0d6c9eed7aa5c0a0166/cffi-2.1.1-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl",
+            "hash": "sha256:456a61fa52d579ebf9df2e9552ead5129855dbaff6c1e5a9b1bc408809bdc062",
+            "size": 209985,
+            "upload-time": "2026-08-03T21:20:23.401Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/d5/6c/bfa0b87b03b9238148beca990292843c9396ba069b54496596594173de7b/cffi-2.1.1-cp314-cp314-manylinux2014_s390x.manylinux_2_17_s390x.whl",
+            "hash": "sha256:a4f00aa42f75d6e4595e8866e748cc1705adc0cddfeb2ca86d0d03993d63ba03",
+            "size": 208530,
+            "upload-time": "2026-08-03T21:20:24.628Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-manylinux2014_s390x.manylinux_2_17_s390x/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e9/02/4e7d553a7ac4b4238b38b3c1b80d486e9d4436f8d2acbf87a0997fe3f402/cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "hash": "sha256:b0431303acaea1089ad4b3e9ce4e6518193def1118d4073ca848635ee4ea2e96",
+            "size": 221525,
+            "upload-time": "2026-08-03T21:20:25.758Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/82/1d/a4aaf9babd75acb4d5f223bff71533bee748dd770a382619a798960ee9ba/cffi-2.1.1-cp314-cp314-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:64faea20f4e2613363a1a9b9c7dd73058f3ecd00133a511e72ad7c511658f527",
+            "size": 225053,
+            "upload-time": "2026-08-03T21:20:26.985Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-musllinux_1_2_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/81/10/5dc0e7bdd18e22107054288283380fc97a06ae3f1656a106908d666a3c88/cffi-2.1.1-cp314-cp314-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:5c58fe613dc5e5336357eff555824a314d8e43282600435c8d1cb6a7a2fedd13",
+            "size": 223213,
+            "upload-time": "2026-08-03T21:20:28.277Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-musllinux_1_2_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0b/e9/d0061c364cde06ee43168a0d076ac1da512cbc380d44767b844ba34fe2b6/cffi-2.1.1-cp314-cp314-win32.whl",
+            "hash": "sha256:1a18a57b58cfb21fc28d72e876acf10eaed67a1ed96226f92af4df681d571c4c",
+            "size": 177682,
+            "upload-time": "2026-08-03T21:20:44.288Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-win32/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a7/06/1c3e01e3ba14c39f6d10bfbac52753b7e22259e38088e5cfe1d704918690/cffi-2.1.1-cp314-cp314-win_amd64.whl",
+            "hash": "sha256:3222ba5d678f80a030e6afbcc33dc1ae5cb45facabb61cee2c7016b8432fde48",
+            "size": 187949,
+            "upload-time": "2026-08-03T21:20:45.623Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-win_amd64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/87/5b/da4e39efe18eeb89cf580ea9cfc66b6a7c3eadb808fc0cc1d3a295cb5a5d/cffi-2.1.1-cp314-cp314-win_arm64.whl",
+            "hash": "sha256:ab36d55f9ed2d067327667c2fea18dda018eb628dd6347aa01dda6cf1f5d3836",
+            "size": 182947,
+            "upload-time": "2026-08-03T21:20:46.955Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314-win_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/23/59/40338bf421c5accea1d45158170c87006ef1cd371b05c077e76476949728/cffi-2.1.1-cp314-cp314t-macosx_10_15_x86_64.whl",
+            "hash": "sha256:7750c6449dff7864bb9bb27ddfb0267756189201a3afc911d82b3caacd70dfc3",
+            "size": 188504,
+            "upload-time": "2026-08-03T21:20:29.495Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-macosx_10_15_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7d/47/5ecf1023850036e674c77ec4de86182d309ae344e39e7cba984b7df5d647/cffi-2.1.1-cp314-cp314t-macosx_11_0_arm64.whl",
+            "hash": "sha256:0beceaabe56af686895136a2de78db54ecd8e4046b236b8fd6d6cb61389e9bf2",
+            "size": 188259,
+            "upload-time": "2026-08-03T21:20:31.291Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-macosx_11_0_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/2a/9c/92934c3bea9f785b23eba304538c0b4d37a2a96d2431eb3a1bc87a11aa19/cffi-2.1.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+            "hash": "sha256:49cbc70e6542d4ccccb936558d1064a8012541e78f821f955cff24e357776c94",
+            "size": 223864,
+            "upload-time": "2026-08-03T21:20:32.571Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/4d/45/ba4c93527bc38616a8bd36488acb69a2212d60486794f0c1f318949bbb76/cffi-2.1.1-cp314-cp314t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl",
+            "hash": "sha256:e2d65b31f36619cda3999b78b2aa9632e76b78448e7a56fc4240824200e7c4fc",
+            "size": 211538,
+            "upload-time": "2026-08-03T21:20:33.808Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-manylinux2014_ppc64le.manylinux_2_17_ppc64le/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/80/e9/b6ef565e452acb932fb0cb5443f44a78efbd1233e566f02b5a83855e9115/cffi-2.1.1-cp314-cp314t-manylinux2014_s390x.manylinux_2_17_s390x.whl",
+            "hash": "sha256:28907ab9bfb6aa13184cfc17c6b8e1023c5ab6fd7076d8c20a35e59fe04f8f29",
+            "size": 210688,
+            "upload-time": "2026-08-03T21:20:34.974Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-manylinux2014_s390x.manylinux_2_17_s390x/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/9a/95/eff5f0cee78d2eabc7eebffec40d3fc1876b5f3c95582e018bb4b99601f2/cffi-2.1.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "hash": "sha256:51b31d1c98274844cfd7838ce00bfc27c7423a4dc00fc0772fc3331c2cc90676",
+            "size": 223803,
+            "upload-time": "2026-08-03T21:20:36.564Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/fa/01/579d39fb8bef00a335a23d83757b44feb24cd6345a2c451b64cb67b9c362/cffi-2.1.1-cp314-cp314t-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:5e7cecbaadb83884793e05828cee59b210b24583b9c7425d0ba6a754fe22eb4e",
+            "size": 226763,
+            "upload-time": "2026-08-03T21:20:37.816Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-musllinux_1_2_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/8d/b0/0b44f47c60b01b57b6e2bbd92343f13a85a1d93bc46ccf6e47e244acd99c/cffi-2.1.1-cp314-cp314t-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:25792eac27877609e7bb06d42ff88278a6624fff2ba9bbb523c09616b117e80f",
+            "size": 225688,
+            "upload-time": "2026-08-03T21:20:38.959Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-musllinux_1_2_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/eb/d2/3b7176cb570a1d3e27faf67b72f591af508036e0d8b2be2ef9af9e8c84bb/cffi-2.1.1-cp314-cp314t-win32.whl",
+            "hash": "sha256:8ef53b2de9bcb9197d31854256575d59dbac0cba72ac627bb291ef5eceb74be4",
+            "size": 182868,
+            "upload-time": "2026-08-03T21:20:40.388Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-win32/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/56/78/31f00c1bcd97c9bbf55f1bfdf5bc809a5de8887473e90bb9960dca825e80/cffi-2.1.1-cp314-cp314t-win_amd64.whl",
+            "hash": "sha256:616f097f2fe415bc92a247f02e11f634e1f9e9a83d327e3c915c15089c87869e",
+            "size": 194104,
+            "upload-time": "2026-08-03T21:20:41.725Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-win_amd64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7b/1b/58496f2ed0a35de575250c02a43ab3cc2c04d494a88fed31c1cabc0fd176/cffi-2.1.1-cp314-cp314t-win_arm64.whl",
+            "hash": "sha256:ad2c86c495b899d862ea0f4b42891b8713a3bd45dd4105c7fd51c2a72f39f3a5",
+            "size": 186402,
+            "upload-time": "2026-08-03T21:20:43.042Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp314-cp314t-win_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/c1/8f/9ebe220eab48a093d1a5a5e339ab0dc7316eef3bb04d63c42f0251b61f50/cffi-2.1.1-cp315-cp315-ios_13_0_arm64_iphoneos.whl",
+            "hash": "sha256:dddad92b554513a31f272570678ba307fb9f618f05e3d4a5eacafff9eae03e1d",
+            "size": 194043,
+            "upload-time": "2026-08-03T21:20:48.179Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-ios_13_0_arm64_iphoneos/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ff/69/844bad3ece306c4782c2ecb93597035b6690d48704b803914c199da1e8b3/cffi-2.1.1-cp315-cp315-ios_13_0_arm64_iphonesimulator.whl",
+            "hash": "sha256:da0e573f9f97159390c89d9f1a9e41908b66d408cc5b58d08cf3847d844c531b",
+            "size": 196737,
+            "upload-time": "2026-08-03T21:20:49.457Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-ios_13_0_arm64_iphonesimulator/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/1b/8a/af668013284634733f02d683458a0728739c7d6ddb5e14cb0c20832266fe/cffi-2.1.1-cp315-cp315-macosx_10_15_x86_64.whl",
+            "hash": "sha256:fb92203a88b3d3053034db775110081c49d28be6551923805e039924093761e4",
+            "size": 184933,
+            "upload-time": "2026-08-03T21:20:50.639Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-macosx_10_15_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0c/75/2f5207ff6d1a613133b23a5203cc0c2a628313b5eb3974d7956ae3c57950/cffi-2.1.1-cp315-cp315-macosx_11_0_arm64.whl",
+            "hash": "sha256:2ae64be792b8966f2c69538199728b290e34726562896df1e5dc8ffd8d8188e8",
+            "size": 185002,
+            "upload-time": "2026-08-03T21:20:52.173Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-macosx_11_0_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e2/31/9e1313b0a6e30e91b3b3d3fff51ae99c857c07738e3afcce1f7334e1b7ab/cffi-2.1.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+            "hash": "sha256:507a24c282e0f42f8ed737cf048572cbf580468da5555764a8331735e9c736b6",
+            "size": 222271,
+            "upload-time": "2026-08-03T21:20:53.462Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/50/e3/f6234a833e6e08c7007003074723c406559eecf9b48dfc97471e5a8eb7a0/cffi-2.1.1-cp315-cp315-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl",
+            "hash": "sha256:246fa40ce8645a614ff682e0b70f37134e460eaf93a775e0cbe3cca585a67a80",
+            "size": 209919,
+            "upload-time": "2026-08-03T21:20:54.783Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-manylinux2014_ppc64le.manylinux_2_17_ppc64le/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0d/fc/5f74e293fced6edb51af3a46c4ccf6c23c9943774ecb375ddbd522c76add/cffi-2.1.1-cp315-cp315-manylinux2014_s390x.manylinux_2_17_s390x.whl",
+            "hash": "sha256:471cee653ae88de62096552e6d24ccb4a5adb8c8c9f10b5054d0122c15bf2779",
+            "size": 208529,
+            "upload-time": "2026-08-03T21:20:56.066Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-manylinux2014_s390x.manylinux_2_17_s390x/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/44/16/29e6d01b388bef055ecd6ca8244b3f4d336bd09e92d5d892187b9601084e/cffi-2.1.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "hash": "sha256:aeae0e330c9f6acd681f647d46cefd30c29f93e3392882e792e82080c9691399",
+            "size": 221630,
+            "upload-time": "2026-08-03T21:20:57.336Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a4/18/fa7f1f6857d5eb88a4ca99ffcbfb7c387a287ccc154c64a73e86314745d7/cffi-2.1.1-cp315-cp315-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:42a494cee34437f05546455144f2b5d9ac09b1face62bcfce597d2e521066688",
+            "size": 225134,
+            "upload-time": "2026-08-03T21:20:58.675Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-musllinux_1_2_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e0/9f/e8e3dfa04a1b4c241f8c91faacad872b4d4efd051d49764ad4e2fd4b9fea/cffi-2.1.1-cp315-cp315-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:cc572dace3f60ef98d7b12ff411d20f5362feb31a0439eab0085bbfd349982d7",
+            "size": 223197,
+            "upload-time": "2026-08-03T21:20:59.968Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-musllinux_1_2_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/f8/7e/8debeb04f1ab9fe2a6963964cd6f1aaf7192627b83926586a6a4e089c9fa/cffi-2.1.1-cp315-cp315-win32.whl",
+            "hash": "sha256:4f42141fc14250de6dde5ee7ea4432be017252d91f19c5ad043c084cea629cac",
+            "size": 177683,
+            "upload-time": "2026-08-03T21:21:14.901Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-win32/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e0/31/5158704cc474ab65c1647932e88be78dc0873f47130e253be38bcaf13d01/cffi-2.1.1-cp315-cp315-win_amd64.whl",
+            "hash": "sha256:e6e8cff14d6fb0be70a09c0bdc58096f501952d04624ebf867e0e56da2df8960",
+            "size": 187897,
+            "upload-time": "2026-08-03T21:21:16.108Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-win_amd64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/cc/4b/b3a2da8570c704ffc0f9762cdc3ec0f02c8573798e0b5cf7f11c82bbb70f/cffi-2.1.1-cp315-cp315-win_arm64.whl",
+            "hash": "sha256:27350daa11d4f10c540e6e89dada4c54feb7256ad03e9a4dc075ebad7ba360d1",
+            "size": 182935,
+            "upload-time": "2026-08-03T21:21:17.271Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315-win_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/d0/ef/5443574510a1207e6f6bc38ba6e1f1de36cb48fef07b2728bb896a21f430/cffi-2.1.1-cp315-cp315t-macosx_10_15_x86_64.whl",
+            "hash": "sha256:c26608d2222fb1e94487e4a387d85f13eb55d5ed725cb25a0c589ac4ee60e7bc",
+            "size": 188464,
+            "upload-time": "2026-08-03T21:21:01.163Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-macosx_10_15_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7e/ae/a56fa8c4686ad50e148fcbc8d3ae0d03915ff5c30d795058988c24118cef/cffi-2.1.1-cp315-cp315t-macosx_11_0_arm64.whl",
+            "hash": "sha256:4be96343e422f2dfcd12ab5c9f5aebe03f82f737c6bffeca6830b3875cb44aab",
+            "size": 188262,
+            "upload-time": "2026-08-03T21:21:02.382Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-macosx_11_0_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/53/b2/6187f46f2912276a3ae284076109cc5c8680482f11f766ccf26db4a86427/cffi-2.1.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+            "hash": "sha256:937c0052c05a31ca1daf18de3158eed4dbfcb9cc107adbea227728d647be701e",
+            "size": 223779,
+            "upload-time": "2026-08-03T21:21:03.553Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/8a/f6/c3ad28bd19f77047a03084424fbd4cbe997303267c14423737324be0385d/cffi-2.1.1-cp315-cp315t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl",
+            "hash": "sha256:df423d40ee8654634421812bc3b196da3f9bd7d32929da813f8394c4348a5358",
+            "size": 211520,
+            "upload-time": "2026-08-03T21:21:04.863Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-manylinux2014_ppc64le.manylinux_2_17_ppc64le/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a0/cd/ccac9013a5bd9fd764de118674ab9c805b5ca10c19270d90ee273f8b2240/cffi-2.1.1-cp315-cp315t-manylinux2014_s390x.manylinux_2_17_s390x.whl",
+            "hash": "sha256:a730a083190634c65cca36ba5f489531576ebd79bcd5c8e172130f6453127231",
+            "size": 210673,
+            "upload-time": "2026-08-03T21:21:06.223Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-manylinux2014_s390x.manylinux_2_17_s390x/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/52/86/2976131c639aead931c5bee5aba67e4b09fbeb8018b6f282f70803f923a7/cffi-2.1.1-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "hash": "sha256:363e05fa78e15116c3c32c210ee36884fd6b9afa6d440e47112c3bd511d64cb6",
+            "size": 223835,
+            "upload-time": "2026-08-03T21:21:07.539Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ac/0c/33a7aeab2f9c76918c52e084beb39c570db3588133412929e8ec06fab90b/cffi-2.1.1-cp315-cp315t-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:770de9db11e84213beec501cfcaa013b019820ca881e03344dea5844f7876d94",
+            "size": 226705,
+            "upload-time": "2026-08-03T21:21:08.774Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-musllinux_1_2_aarch64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e3/26/2cde30fdde421130bfc18f70395731a6e6b2053c6a1978a5258ff04e72fa/cffi-2.1.1-cp315-cp315t-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:7da0c5eff80f0197f3b3d1232ec5a682a9325f4ae9016a78f5f5ca35f9ced1f5",
+            "size": 225539,
+            "upload-time": "2026-08-03T21:21:09.911Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-musllinux_1_2_x86_64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/6d/cd/a361394c94b2129d604bb846f624a8e88255a3ee33129c434a00d715e64f/cffi-2.1.1-cp315-cp315t-win32.whl",
+            "hash": "sha256:06c72bb76605a4b0cd0aad6930b69d4baf7dd5d806cfc409b824191099700e66",
+            "size": 182707,
+            "upload-time": "2026-08-03T21:21:11.226Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-win32/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/9b/b5/ba2b299993c26577d529b6ae29841f9e15b9fcf004d65f423f4fcf94ade9/cffi-2.1.1-cp315-cp315t-win_amd64.whl",
+            "hash": "sha256:d9c275eaacd24aa73f94ffd6de08fc3f932424d8b6c376f4bed7cde376fe7bc3",
+            "size": 193772,
+            "upload-time": "2026-08-03T21:21:12.39Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-win_amd64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/aa/29/35e016098c814cd93de9cd320c66b5bfba14dc6ecedd3cb518fa7c408c69/cffi-2.1.1-cp315-cp315t-win_arm64.whl",
+            "hash": "sha256:d18e5ac0f2f03f4f518d3e23db0f0cad7faa1da8620e9c09461d443bbf6e6692",
+            "size": 186360,
+            "upload-time": "2026-08-03T21:21:13.636Z"
+          },
+          "texts": [
+            {
+              "source_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+              "retained": "distribution/platform-licenses/cffi/cffi-2.1.1-cp315-cp315t-win_arm64/cffi-2.1.1.dist-info/licenses/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifacts": [
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a9/56/f8ad2546150168858c16915c452b00eecb79597597524d1ad6ae14ad4eab/orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+            "hash": "sha256:64e8f345048d988c8b68d3882e5d41028fca1219a9939b32e4a77be34c8ae8e3",
+            "size": 222892,
+            "upload-time": "2026-10-07T14:08:37.495Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/1f/19/725d23160b2471a3f27026c55bb79af34687652d8be8f5f583cee5dcd42f/orjson-3.13.0-cp313-cp313-macosx_15_0_arm64.whl",
+            "hash": "sha256:ded33b972cffdaf4ca0ac917338ab61d2bb10d68987dbcae641c313fbfdbf499",
+            "size": 123319,
+            "upload-time": "2026-10-07T14:08:38.989Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ac/08/e5d81a00b22c73dfcb60d80da3bd92d5a7684346593536565f184dbae3c9/orjson-3.13.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l.whl",
+            "hash": "sha256:45e34deb3437509f4ec9888dd9ee5dc426cfe21be10f1eb4ea3a9e4d33034f9e",
+            "size": 113196,
+            "upload-time": "2026-10-07T14:08:40.383Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/67/78/fda6117c69a43e470b1e9dff38dd8c5f0bc6fd8a47e4d4561ab023039335/orjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686.whl",
+            "hash": "sha256:9825b954155b345c4759f24e5f8d652b9aec2261bb5d4e1abe06bba0a1200535",
+            "size": 130245,
+            "upload-time": "2026-10-07T14:08:41.878Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/6d/31/d0cfebd456defb234414795ae7599696bf124843dfe077d0c9ece0c93554/orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+            "hash": "sha256:b081f0e7b600ff24513dec4ca75507fa05e904607847e386e8310d5b7b96b6c7",
+            "size": 128981,
+            "upload-time": "2026-10-07T14:08:43.716Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/45/46/f8d83189ff5b7b2ff225a58c5908618cc4e86afe09e65d17a30ac68c9da4/orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+            "hash": "sha256:cbed5f4c4b88d94bcc36115f4c3bb3aa25da1563a5c3328aa3acebce2b083040",
+            "size": 130370,
+            "upload-time": "2026-10-07T14:08:45.132Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e6/6a/d6344c305003ea826b3fa0482645a897a3cd6d477ed74e1fe15d3322cb23/orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:e9b61676116f755126b90e740a9cff36b91562f47ec330056cc88cc3b9f02f4b",
+            "size": 134595,
+            "upload-time": "2026-10-07T14:08:46.63Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/9f/52/d73fa44f88d53e02d10de1cf77c16ed13204ff5bca47e1692da6b406619c/orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:3ef75ed7e81dae34a3649f82df52cd85f9ac839a7d6ec78ab355b33b3b27ef7f",
+            "size": 126513,
+            "upload-time": "2026-10-07T14:08:48.111Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/fb/f8/bcfc50b4ab851c4f9c0ee62f52bf3b28f0bcd0d9fe08e0ad98d4585148db/orjson-3.13.0-cp313-cp313-win_amd64.whl",
+            "hash": "sha256:4ee06e53b998c71ce3eb93b86222912fdd9dcced685ac64d4525d36fac338ea4",
+            "size": 121371,
+            "upload-time": "2026-10-07T14:08:49.549Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7b/7a/d6927845712ec2b1e89263cd12d7203531db185dbad67f914226f2fca156/orjson-3.13.0-cp313-cp313-win_arm64.whl",
+            "hash": "sha256:89efecad02515df7f318d0613b5dfd6d2a1acd323a2b8294712789a715945525",
+            "size": 126134,
+            "upload-time": "2026-10-07T14:08:51.118Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp313-cp313-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/f0/10/98b5a3cdc086abf78d8cd20bb0cba124485d4b6a745722197bd209d967a5/orjson-3.13.0-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+            "hash": "sha256:a7bfc7db961c7d96cb75889dc6a1e4ae1e91d87ee61da564f582bd742b8dfeef",
+            "size": 222889,
+            "upload-time": "2026-10-07T14:08:52.673Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/22/7c/7728c5280ab5202f4891ff4b0b96e2e1dbd5520dfee53edf083c54409a64/orjson-3.13.0-cp314-cp314-macosx_15_0_arm64.whl",
+            "hash": "sha256:91d933e668ff0ffe164d7c2daec36beba6d1ce7fadb71538fbe142a71f8a1e6e",
+            "size": 123312,
+            "upload-time": "2026-10-07T14:08:54.25Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a9/a5/d9a44321e6f66c0f64b45be587395f87ad94cb447bce7d92286f6b97d46a/orjson-3.13.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l.whl",
+            "hash": "sha256:6c8bfe728b81b0fd58a3c7f3f9c5a113f87f2992c9948e0f28707aafd737c0bc",
+            "size": 113146,
+            "upload-time": "2026-10-07T14:08:55.803Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/80/da/d95c80d413f288feb471e16d82e5c1512d2439728e3bac917d058c31f098/orjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686.whl",
+            "hash": "sha256:e8e05549f3b30f9d8a8e28c5aba11cc2a4b90b90961ec685ca58444b0815fc09",
+            "size": 130348,
+            "upload-time": "2026-10-07T14:08:57.31Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/04/0f/36fdfb32ad1852997bac00e3ce52c7888d8a1094ba9dcdcbb22fcc6b953a/orjson-3.13.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+            "hash": "sha256:c749ab3ac30b5ab1ffb7677f8b92eacfdfdc5260210baa398f845bc3714c05d8",
+            "size": 128971,
+            "upload-time": "2026-10-07T14:08:58.843Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/25/de/a82acf93bdcca0c79ccff25ef0c6868d24ccbc2e72f21fae39c8cabce4f1/orjson-3.13.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+            "hash": "sha256:58a9619d88f8818d9ab6b39d70d203789457ba13c1ed5d274f33ce9ae7e81a36",
+            "size": 130359,
+            "upload-time": "2026-10-07T14:09:00.412Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/71/ca/2bc4f7697cb9f6897bf61aca11803df096a5d971bf69ef5538b243bb1fa8/orjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:2715c4808d1571029ed18fd07a82140bf3ba7def0dc89f8d015c416e3649bf87",
+            "size": 134583,
+            "upload-time": "2026-10-07T14:09:02.047Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/23/b3/12b1af9b87ff9fa0aaf4e5724c87672b30bb5de76f275f7fac64e8219c1b/orjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:08bf722f923d2100bc5e5a5dcf72c656db557049c1bea26582fdd5dd9d5395a1",
+            "size": 126500,
+            "upload-time": "2026-10-07T14:09:03.863Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ad/ea/cf257fc8a7f4b18f5677c22b3a9673a1b51d4b7161f25177ed389b76560e/orjson-3.13.0-cp314-cp314-win_amd64.whl",
+            "hash": "sha256:6adcaa85d79977659a448b4123a88eb33511a11ed2db243535ad7ea88a6668e0",
+            "size": 121378,
+            "upload-time": "2026-10-07T14:09:05.375Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/05/0a/9f4643f849e9918eab11983b83928af3aac14bedb04002e28e885ee1936f/orjson-3.13.0-cp314-cp314-win_arm64.whl",
+            "hash": "sha256:83705c12b4afde10c62a5dd3fe6fdb21b7900bd0dcd5af1c85612ae94d0ee590",
+            "size": 126123,
+            "upload-time": "2026-10-07T14:09:07.085Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp314-cp314-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/8c/15/d265f2b556c0c7c0b30ea830316d6e5af5b85dde08f234a1ebed60fab386/orjson-3.13.0-cp315-cp315-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+            "hash": "sha256:5ef4d4157392a0439b74f7e49e5636b4ea43d9616bd0884effc0195fffcaa2d5",
+            "size": 223305,
+            "upload-time": "2026-10-07T14:09:08.84Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0c/97/781be8b80a33b8171b3f5acea941af47182c8b4b5827c2b7c3fea706f21c/orjson-3.13.0-cp315-cp315-macosx_15_0_arm64.whl",
+            "hash": "sha256:84d87e322e1674408f85adea63f11aa19201eba082755aec20ebc217f493bbd2",
+            "size": 123515,
+            "upload-time": "2026-10-07T14:09:10.792Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-macosx_15_0_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/20/68/011bb98fa7da7b430b363db1bb7ef9160c438fc5c43e7468fb593c220037/orjson-3.13.0-cp315-cp315-manylinux_2_39_aarch64.whl",
+            "hash": "sha256:8c2ac5c09b017c484df1b4c68b2cf250b4e8ba08204cb58e7cd6cbbc71a9c902",
+            "size": 129222,
+            "upload-time": "2026-10-07T14:09:12.542Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/86/7f/d96fa2aedaaec14c095ea9cd48d2158fdf33c0f4fd6e7a598d899d536b03/orjson-3.13.0-cp315-cp315-manylinux_2_39_armv7l.whl",
+            "hash": "sha256:51d11525bc3ca736fa97ce4e4c7da9999cc00bf261522bede43b4e7531bd7965",
+            "size": 113152,
+            "upload-time": "2026-10-07T14:09:14.059Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_armv7l/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/e9/2d/ee77aa685c54bd920a1f0e2936986b46269adb0d72bf5098c2c694dbeb36/orjson-3.13.0-cp315-cp315-manylinux_2_39_i686.whl",
+            "hash": "sha256:ac81530647c3423107cf61c3481e91f57134e9ddfb6ef83f5150ccbdcbc3a3ee",
+            "size": 130749,
+            "upload-time": "2026-10-07T14:09:15.835Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_i686/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_i686/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/48/eb/3411fbfdad61b3f3af22343b5af7ed5c8a1679e35f442e8f1b229b33040e/orjson-3.13.0-cp315-cp315-manylinux_2_39_x86_64.whl",
+            "hash": "sha256:0526a3456db67b264c6d661b5f090077f326b6cd074d0ef53a72763595dec5d7",
+            "size": 130471,
+            "upload-time": "2026-10-07T14:09:17.463Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-manylinux_2_39_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/87/71/abdc2b8c70b8d85a6cb22f404da0f52d7d712f9d49cda039a0cb1adcb973/orjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:dd61e64802d51d1e4f16531c64536354fc3bc67932dc0cff254044f72bf0f187",
+            "size": 134793,
+            "upload-time": "2026-10-07T14:09:19.084Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0a/2e/1c13552d8b0241083116de02b2f284ee38501ef06ebfb79893f741538168/orjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:c5e3ccaac3106e8fa6e2f2f6962449d7c757d7b067e41b395a19d6f0d6cec892",
+            "size": 126711,
+            "upload-time": "2026-10-07T14:09:20.645Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/85/f8/d4ece953a519d064cf690adaa68cd389d5b64fd261726334841b32978d6a/orjson-3.13.0-cp315-cp315-win_amd64.whl",
+            "hash": "sha256:7804dd1d6161da0e53b284c2aebf20f23e78eaac617300803e1467d1828d987f",
+            "size": 121496,
+            "upload-time": "2026-10-07T14:09:22.359Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_amd64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/70/cf/f691388c4a9bc4af7dcc1648c4b40845869908b517d7c0009d005c7d1fa1/orjson-3.13.0-cp315-cp315-win_arm64.whl",
+            "hash": "sha256:f5c05a8fee59309f537590a1ff12d3c1009c485e96a50a9ac60dd085c09d0fc0",
+            "size": 126260,
+            "upload-time": "2026-10-07T14:09:23.928Z"
+          },
+          "texts": [
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+              "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+              "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+            },
+            {
+              "source_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "retained": "distribution/platform-licenses/orjson/orjson-3.13.0-cp315-cp315-win_arm64/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+              "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cbor2",
+      "version": "6.2.0.post2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifacts": [
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/38/41/cfc073edb1e8ef1bfa1463554954c644f87b1d099fed8fb5ca69f5462263/cbor2-6.2.0.post2-cp313-cp313-macosx_11_0_arm64.whl",
+            "hash": "sha256:afc3226f1d0276850bbd8035060a909ae97fdf16089c97ff6f4b1caf77e494d4",
+            "size": 410053,
+            "upload-time": "2026-11-02T10:43:06.228Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-macosx_11_0_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/74/9c/a4c67d3af02d46249385a5641d7f23f4078eb38c22b9fa99b3e1c10640a5/cbor2-6.2.0.post2-cp313-cp313-manylinux_2_28_aarch64.whl",
+            "hash": "sha256:655c9aed6def7c9b156037f83d043c66ee2dce4eda9f9b21789ed25ae0566d61",
+            "size": 454328,
+            "upload-time": "2026-11-02T10:43:07.512Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-manylinux_2_28_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/0f/0a/c238f6991ee7c49acd6431557fd8be55dac12432bf4929cfad6bbbfc9129/cbor2-6.2.0.post2-cp313-cp313-manylinux_2_28_x86_64.whl",
+            "hash": "sha256:37b70af61f39e3a6909d209c3ddefa0ba6eb2a820556d175af520bc875e2f784",
+            "size": 465107,
+            "upload-time": "2026-11-02T10:43:08.903Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-manylinux_2_28_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/2a/a2/4b2bcbda92da7846c0331f3b254a923bbcda0cb9c907ebe33f8680ed9424/cbor2-6.2.0.post2-cp313-cp313-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:a086ca156d73228f9542e6047afa6f219d3fdd0757b12bb05b426acfc7fe9cef",
+            "size": 520984,
+            "upload-time": "2026-11-02T10:43:10.201Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-musllinux_1_2_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/2b/6e/9f662938a1e600665ed0092e76fb5d690a8165dd558c7b8eb589d775dd6a/cbor2-6.2.0.post2-cp313-cp313-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:00fbaec20dbd89486b416054a51605cac871f4bfd5ba2b47f7a62127dee8c154",
+            "size": 533312,
+            "upload-time": "2026-11-02T10:43:11.905Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-musllinux_1_2_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/05/f8/fd74318a052f784c5146a363be613143bd41ccef71570f809f66805429af/cbor2-6.2.0.post2-cp313-cp313-win32.whl",
+            "hash": "sha256:13cd7ef901b94bdf95d6d58effffcb92c05f20c3f0216c873c2afe680e21af9e",
+            "size": 283325,
+            "upload-time": "2026-11-02T10:43:13.219Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-win32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/30/34/eca3791bafed7e232e59d77f94c4055ae24fb009d6165e7fcaf7d59ad63a/cbor2-6.2.0.post2-cp313-cp313-win_amd64.whl",
+            "hash": "sha256:57365df7f246434a2bb6c960e1d1d53a0281ac11a02b76698192f15e297bbf51",
+            "size": 307410,
+            "upload-time": "2026-11-02T10:43:14.57Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-win_amd64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/66/d3/6ffc4d781a9bea3a5c15f152b6df9371d617e4734d70e5834e22125f55ae/cbor2-6.2.0.post2-cp313-cp313-win_arm64.whl",
+            "hash": "sha256:7efd29afb6ffef0386cc3001fc75e89eddaca24413ed294bb6678e057fd44560",
+            "size": 296684,
+            "upload-time": "2026-11-02T10:43:15.821Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp313-cp313-win_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/3b/b5/bcf3789492e6b0a6b7f5655895c35c8e33426a9ce04e50a058e18a725d00/cbor2-6.2.0.post2-cp314-cp314-macosx_11_0_arm64.whl",
+            "hash": "sha256:a29997f0da334ecbe142303be85b38722e76ef6a62ac5d901f72eefa7b1763bf",
+            "size": 413416,
+            "upload-time": "2026-11-02T10:43:17.062Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-macosx_11_0_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/1b/55/0c95b124857a87d25a09a5d25da55169120feb0f906794b3e2b148e2ef6a/cbor2-6.2.0.post2-cp314-cp314-manylinux_2_28_aarch64.whl",
+            "hash": "sha256:23a7325ccfcc3c3b9f0fb6244d0e05da737f602d9463a1e3e2167c34c26e0c5d",
+            "size": 457387,
+            "upload-time": "2026-11-02T10:43:18.302Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-manylinux_2_28_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/65/64/df79ceb6dbd22d749c5505648a7071094df4c1e01d1bc6576ed5734bab64/cbor2-6.2.0.post2-cp314-cp314-manylinux_2_28_x86_64.whl",
+            "hash": "sha256:c0381e6ca6f5288741c404adab876492c58f004df9659feb8684691f2dade14f",
+            "size": 467771,
+            "upload-time": "2026-11-02T10:43:19.687Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-manylinux_2_28_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/8d/d0/617c593f19bc6221fbee8a677d5e2e3d9a705f482e1c23af7ed48fa14618/cbor2-6.2.0.post2-cp314-cp314-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:c6cd5e37dda7cef056c6f50d27e8e894a83bbf84c02227344cc276a8b25b5d68",
+            "size": 524350,
+            "upload-time": "2026-11-02T10:43:20.931Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-musllinux_1_2_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/bc/42/acbff3eda3a53a1cb60c8d6563cc35c2c61588725d43e4b30ee52e4cc87f/cbor2-6.2.0.post2-cp314-cp314-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:ee005999ae3563d83fa1521b417439ebdf8c528d70066b2eeb7770dc79375477",
+            "size": 536611,
+            "upload-time": "2026-11-02T10:43:22.277Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-musllinux_1_2_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/a3/ef/2f1b1993901eb0efb6848ee65da6e651f4019724f1fe602ddc1d66296a1b/cbor2-6.2.0.post2-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+            "hash": "sha256:9f71bb1fcb09e083034beff6c1b367855a84c76d284fd4f90c2fffe5a0c7fe42",
+            "size": 166841,
+            "upload-time": "2026-11-02T10:43:23.616Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-pyemscripten_2026_0_wasm32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/8d/b8/f76cf7e08b2a509747c4803783b961d9e417b25e27817481c89dcaf54db4/cbor2-6.2.0.post2-cp314-cp314-win32.whl",
+            "hash": "sha256:0bfbe0958811f9623333a32b4be3b35db2d800c28f73cbb830aefb78ef79471b",
+            "size": 292168,
+            "upload-time": "2026-11-02T10:43:24.826Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-win32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/4c/de/8b3f85517416d3fa26cbe43087a853143065120eed533c38f6a78354a605/cbor2-6.2.0.post2-cp314-cp314-win_amd64.whl",
+            "hash": "sha256:8b71e2e43dd9e63cff7bd314a0bb4835b15d5267d49d05f90c49ee9f4d7973ce",
+            "size": 320922,
+            "upload-time": "2026-11-02T10:43:26.088Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-win_amd64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/58/51/b156ff19c2de38665a8daed87c1dba8061cb819aae7d7a68144b5cb89df1/cbor2-6.2.0.post2-cp314-cp314-win_arm64.whl",
+            "hash": "sha256:8be232b0502e072bbaec06e746b022143da30f611b534fa1f6d27a76807fa880",
+            "size": 309735,
+            "upload-time": "2026-11-02T10:43:27.31Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314-win_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7a/2b/e77c276b72555360d0723fa8999485c3c9fe8ff7533e1049bfd31f9f4054/cbor2-6.2.0.post2-cp314-cp314t-macosx_11_0_arm64.whl",
+            "hash": "sha256:c905a401824cdb2bf2afd77ec011c17beceba9207e60b2265305a2527bfabfc1",
+            "size": 411195,
+            "upload-time": "2026-11-02T10:43:28.634Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-macosx_11_0_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ed/e1/d50fc47b3438cf7f6c388a8977162e858806b9d60c09fdb6039b7be46c02/cbor2-6.2.0.post2-cp314-cp314t-manylinux_2_28_aarch64.whl",
+            "hash": "sha256:f0fd282530ca49ee55f4d897b47c65b8392d9b5a5b2987c60ccdf42056940b9e",
+            "size": 453528,
+            "upload-time": "2026-11-02T10:43:30.083Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-manylinux_2_28_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/66/ac/3a9b2b124967e2baf8e0780e00a934a70929f2daba66b4a772b5f283902b/cbor2-6.2.0.post2-cp314-cp314t-manylinux_2_28_x86_64.whl",
+            "hash": "sha256:a825e586a2c402af1e84738321b1d0cb8dd3f907d1b65cd72e57eb76cbccf4a1",
+            "size": 469079,
+            "upload-time": "2026-11-02T10:43:31.401Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-manylinux_2_28_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/53/37/af2f4932c65a9f4c5f3a97462b10a2e3303e7565567cbff10b2eb511043c/cbor2-6.2.0.post2-cp314-cp314t-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:36496a217b1d9ce655a9076733d6276a94581a23aa01231b58c9eb67b25def3e",
+            "size": 518932,
+            "upload-time": "2026-11-02T10:43:32.933Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-musllinux_1_2_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/33/93/f11fd3d59b88c28b4d8a55797bcf19c0c82600ff1615d1ae9048e84fd76a/cbor2-6.2.0.post2-cp314-cp314t-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:481906113928de1f1e48b6e9cc7a082fc09bda951b98c1e832a7bbac703ab085",
+            "size": 536778,
+            "upload-time": "2026-11-02T10:43:34.286Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-musllinux_1_2_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/85/47/297c010441791c7226f89aa1763a2264510e1c7285eaa34d6ac96ab1d5da/cbor2-6.2.0.post2-cp314-cp314t-win32.whl",
+            "hash": "sha256:24b856fe8b9b3df63c840994f4506e96a02f3c1aa3fff475616ccfdb9eb661b0",
+            "size": 289908,
+            "upload-time": "2026-11-02T10:43:36.254Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-win32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/f5/19/6bd0bf7ea32ecc8ef25bf53370c1fd0e511acc2d405e270982fa445e9153/cbor2-6.2.0.post2-cp314-cp314t-win_amd64.whl",
+            "hash": "sha256:c88b659f9b4eec23769b5c53eede764da799f5b94b4d9135b17dd67a2369380a",
+            "size": 322564,
+            "upload-time": "2026-11-02T10:43:37.605Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-win_amd64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/1b/a7/a53e3138f4fab96372347c5326cf6c69578e93c2d71216d179066ca12b6e/cbor2-6.2.0.post2-cp314-cp314t-win_arm64.whl",
+            "hash": "sha256:2905fd9d00e193309d4f95d7dd51c60a36c41ccfe0b5bdf5cb1789b43a56d01d",
+            "size": 310669,
+            "upload-time": "2026-11-02T10:43:38.836Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp314-cp314t-win_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/5d/00/4614784a25072c9fefa91570fc4004775e6843500958b1eb177e82a405e7/cbor2-6.2.0.post2-cp315-cp315-macosx_11_0_arm64.whl",
+            "hash": "sha256:a15c93a015edc5fd7fe451b427d921c07c23a159000bf51b07f1a5a1c265bedf",
+            "size": 404564,
+            "upload-time": "2026-11-02T10:43:40.127Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-macosx_11_0_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/56/ad/f4bb47fed39c25105099e864c242aa05c0ac178e061231fef0dce05ad6e0/cbor2-6.2.0.post2-cp315-cp315-manylinux_2_28_aarch64.whl",
+            "hash": "sha256:6a79e7ec2518caa62af31981b53e91200e550779df9db942a21a1aed49ba6100",
+            "size": 448077,
+            "upload-time": "2026-11-02T10:43:41.39Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-manylinux_2_28_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/f5/84/cc22f8a136b5b543068243386cbc562dda4cc5ecac8b75b57dcf68352719/cbor2-6.2.0.post2-cp315-cp315-manylinux_2_28_x86_64.whl",
+            "hash": "sha256:7f520e4f8373b399e1d269c4c2ff64702515435478aea3cdf557b6e5b29ff04a",
+            "size": 462074,
+            "upload-time": "2026-11-02T10:43:42.87Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-manylinux_2_28_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7c/7d/cb402ef8517a3df9c9eff61dad0c9e84817fb0cd3ffcaf7a8b7027f23eb0/cbor2-6.2.0.post2-cp315-cp315-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:fbc9fecafcfad9e3804e7dff223a837458c7af421bfd2c66c3b3bf1cfc05ae0b",
+            "size": 515252,
+            "upload-time": "2026-11-02T10:43:44.212Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-musllinux_1_2_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/2a/87/e8cb987ea9311e3d8c61a1f7f2ae6443c2aabfa8c069d9bf4c1bf30c1459/cbor2-6.2.0.post2-cp315-cp315-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:586699c24e8714ad188b0c08c8d028a687edc23b728c85ec1c65a34ba17e8c40",
+            "size": 529459,
+            "upload-time": "2026-11-02T10:43:45.535Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-musllinux_1_2_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/9a/af/f3df267828fe32abcbc1f66b03214c501babfb5b67e06ee2b7bd48b8e442/cbor2-6.2.0.post2-cp315-cp315-win32.whl",
+            "hash": "sha256:4f22f0f45926896c0cf2e4b4ad174707dbcde0070f6a906f81fe0297d50ec036",
+            "size": 284741,
+            "upload-time": "2026-11-02T10:43:46.828Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-win32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/f8/74/209fcf261ac97fb70b58cd6aab9e36a13005891bd9a354ba3eaa3e4a6e3c/cbor2-6.2.0.post2-cp315-cp315-win_amd64.whl",
+            "hash": "sha256:a3bb9b2e1459aa9f2831980fbac432189c93f0dca9fb29d3b0d094a76b18ed96",
+            "size": 312633,
+            "upload-time": "2026-11-02T10:43:47.979Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-win_amd64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/2f/4c/fa19e15ac3e3e1e449626d9a30f9b9d31b249312ebec8b13992b91ad8fda/cbor2-6.2.0.post2-cp315-cp315-win_arm64.whl",
+            "hash": "sha256:7f0b842204b57964f30879c79bca919123c1407c46bf035bfae71db25e80d62e",
+            "size": 302438,
+            "upload-time": "2026-11-02T10:43:49.231Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315-win_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ce/3d/0dd56b06bd382db39451a515fadfa2eebcc44cff8bfb8c9b490d1cf002a1/cbor2-6.2.0.post2-cp315-cp315t-macosx_11_0_arm64.whl",
+            "hash": "sha256:6d0fba36e7face5a80de4b268086b95c592538d6c70236ee0306254995ea1eec",
+            "size": 402278,
+            "upload-time": "2026-11-02T10:43:50.395Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-macosx_11_0_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/97/84/d40c8fbad03b3ddec6eb289166417fed7591f7cdabbfa98f9f369cee9c4e/cbor2-6.2.0.post2-cp315-cp315t-manylinux_2_28_aarch64.whl",
+            "hash": "sha256:f155de6e196fd4e3d3e8b54da633bfd6bb51d625badc69c4a11f6dd82f7fc0a9",
+            "size": 444147,
+            "upload-time": "2026-11-02T10:43:51.641Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-manylinux_2_28_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/18/eb/d8bd66920e36813988445387de020aa329c6d6b443c7e5e42bee42f9c24a/cbor2-6.2.0.post2-cp315-cp315t-manylinux_2_28_x86_64.whl",
+            "hash": "sha256:996963a9fed7bb74e0227088b8577995631973cf1d24261087dacde6bbd8c056",
+            "size": 462334,
+            "upload-time": "2026-11-02T10:43:52.928Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-manylinux_2_28_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/c9/c5/c93f310dde8269906831512e66f25f4277a609dd1d95c690dbf685821555/cbor2-6.2.0.post2-cp315-cp315t-musllinux_1_2_aarch64.whl",
+            "hash": "sha256:5bc8dac797a8899ca2786ec66696a97bb1da3ef1ab801965f06481453f258706",
+            "size": 510572,
+            "upload-time": "2026-11-02T10:43:54.262Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-musllinux_1_2_aarch64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/7f/de/f6d1842a74667feefb770194e455eff124fb7de7fa55424f6c0f8f0b99e2/cbor2-6.2.0.post2-cp315-cp315t-musllinux_1_2_x86_64.whl",
+            "hash": "sha256:07fdecf13d4d9f6c11dba89401605d2610bc537f6857250f854f5d1ab0d37fad",
+            "size": 529310,
+            "upload-time": "2026-11-02T10:43:55.514Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-musllinux_1_2_x86_64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/ef/28/2e272ae7a530acc8a08eaa81b63983a9fc4d611685f20cbee78d00ffd104/cbor2-6.2.0.post2-cp315-cp315t-win32.whl",
+            "hash": "sha256:c558e3c5b38833ae70631ac117d2bf90a5b5c1800c69c8a57f3be95c92fc8305",
+            "size": 282672,
+            "upload-time": "2026-11-02T10:43:56.822Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-win32/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/c2/b3/51a240e4044a1183a46aecdd91f330d8a82414af5a32eac0e7e4618fbd1b/cbor2-6.2.0.post2-cp315-cp315t-win_amd64.whl",
+            "hash": "sha256:2dddcf534c0aa3c34da45319fdf2161ac4715887fa607dc38e45d25630973f21",
+            "size": 314412,
+            "upload-time": "2026-11-02T10:43:58.152Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-win_amd64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        },
+        {
+          "artifact": {
+            "url": "https://files.pythonhosted.org/packages/62/1d/f0de8093b461f714b01c6f98ba29b8f891164de02bdb43b4d8cc5c3b923d/cbor2-6.2.0.post2-cp315-cp315t-win_arm64.whl",
+            "hash": "sha256:75a14e8edfd83fc82509c75aa9c57b3cd8b6387181dce8106aaa61b3a692ff2c",
+            "size": 302946,
+            "upload-time": "2026-11-02T10:44:00.247Z"
+          },
+          "texts": [
+            {
+              "source_path": "cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "retained": "distribution/platform-licenses/cbor2/cbor2-6.2.0.post2-cp315-cp315t-win_arm64/cbor2-6.2.0.post2.dist-info/licenses/LICENSE.txt",
+              "sha256": "2c5440ab09944b1249ce6447c27030969c22a5e212e90c2e0db45705c96324c8"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

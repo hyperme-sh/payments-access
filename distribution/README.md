@@ -142,3 +142,9 @@ and 134 legal files. These are artifact-specific texts, not clearance of bundled
 code, inline notices, corresponding source or replacement obligations. No wheels
 are installed or retained in the prepared snapshot. Existing source and overall
 blocked status remain separate from platform-file coverage.
+
+The same platform inventory now covers every locked cffi (62), orjson (30)
+and cbor2 (41) wheel, retaining 193 original legal files from 133 archives.
+Each text is bound to its exact locked archive and original member path. This
+adds platform-file coverage only; bundled/inline attribution and complete
+source/replacement obligations remain unresolved.
