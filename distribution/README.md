@@ -35,11 +35,21 @@ copyright notices and transitive or bundled obligations still need review.
 Fixture wheels exercise package contracts only and do not establish upstream
 licensing. Private access, history clearance and publication remain separate.
 
-`distribution/registry-attribution.json` starts registry attribution with the
-locked HTTPX 0.28.1 and Psycopg 3.3.7 pure-Python wheels. Their downloaded archive
-SHA-256 values were checked against `uv.lock`; the exact contained legal texts
-are retained with member paths and hashes. Snapshot validation binds each record
-to its locked wheel and checks retained bytes. This is two of 184 locked registry
-packages, not all registry distributions or platform variants. Psycopg's retained
-LGPL text does not clear corresponding-source or replacement obligations, nor
-the separate native `psycopg-binary` package and its bundled libraries.
+`distribution/registry-attribution.json` inventories all 151 universal wheels
+selected from the 184 locked registry packages. Archive SHA-256 values are checked
+against `uv.lock`; 150 wheels contain 168 retained legal-text files. The selected
+Streamlit wheel contains no matching legal file and remains explicitly unresolved.
+The other 33 packages and all platform-specific artifacts remain unreviewed.
+Inline copyright and bundled/transitive obligations are not cleared by this scan.
+Psycopg's LGPL text alone does not satisfy source/replacement obligations.
+
+The offline collector reads existing archives without installation or execution:
+
+    python scripts/collect_registry_notices.py uv.lock /path/to/wheels /new/output
+
+It refuses changed archives, duplicate members, escaping paths, symbolic legal
+links and oversized legal files. Output must be new. The resulting directory
+contains only the inventory and legal texts, not package binaries or sources.
+Snapshot construction requires coverage of every locked universal-wheel package
+and validates locked artifact metadata and retained text hashes. A lock update
+requires refreshing this inventory from the new exact archives.
