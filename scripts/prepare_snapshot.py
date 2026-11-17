@@ -92,6 +92,45 @@ def registry_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
     return rows, files
 
 
+def source_attribution(root: Path, lock: dict, wheels: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/source-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid source attribution boundary")
+    expected = {p["name"]: p for p in lock["package"] if "registry" in p.get("source", {}) and
+                (p["name"] not in wheels or not wheels[p["name"]]["texts"])}
+    rows, files = {}, {manifest_path: raw}
+    for row in report["dependencies"]:
+        name = row["name"]
+        if name in rows or name not in expected:
+            raise ValueError("duplicate or unknown source attribution")
+        package = expected[name]
+        if row["version"] != package["version"] or row["source"] != package["source"] or row["artifact"] != package.get("sdist"):
+            raise ValueError("source attribution differs from lock")
+        status = ("locked source legal texts retained; binary and complete obligations unreviewed" if row["texts"] else
+                  "locked source legal text unavailable; redistribution unresolved")
+        if row["status"] != status or (row["texts"] and row["artifact"] is None):
+            raise ValueError("source attribution status differs")
+        for text in row["texts"]:
+            relative = Path(text["retained"])
+            target = root / relative
+            boundary = (root / "distribution/source-licenses" / name).resolve()
+            member = Path(text["source_path"])
+            if relative.is_absolute() or ".." in relative.parts or target.is_symlink() or not target.resolve().is_relative_to(boundary):
+                raise ValueError("source legal path escapes boundary")
+            if member.is_absolute() or ".." in member.parts or relative != Path("distribution/source-licenses") / name / member:
+                raise ValueError("source legal member differs")
+            data = target.read_bytes()
+            if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                raise ValueError("source legal text differs")
+            files[relative.as_posix()] = data
+        rows[name] = row
+    if set(rows) != set(expected):
+        raise ValueError("source attribution coverage differs")
+    return rows, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -130,6 +169,8 @@ def prepare(root: Path, output: Path) -> dict:
     registry, registry_files = registry_attribution(root, lock)
     files.update(registry_files)
     attribution.update(registry)
+    sources, source_files = source_attribution(root, lock, registry)
+    files.update(source_files)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
@@ -142,7 +183,8 @@ def prepare(root: Path, output: Path) -> dict:
             {"name": item["name"], "version": item.get("version"),
              "source": item.get("source"),
              "visibility": "private access required" if "git" in item.get("source", {}) else "registry or local; not independently verified",
-             "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked"}
+             "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked",
+             **({"source_legal_status": sources[item["name"]]["status"]} if item["name"] in sources else {})}
             for item in lock["package"]
         ],
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in sorted(files.items())},

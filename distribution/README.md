@@ -55,3 +55,22 @@ contains only the inventory and legal texts, not package binaries or sources.
 Snapshot construction requires coverage of every locked universal-wheel package
 and validates locked artifact metadata and retained text hashes. A lock update
 requires refreshing this inventory from the new exact archives.
+
+### Remaining registry source texts
+
+`distribution/source-attribution.json` records the 33 packages without universal
+wheels plus Streamlit, whose universal wheel has no matching legal file. Of these
+34 entries, 32 locked source archives contain 133 retained legal files. Streamlit's
+source archive also lacks matching legal text, and psycopg-binary has no source
+archive in the lock. Both stay unresolved. Original source archives are hash-checked
+and inspected without extracting or running code; identical repeated legal members
+are retained once, while conflicting duplicates and links are refused.
+
+From the owning repository checkout, regenerate from existing archives with:
+
+    python scripts/collect_source_notices.py uv.lock distribution/registry-attribution.json /path/to/archives /new/output
+
+Source-only status is separate from binary status in the prepared inventory.
+These texts do not clear any platform wheel, bundled/inline material, complete
+corresponding-source requirement or replacement arrangement. The prepared output
+contains legal texts only, not source archives, binary packages or a source offer.
