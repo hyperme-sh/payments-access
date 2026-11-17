@@ -1,0 +1,1209 @@
+{
+  "schema_version": 1,
+  "publication_allowed": false,
+  "scope": "Locked source archives for packages without a universal wheel or without legal text in that wheel. Source texts do not clear binary, inline, bundled or replacement obligations.",
+  "dependencies": [
+    {
+      "name": "asyncpg",
+      "version": "0.32.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/80/4e/59dc964f962f09e3ed472e5d2d3ba670a41a2be25080dc62ab3db507ff5e/asyncpg-0.32.0.tar.gz",
+        "hash": "sha256:45e64e56714d888330b884aad1dfb363d0bf43fb343e3d1a8968525f3bade478",
+        "size": 1075156,
+        "upload-time": "2026-10-06T20:32:40.251Z"
+      },
+      "texts": [
+        {
+          "source_path": "asyncpg-0.32.0/LICENSE",
+          "retained": "distribution/source-licenses/asyncpg/asyncpg-0.32.0/LICENSE",
+          "sha256": "d9222d73fdac50992174076efa04f44f6fbcd9d56155a7c7092e98757042a6f6"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "bitarray",
+      "version": "3.12.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a9/cc/aa09a20048dd650d9a36bd70c26b2688413066d65acc9f484f94b9929108/bitarray-3.12.3.tar.gz",
+        "hash": "sha256:919e35a951c0a551631b94bf568f3f5e38d004e0c60866cb2ca51bd8c4778fec",
+        "size": 189559,
+        "upload-time": "2026-10-19T07:24:29.598Z"
+      },
+      "texts": [
+        {
+          "source_path": "bitarray-3.12.3/LICENSE",
+          "retained": "distribution/source-licenses/bitarray/bitarray-3.12.3/LICENSE",
+          "sha256": "e19b1180b6ee73307a8545716be9b36318cf4f926aaf3eb43f7fde3396a102dd"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "cbor2",
+      "version": "6.2.0.post2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/cd/eb/e2ef5f241f15131babf4854032953b97c88b2c2700d7712a0ba8f57cbe81/cbor2-6.2.0.post2.tar.gz",
+        "hash": "sha256:3b08ba9f3a556186515000949d478e47e6d55322f9d86bdaef5b4e3d27d48298",
+        "size": 101466,
+        "upload-time": "2026-11-02T10:44:01.627Z"
+      },
+      "texts": [
+        {
+          "source_path": "cbor2-6.2.0.post2/LICENSE.txt",
+          "retained": "distribution/source-licenses/cbor2/cbor2-6.2.0.post2/LICENSE.txt",
+          "sha256": "a6afd126d8f545a15166a22f25fadff4b9fb4978bbdd17e97d97d950b66d2fef"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz",
+        "hash": "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be",
+        "size": 530807,
+        "upload-time": "2026-08-03T21:21:18.939Z"
+      },
+      "texts": [
+        {
+          "source_path": "cffi-2.1.1/LICENSE",
+          "retained": "distribution/source-licenses/cffi/cffi-2.1.1/LICENSE",
+          "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "ckzg",
+      "version": "2.1.8",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/2b/88/552337d9fc69dc85fb6102c18b73a9f3f77efb39bb9a0c1a8c61bbdd7274/ckzg-2.1.8.tar.gz",
+        "hash": "sha256:d7bef6b425dca6995457fc59fc5b30211d9b28cbbeee0e7a7bef1372e13f29ca",
+        "size": 1128002,
+        "upload-time": "2026-07-09T23:02:13.994Z"
+      },
+      "texts": [
+        {
+          "source_path": "ckzg-2.1.8/LICENSE",
+          "retained": "distribution/source-licenses/ckzg/ckzg-2.1.8/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "source_path": "ckzg-2.1.8/blst/LICENSE",
+          "retained": "distribution/source-licenses/ckzg/ckzg-2.1.8/blst/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "cryptography",
+      "version": "50.0.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz",
+        "hash": "sha256:7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5",
+        "size": 880623,
+        "upload-time": "2026-09-30T15:30:04.884Z"
+      },
+      "texts": [
+        {
+          "source_path": "cryptography-50.0.2/LICENSE",
+          "retained": "distribution/source-licenses/cryptography/cryptography-50.0.2/LICENSE",
+          "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+        },
+        {
+          "source_path": "cryptography-50.0.2/LICENSE.APACHE",
+          "retained": "distribution/source-licenses/cryptography/cryptography-50.0.2/LICENSE.APACHE",
+          "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+        },
+        {
+          "source_path": "cryptography-50.0.2/LICENSE.BSD",
+          "retained": "distribution/source-licenses/cryptography/cryptography-50.0.2/LICENSE.BSD",
+          "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "cytoolz",
+      "version": "1.2.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/43/ce/d8bd9b5f85b11c7231f7cec791e1248949c8073e9cded5076759d973d35b/cytoolz-1.2.0.tar.gz",
+        "hash": "sha256:fdd8ded8a93e1be009577fccddaacf78aa21cbe7dc6ec53c229def0198a1ffa5",
+        "size": 765694,
+        "upload-time": "2026-10-08T19:07:00.814Z"
+      },
+      "texts": [
+        {
+          "source_path": "cytoolz-1.2.0/LICENSE.txt",
+          "retained": "distribution/source-licenses/cytoolz/cytoolz-1.2.0/LICENSE.txt",
+          "sha256": "e8447f3095a6bcc4d9f8c814c5a78977bf435c9103769dfecb66dfc8ebfcbc25"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "fastar",
+      "version": "0.12.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/cc/52/5bee9a672f418008d34c708d66e89e8f6fed8f0812f406a1c92fb5e393a8/fastar-0.12.0.tar.gz",
+        "hash": "sha256:bba71522eae6a7627a5514ffdd4ac9645ef27d82e23931d79fd974bb49c3f2ad",
+        "size": 89647,
+        "upload-time": "2026-08-20T09:11:25.212Z"
+      },
+      "texts": [
+        {
+          "source_path": "fastar-0.12.0/LICENSE",
+          "retained": "distribution/source-licenses/fastar/fastar-0.12.0/LICENSE",
+          "sha256": "ad8190a4c8a252857920fbdefd246fd04f828bc04c8f44da36ce634aedddeb1a"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3e/6e/0091f175ccd02b02bc8811bbcbcc6ac2e980be116e3b2f7a736ca322bf84/greenlet-3.5.6.tar.gz",
+        "hash": "sha256:8e67c43bdfc88d5fee6db0d3e40175b362fc95fb85f0412d233b9b203c53a575",
+        "size": 207653,
+        "upload-time": "2026-09-14T15:42:51.806Z"
+      },
+      "texts": [
+        {
+          "source_path": "greenlet-3.5.6/LICENSE",
+          "retained": "distribution/source-licenses/greenlet/greenlet-3.5.6/LICENSE",
+          "sha256": "769831d6e5dfaf2c20802faccff1fafb4c2025dd8f6253dfa47fcad59d4d0979"
+        },
+        {
+          "source_path": "greenlet-3.5.6/LICENSE.PSF",
+          "retained": "distribution/source-licenses/greenlet/greenlet-3.5.6/LICENSE.PSF",
+          "sha256": "e5ff3c23c110e494cd7d736c10fd96d462457bafeca310840db6527298c7d46b"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "httptools",
+      "version": "0.9.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/3a/ec/deed52912ab7ca6c0b12859330c571c60c61d7267b341b28951fcbf13694/httptools-0.9.0.tar.gz",
+        "hash": "sha256:d484ebb7e3a3f3597b0f645fbd1b85633674ca808c1f5ba11c2caf7c66f5c8b6",
+        "size": 282523,
+        "upload-time": "2026-10-09T19:57:04.301Z"
+      },
+      "texts": [
+        {
+          "source_path": "httptools-0.9.0/LICENSE",
+          "retained": "distribution/source-licenses/httptools/httptools-0.9.0/LICENSE",
+          "sha256": "f4573e7cb7676745fb5b8d36fa548aa93e391cfb6872ddacd65130c45ea6a92d"
+        },
+        {
+          "source_path": "httptools-0.9.0/vendor/http-parser/LICENSE-MIT",
+          "retained": "distribution/source-licenses/httptools/httptools-0.9.0/vendor/http-parser/LICENSE-MIT",
+          "sha256": "79e6ba8b687cb54786207342b9b6fcee0ac10218453ed9009b84d949b2233cc0"
+        },
+        {
+          "source_path": "httptools-0.9.0/vendor/llhttp/LICENSE",
+          "retained": "distribution/source-licenses/httptools/httptools-0.9.0/vendor/llhttp/LICENSE",
+          "sha256": "628168d68bb5a8a17e0bbefb3bd74e326e1edc20583d76f52f457c82c921867d"
+        },
+        {
+          "source_path": "httptools-0.9.0/vendor/llhttp/LICENSE-MIT",
+          "retained": "distribution/source-licenses/httptools/httptools-0.9.0/vendor/llhttp/LICENSE-MIT",
+          "sha256": "ebca854e0134cd256d673627c20499f42577eb74bacf08b9f25b626a73c91277"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "jiter",
+      "version": "0.18.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/63/5b/f68319f4fe624311a744a33d10fdbcac4c971991e348223cba60d31780b2/jiter-0.18.0.tar.gz",
+        "hash": "sha256:a0ca63fd9450a212e4e658d4cfe0ab4977c4f9b0003c68828b843c65e27662ff",
+        "size": 234470,
+        "upload-time": "2026-10-23T13:51:13.103Z"
+      },
+      "texts": [
+        {
+          "source_path": "jiter-0.18.0/LICENSE",
+          "retained": "distribution/source-licenses/jiter/jiter-0.18.0/LICENSE",
+          "sha256": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e"
+        },
+        {
+          "source_path": "jiter-0.18.0/crates/jiter-python/LICENSE",
+          "retained": "distribution/source-licenses/jiter/jiter-0.18.0/crates/jiter-python/LICENSE",
+          "sha256": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e"
+        },
+        {
+          "source_path": "jiter-0.18.0/crates/jiter/LICENSE",
+          "retained": "distribution/source-licenses/jiter/jiter-0.18.0/crates/jiter/LICENSE",
+          "sha256": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/38/9b/e422a865e1d5d57d0e509b4e0bf1c1a70a7f6382c29a5aa428df994c8bc8/markupsafe-3.0.4.tar.gz",
+        "hash": "sha256:2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6",
+        "size": 153777,
+        "upload-time": "2026-10-02T23:07:22.29Z"
+      },
+      "texts": [
+        {
+          "source_path": "markupsafe-3.0.4/LICENSE.txt",
+          "retained": "distribution/source-licenses/markupsafe/markupsafe-3.0.4/LICENSE.txt",
+          "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        },
+        {
+          "source_path": "markupsafe-3.0.4/docs/license.rst",
+          "retained": "distribution/source-licenses/markupsafe/markupsafe-3.0.4/docs/license.rst",
+          "sha256": "6fc7e80b75b5999783a328d90976a2585e0956c4a348c3c888453938ceca742d"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/95/b0/c7453d0b6e2073c3264468b106ee1563750cecc910965e67357e3698c83e/numpy-2.5.4.tar.gz",
+        "hash": "sha256:9a94cf751c9ad8ebaa835bcd3d40dacf8534ad086b88c38029b65123c7999d2a",
+        "size": 20866315,
+        "upload-time": "2026-10-10T20:05:31.422Z"
+      },
+      "texts": [
+        {
+          "source_path": "numpy-2.5.4/.spin/LICENSE",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/.spin/LICENSE",
+          "sha256": "990e6a6dbaee82e655163c3d2a51d1002471e5c0964da4881bc193eaa6a8ee3b"
+        },
+        {
+          "source_path": "numpy-2.5.4/LICENSE.txt",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/LICENSE.txt",
+          "sha256": "1be1df33863f97a7bc1c4d67980bd6c69c9a6fef0a5ee76e6ad6cb91e56e8491"
+        },
+        {
+          "source_path": "numpy-2.5.4/doc/source/_static/scipy-mathjax/LICENSE",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/doc/source/_static/scipy-mathjax/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "source_path": "numpy-2.5.4/doc/source/license.rst",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/doc/source/license.rst",
+          "sha256": "563953e4bf6aba42f430420da7494dce2747f60d56e82ca165e24dfaf766d256"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_build_utils/tempita/LICENSE.txt",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_build_utils/tempita/LICENSE.txt",
+          "sha256": "743b0f4a0087fe3607167113fffab6f2ca069c8da321763697ab5d0d8411634a"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/src/highway/LICENSE",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/src/highway/LICENSE",
+          "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/src/highway/debian/copyright",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/src/highway/debian/copyright",
+          "sha256": "6e4ecf1cae052b678ea3178dd4b3652d581ee66a82d58db8800dd7d80dd6de76"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/_core/src/umath/svml/LICENSE",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/fft/pocketfft/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/linalg/lapack_lite/LICENSE.txt",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/ma/LICENSE",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/distributions/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/distributions/LICENSE.md",
+          "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/mt19937/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/pcg64/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/philox/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/philox/LICENSE.md",
+          "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/sfc64/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f"
+        },
+        {
+          "source_path": "numpy-2.5.4/numpy/random/src/splitmix64/LICENSE.md",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9"
+        },
+        {
+          "source_path": "numpy-2.5.4/vendored-meson/meson/COPYING",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/vendored-meson/meson/COPYING",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "source_path": "numpy-2.5.4/vendored-meson/meson/docs/theme/extra/templates/license.html",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/vendored-meson/meson/docs/theme/extra/templates/license.html",
+          "sha256": "15fcbcade0003df4b37350f12bea7dfeb25d4d2ac9e99d12d893773c4d5359fd"
+        },
+        {
+          "source_path": "numpy-2.5.4/vendored-meson/meson/packaging/License.rtf",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/vendored-meson/meson/packaging/License.rtf",
+          "sha256": "e3e8d7b15b2021c994047314ad0ac5e367561f64771a60a85a9c0952d8cd4c3a"
+        },
+        {
+          "source_path": "numpy-2.5.4/vendored-meson/meson/packaging/macpages/English.lproj/license.html",
+          "retained": "distribution/source-licenses/numpy/numpy-2.5.4/vendored-meson/meson/packaging/macpages/English.lproj/license.html",
+          "sha256": "bca11d525505d21cdfb021e634b0f1d48ece827f9bedcf8cd41356c48a09be24"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/f2/72/380b97dc45bd162d23afe5194721ef678d9eac7cfaa549fe2873f7f0a518/orjson-3.13.0.tar.gz",
+        "hash": "sha256:d1de5eb04485110c5da4c657e49168995d55e076b1ce60f1a042e254f4186c4f",
+        "size": 2732604,
+        "upload-time": "2026-10-07T14:09:25.719Z"
+      },
+      "texts": [
+        {
+          "source_path": "orjson-3.13.0/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/LICENSE-MPL-2.0",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/LICENSE-MPL-2.0",
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/associative-cache-3.0.1/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/associative-cache-3.0.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/associative-cache-3.0.1/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/associative-cache-3.0.1/LICENSE-MIT",
+          "sha256": "65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/bytecount-0.6.9/LICENSE.Apache2",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/bytecount-0.6.9/LICENSE.Apache2",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/bytecount-0.6.9/LICENSE.MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/bytecount-0.6.9/LICENSE.MIT",
+          "sha256": "a5dea80c1f383cb5f80a6bb0da5e55a2beb9f24adb123ce6300af2cbaaa3bf65"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/cc-1.6.0/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/cc-1.6.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/cc-1.6.0/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/cc-1.6.0/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/find-msvc-tools-0.1.14/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/find-msvc-tools-0.1.14/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/find-msvc-tools-0.1.14/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/find-msvc-tools-0.1.14/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/gimli-0.34.0/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/gimli-0.34.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/gimli-0.34.0/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/gimli-0.34.0/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/itoap-1.0.1/LICENSE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/itoap-1.0.1/LICENSE",
+          "sha256": "5891374673c9ae0ff2a4d400dab3eb836483205897d265b6ff97fe46c75d8610"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/jiff-core-0.1.1/COPYING",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/jiff-core-0.1.1/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/jiff-core-0.1.1/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/jiff-core-0.1.1/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/libc-0.2.190/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/libc-0.2.190/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/libc-0.2.190/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/libc-0.2.190/LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/no-panic-0.1.37/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/no-panic-0.1.37/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/no-panic-0.1.37/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/no-panic-0.1.37/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/once_cell-1.21.4/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/once_cell-1.21.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/once_cell-1.21.4/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/once_cell-1.21.4/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/proc-macro2-1.0.107/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/proc-macro2-1.0.107/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/proc-macro2-1.0.107/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/proc-macro2-1.0.107/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/pyo3-build-config-0.29.3/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/pyo3-build-config-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/pyo3-build-config-0.29.3/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/pyo3-build-config-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/pyo3-ffi-0.29.3/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/pyo3-ffi-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/pyo3-ffi-0.29.3/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/pyo3-ffi-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/quote-1.0.47/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/quote-1.0.47/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/quote-1.0.47/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/quote-1.0.47/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/shlex-2.0.1/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/shlex-2.0.1/LICENSE-APACHE",
+          "sha256": "553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/shlex-2.0.1/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/shlex-2.0.1/LICENSE-MIT",
+          "sha256": "4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/simdutf8-0.1.5/LICENSE-Apache",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/simdutf8-0.1.5/LICENSE-Apache",
+          "sha256": "0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/simdutf8-0.1.5/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/simdutf8-0.1.5/LICENSE-MIT",
+          "sha256": "1847e0e0698142ed4347c1441a9fa81c8fbddd44b1d8bbcd5e3647f991759d7f"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/syn-3.0.6/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/syn-3.0.6/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/syn-3.0.6/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/syn-3.0.6/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/target-lexicon-0.13.5/LICENSE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/target-lexicon-0.13.5/LICENSE",
+          "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-UNICODE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/unicode-ident-1.0.26/LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/unwinding-0.2.10/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/unwinding-0.2.10/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/unwinding-0.2.10/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/unwinding-0.2.10/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/xxhash-rust-0.8.19/LICENSE",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/xxhash-rust-0.8.19/LICENSE",
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+        },
+        {
+          "source_path": "orjson-3.13.0/include/cargo/zmij-1.0.23/LICENSE-MIT",
+          "retained": "distribution/source-licenses/orjson/orjson-3.13.0/include/cargo/zmij-1.0.23/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.13.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/72/ae/aea2bee05bd61645daf97515174d71d8fd978a2c395b4dd5f0a5ada7facc/ormsgpack-1.13.0.tar.gz",
+        "hash": "sha256:4127e84b07816e1f36d557e95b5642041692df22bf77f2c2f563a2039ab8144e",
+        "size": 45467,
+        "upload-time": "2026-10-15T19:51:30.979Z"
+      },
+      "texts": [
+        {
+          "source_path": "ormsgpack-1.13.0/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/ormsgpack/ormsgpack-1.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "source_path": "ormsgpack-1.13.0/LICENSE-MIT",
+          "retained": "distribution/source-licenses/ormsgpack/ormsgpack-1.13.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/55/b1/a10c0d1a7e3ce44eb42635771004aa503e3b9ddde0bd39c524dda65f7eff/pandas-3.1.0.tar.gz",
+        "hash": "sha256:ecb9b2d8a817b1e1ba1fdb90c0abe9eab31b4fdf2562b7a56b86ac66ace17e49",
+        "size": 5933421,
+        "upload-time": "2026-10-22T11:57:03.087Z"
+      },
+      "texts": [
+        {
+          "source_path": "pandas-3.1.0/LICENSE",
+          "retained": "distribution/source-licenses/pandas/pandas-3.1.0/LICENSE",
+          "sha256": "9850f6b5bdef7346503065807b878deb8058b976c5c329f4c4d23bf4796ce9ae"
+        },
+        {
+          "source_path": "pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/pandas/pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-APACHE",
+          "sha256": "097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06"
+        },
+        {
+          "source_path": "pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-BOOST",
+          "retained": "distribution/source-licenses/pandas/pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-BOOST",
+          "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b"
+        },
+        {
+          "source_path": "pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-MIT",
+          "retained": "distribution/source-licenses/pandas/pandas-3.1.0/subprojects/fast_float-8.2.10/LICENSE-MIT",
+          "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+        },
+        {
+          "source_path": "pandas-3.1.0/subprojects/xsimd-14.2.0/LICENSE",
+          "retained": "distribution/source-licenses/pandas/pandas-3.1.0/subprojects/xsimd-14.2.0/LICENSE",
+          "sha256": "501352acba62cc54e8e3d293754d606f919c9b425b962193c211f9fa29cd9940"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz",
+        "hash": "sha256:cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510",
+        "size": 47058631,
+        "upload-time": "2026-10-16T22:18:09.718Z"
+      },
+      "texts": [
+        {
+          "source_path": "pillow-13.0.0/LICENSE",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/LICENSE",
+          "sha256": "15181e7363dca9aed78b79bebebc7fde7f1814b8bd311ea3b87ae8ccadfc185b"
+        },
+        {
+          "source_path": "pillow-13.0.0/Tests/fonts/DejaVuSans/LICENSE.txt",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/Tests/fonts/DejaVuSans/LICENSE.txt",
+          "sha256": "ba4aee7ef5b2ebc285e76df2497953d8a6e7480bc249f4e0a55f1199a3396622"
+        },
+        {
+          "source_path": "pillow-13.0.0/Tests/fonts/LICENSE.txt",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/Tests/fonts/LICENSE.txt",
+          "sha256": "b79f6f6a2fc060b2e0a6e7a6946c446ae199bec07b92a3df1295975e25c4d96b"
+        },
+        {
+          "source_path": "pillow-13.0.0/Tests/icc/LICENSE.txt",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/Tests/icc/LICENSE.txt",
+          "sha256": "09e62757edb34e284bc11c54e3429b438d9db37f46c9cb36bd57b1b25ae36184"
+        },
+        {
+          "source_path": "pillow-13.0.0/docs/COPYING",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/docs/COPYING",
+          "sha256": "d44ce2bbf81806be0eb34ec0ecb0cb013ccd56a94057daf214fb7381adde8f0c"
+        },
+        {
+          "source_path": "pillow-13.0.0/src/thirdparty/raqm/COPYING",
+          "retained": "distribution/source-licenses/pillow/pillow-13.0.0/src/thirdparty/raqm/COPYING",
+          "sha256": "f6baa5c872ed0c35cde377735f930d97a23e08065d87cf34d766b3aad5beed1e"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.3.7",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": null,
+      "texts": [],
+      "status": "locked source legal text unavailable; redistribution unresolved"
+    },
+    {
+      "name": "pyarrow",
+      "version": "26.0.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/bc/5e/9cb2a56d5e293aab4e2fbecc5b0620d93227d66b8d5a63c554c31e1f80fe/pyarrow-26.0.1.tar.gz",
+        "hash": "sha256:93affcbd8a343e98dc19e9ec8fe17271ebf8fe98102d8b7454175074409f8b72",
+        "size": 1237985,
+        "upload-time": "2026-11-03T10:54:17.563Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyarrow-26.0.1/LICENSE.txt",
+          "retained": "distribution/source-licenses/pyarrow/pyarrow-26.0.1/LICENSE.txt",
+          "sha256": "cd03925a27219d326d622609fbcae6567279af8b8885c33d5969a9e4ef5d7525"
+        },
+        {
+          "source_path": "pyarrow-26.0.1/NOTICE.txt",
+          "retained": "distribution/source-licenses/pyarrow/pyarrow-26.0.1/NOTICE.txt",
+          "sha256": "afd895d61a00101f6d5a41cf518c83865d815e8109e956f512a0ce4ea9738c06"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "pycryptodome",
+      "version": "3.24.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/a9/75/b8a9ba9a15b1b190d1fb21e75e921934c9bcd7e63e137f96b56ed274328c/pycryptodome-3.24.1.tar.gz",
+        "hash": "sha256:3f9e74444c0ecbec7af232a95d282c74b114d53212ce075ed17b7fd7dca32bb3",
+        "size": 4932558,
+        "upload-time": "2026-10-11T19:10:34.873Z"
+      },
+      "texts": [
+        {
+          "source_path": "pycryptodome-3.24.1/Doc/LEGAL/COPYRIGHT.pycrypto",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/Doc/LEGAL/COPYRIGHT.pycrypto",
+          "sha256": "8e563c767164faa0831a333b57d23d4311cf566eb1b15d93250f4606be4eb549"
+        },
+        {
+          "source_path": "pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.libtom",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.libtom",
+          "sha256": "10c41e1aaf84bd3546d1ff7ef89454817744fd2c18cdd80a137e802095448016"
+        },
+        {
+          "source_path": "pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.orig",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.orig",
+          "sha256": "96f9a25274a59843715a26986e4a2427c312a1d86b9207f26fcafcea47a417fe"
+        },
+        {
+          "source_path": "pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.python-2.2",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/Doc/LEGAL/copy/LICENSE.python-2.2",
+          "sha256": "253a271c681cd4b3f9503659fe754ee305efe68ebb6e8733b7f436d73845a32c"
+        },
+        {
+          "source_path": "pycryptodome-3.24.1/Doc/src/license.rst",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/Doc/src/license.rst",
+          "sha256": "90f7f2fe5827666516bc10bd27036491290d77662818eace211e007422f59d02"
+        },
+        {
+          "source_path": "pycryptodome-3.24.1/LICENSE.rst",
+          "retained": "distribution/source-licenses/pycryptodome/pycryptodome-3.24.1/LICENSE.rst",
+          "sha256": "4e04660d77c1c64e89d79537919fb8240fa21484a7e3db29f358b2c7f84ea073"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/af/8e/23ec1021834e35041fbb2f10946141e6acdfd39379c45cc4d65a4e8a1d98/pydantic_core-2.50.2.tar.gz",
+        "hash": "sha256:1b0e8dc3932cf4e9ed5727570325cacc716b9409ffc794a221c0ccc72e8eb775",
+        "size": 518711,
+        "upload-time": "2026-10-29T16:34:57.465Z"
+      },
+      "texts": [
+        {
+          "source_path": "pydantic_core-2.50.2/LICENSE",
+          "retained": "distribution/source-licenses/pydantic-core/pydantic_core-2.50.2/LICENSE",
+          "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz",
+        "hash": "sha256:d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f",
+        "size": 130960,
+        "upload-time": "2025-09-25T21:33:16.546Z"
+      },
+      "texts": [
+        {
+          "source_path": "pyyaml-6.0.3/LICENSE",
+          "retained": "distribution/source-licenses/pyyaml/pyyaml-6.0.3/LICENSE",
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "regex",
+      "version": "2026.9.29",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fc/f2/af1da9d3ceed77bfcdce40427d49ba0be94e4fe84245e3bfef68c10e75b6/regex-2026.9.29.tar.gz",
+        "hash": "sha256:8b5fcc4771732191b2b7d1dd68d8f0353f47f8d90b6150f6dce58bf1112442cb",
+        "size": 419199,
+        "upload-time": "2026-09-29T00:49:58.298Z"
+      },
+      "texts": [
+        {
+          "source_path": "regex-2026.9.29/LICENSE.txt",
+          "retained": "distribution/source-licenses/regex/regex-2026.9.29/LICENSE.txt",
+          "sha256": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "rignore",
+      "version": "0.8.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/ff/7e/aa0640d74f6b4bb68466f5899bd5ed1680480732344c31a408504e215801/rignore-0.8.1.tar.gz",
+        "hash": "sha256:2b6cf58501e9ff1b6a71c3fd66c8a105311e1f23237626fd4c9c00606bb3d30f",
+        "size": 55535,
+        "upload-time": "2026-08-04T22:27:08.237Z"
+      },
+      "texts": [
+        {
+          "source_path": "rignore-0.8.1/LICENSE",
+          "retained": "distribution/source-licenses/rignore/rignore-0.8.1/LICENSE",
+          "sha256": "71579251fc27ee0d14b1686288608807e3ca46bf85badf4648de4d283cd8a532"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/42/68/3bd46b8a5e01d3c2ebdf9c5e9497912e3fe0cde02bac21a7130ca866e403/rpds_py-2026.9.1.tar.gz",
+        "hash": "sha256:4793ef7f78268b124b73fa933440f01d258bbae01de9fa53e9080c9ab0425a12",
+        "size": 63948,
+        "upload-time": "2026-10-04T16:32:36.469Z"
+      },
+      "texts": [
+        {
+          "source_path": "rpds_py-2026.9.1/LICENSE",
+          "retained": "distribution/source-licenses/rpds-py/rpds_py-2026.9.1/LICENSE",
+          "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "streamlit",
+      "version": "1.66.1",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/7f/20/d6490a27b4985907364112f40511c8e575efe042fb05983d060c753daf1c/streamlit-1.66.1.tar.gz",
+        "hash": "sha256:7710a8b67469da7af7bf3503c9b68afca5676f832f62f9bda1221e0ce11941d1",
+        "size": 9826774,
+        "upload-time": "2026-10-21T17:02:58.805Z"
+      },
+      "texts": [],
+      "status": "locked source legal text unavailable; redistribution unresolved"
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.14.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/66/62/167a842aa0429d45f5e797354fd4343a96f6043d67d0513c675c7b8d36e6/tiktoken-0.14.0.tar.gz",
+        "hash": "sha256:231dec90efcdccf1b565a1416107736f1e09b1a08fe736ef9d6363e626d03874",
+        "size": 38898,
+        "upload-time": "2026-08-17T19:49:49.514Z"
+      },
+      "texts": [
+        {
+          "source_path": "tiktoken-0.14.0/LICENSE",
+          "retained": "distribution/source-licenses/tiktoken/tiktoken-0.14.0/LICENSE",
+          "sha256": "418cb499b436128d653d79941333a5437b7be2ea9213dcc2f04d15d5d2c51d86"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "tornado",
+      "version": "6.6",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/d0/02/5f549b1ad5da6267ed1e1fac2eef69257b1979cc812497002499b7895ff9/tornado-6.6.tar.gz",
+        "hash": "sha256:34c4aa916d7f2b2d5cadee2c6850f5a4a7f3d688cbf58399ea9bd3057af4abd5",
+        "size": 617998,
+        "upload-time": "2026-10-21T15:31:04.733Z"
+      },
+      "texts": [
+        {
+          "source_path": "tornado-6.6/LICENSE",
+          "retained": "distribution/source-licenses/tornado/tornado-6.6/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "uuid-utils",
+      "version": "0.19.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/f1/0f/cd9b3e495e514441e9af3a42c5c63436aee620f61412cafcce67e259228b/uuid_utils-0.19.0.tar.gz",
+        "hash": "sha256:4b2996bb9d12da9b62f6f4c64a066b26926fa75dbe47b4f8e309e24e187abf1d",
+        "size": 43343,
+        "upload-time": "2026-10-26T10:55:23.821Z"
+      },
+      "texts": [
+        {
+          "source_path": "uuid_utils-0.19.0/LICENSE.md",
+          "retained": "distribution/source-licenses/uuid-utils/uuid_utils-0.19.0/LICENSE.md",
+          "sha256": "0c47f52b4c484bd04c78e7c969542eea31afe644f587f3b8a8ccce86352c6046"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "uvloop",
+      "version": "0.23.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fa/42/02c739ce85fb2ee8d99212c61417da8140c6b87e9d97c430bea520d76044/uvloop-0.23.0.tar.gz",
+        "hash": "sha256:28d160f51ab4da3b187063652e643dea6831072add4adc1e6d62afbe73b6be27",
+        "size": 2559185,
+        "upload-time": "2026-10-01T03:17:04.4Z"
+      },
+      "texts": [
+        {
+          "source_path": "uvloop-0.23.0/LICENSE-APACHE",
+          "retained": "distribution/source-licenses/uvloop/uvloop-0.23.0/LICENSE-APACHE",
+          "sha256": "377025287798f9dcd819e1f826fa5fc5e2f382528691ab0528c5cf8c8c282c27"
+        },
+        {
+          "source_path": "uvloop-0.23.0/LICENSE-MIT",
+          "retained": "distribution/source-licenses/uvloop/uvloop-0.23.0/LICENSE-MIT",
+          "sha256": "6dd4c399f26de043d77a2ad7e31db4cb5bf08ea8368b0a42d6e158635cc8ab62"
+        },
+        {
+          "source_path": "uvloop-0.23.0/vendor/libuv/LICENSE",
+          "retained": "distribution/source-licenses/uvloop/uvloop-0.23.0/vendor/libuv/LICENSE",
+          "sha256": "16de0c32b265cb7d46a6d3bd614f259dd4d693a5e26b3407b04aae8d73041f0c"
+        },
+        {
+          "source_path": "uvloop-0.23.0/vendor/libuv/LICENSE-docs",
+          "retained": "distribution/source-licenses/uvloop/uvloop-0.23.0/vendor/libuv/LICENSE-docs",
+          "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+        },
+        {
+          "source_path": "uvloop-0.23.0/vendor/libuv/LICENSE-extra",
+          "retained": "distribution/source-licenses/uvloop/uvloop-0.23.0/vendor/libuv/LICENSE-extra",
+          "sha256": "262c44bd2cdba037e6d2a82fba15f5800d292bc993a6f5d6b6ea487744d02836"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "watchdog",
+      "version": "6.0.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/db/7d/7f3d619e951c88ed75c6037b246ddcf2d322812ee8ea189be89511721d54/watchdog-6.0.0.tar.gz",
+        "hash": "sha256:9ddf7c82fda3ae8e24decda1338ede66e1c99883db93711d8fb941eaa2d8c282",
+        "size": 131220,
+        "upload-time": "2024-11-01T14:07:13.037Z"
+      },
+      "texts": [
+        {
+          "source_path": "watchdog-6.0.0/COPYING",
+          "retained": "distribution/source-licenses/watchdog/watchdog-6.0.0/COPYING",
+          "sha256": "39f081828db6f94c70123fa4fb30c1bce3e215a8fdece53a49991fe076a69c08"
+        },
+        {
+          "source_path": "watchdog-6.0.0/LICENSE",
+          "retained": "distribution/source-licenses/watchdog/watchdog-6.0.0/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.3.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/b3/68/e6aa0b77d217b31f8f486ec0cdfe5e00e6e38dc0be657e7d85819b9faf0a/watchfiles-1.3.0.tar.gz",
+        "hash": "sha256:99aee4a07847c06820765fd7b1b49ceac4f3f711ccb7d104655a33231de1c207",
+        "size": 108119,
+        "upload-time": "2026-09-21T09:08:55.664Z"
+      },
+      "texts": [
+        {
+          "source_path": "watchfiles-1.3.0/LICENSE",
+          "retained": "distribution/source-licenses/watchfiles/watchfiles-1.3.0/LICENSE",
+          "sha256": "4fd78355b67ce2677ede9fb6f63a250f377bb7e22088136a5f4699adb4bc069f"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "xxhash",
+      "version": "4.0.2",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/39/e6/ed6c428055ffd3f9299db3ec8671fd78b70c24173c040b8faafb6348ebbb/xxhash-4.0.2.tar.gz",
+        "hash": "sha256:af3d1b3cfa5280e84d8968e9f30c9eca75781db4915eb6d6acb0dd4fc93e0f47",
+        "size": 101549,
+        "upload-time": "2026-10-19T06:00:08.459Z"
+      },
+      "texts": [
+        {
+          "source_path": "xxhash-4.0.2/LICENSE",
+          "retained": "distribution/source-licenses/xxhash/xxhash-4.0.2/LICENSE",
+          "sha256": "b76e99529f3e47372029e11914a8f4b95d6313463ed5a1a5c9afe96c3e015114"
+        },
+        {
+          "source_path": "xxhash-4.0.2/deps/xxhash/LICENSE",
+          "retained": "distribution/source-licenses/xxhash/xxhash-4.0.2/deps/xxhash/LICENSE",
+          "sha256": "6ffedbc0f7878612d2b23589f1ff2ab15633e1df7963a5d9fc750ec5500c7e7a"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0",
+      "source": {
+        "registry": "https://pypi.org/simple"
+      },
+      "artifact": {
+        "url": "https://files.pythonhosted.org/packages/fd/aa/3e0508d5a5dd96529cdc5a97011299056e14c6505b678fd58938792794b1/zstandard-0.25.0.tar.gz",
+        "hash": "sha256:7713e1179d162cf5c7906da876ec2ccb9c3a9dcbdffef0cc7f70c3667a205f0b",
+        "size": 711513,
+        "upload-time": "2025-09-14T22:15:54.002Z"
+      },
+      "texts": [
+        {
+          "source_path": "zstandard-0.25.0/LICENSE",
+          "retained": "distribution/source-licenses/zstandard/zstandard-0.25.0/LICENSE",
+          "sha256": "788fe85e53724a40b299051c4abc9cf74d42b27e7968325b80891c25f79adb4b"
+        },
+        {
+          "source_path": "zstandard-0.25.0/zstd/COPYING",
+          "retained": "distribution/source-licenses/zstandard/zstandard-0.25.0/zstd/COPYING",
+          "sha256": "f9c375a1be4a41f7b70301dd83c91cb89e41567478859b77eef375a52d782505"
+        },
+        {
+          "source_path": "zstandard-0.25.0/zstd/LICENSE",
+          "retained": "distribution/source-licenses/zstandard/zstandard-0.25.0/zstd/LICENSE",
+          "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+        }
+      ],
+      "status": "locked source legal texts retained; binary and complete obligations unreviewed"
+    }
+  ]
+}
