@@ -19,3 +19,18 @@ not been established. No private dependency wheels are bundled.
 
 `distribution.json` lists the locked dependency graph, declared requirements and
 unresolved distribution decisions. Owner code is licensed under Apache-2.0; LICENSE and NOTICE are retained in source and built distributions. Dependency redistribution remains blocked pending review of every dependency's license and required notices. This preparation does not change repository visibility, history, tags or release authority.
+
+### Pinned Git dependency attribution
+
+`distribution/dependency-attribution.json` records the eight Git dependencies at
+exact `uv.lock` revisions. Seven have upstream legal texts retained byte-for-byte
+under `distribution/dependency-licenses`, with source paths and SHA-256 hashes.
+The pinned User service revision has no legal text for `operator-ban-store`;
+that entry stays unresolved. No dependency version is changed to obtain a newer
+license. Snapshot preparation rejects changed pins, missing rows, altered texts
+and paths outside the legal-text directory.
+
+This inventory does not clear redistribution: registry dependencies, inline
+copyright notices and transitive or bundled obligations still need review.
+Fixture wheels exercise package contracts only and do not establish upstream
+licensing. Private access, history clearance and publication remain separate.

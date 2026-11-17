@@ -23,6 +23,36 @@ def scan(name: str, data: bytes) -> None:
         raise ValueError(f"credential-shaped content in {name}")
 
 
+def dependency_attribution(root: Path, lock: dict) -> tuple[dict, dict]:
+    manifest_path = "distribution/dependency-attribution.json"
+    raw = (root / manifest_path).read_bytes()
+    report = json.loads(raw)
+    if report.get("schema_version") != 1 or report.get("publication_allowed") is not False:
+        raise ValueError("invalid dependency attribution boundary")
+    expected = {p["name"]: p for p in lock["package"] if "git" in p.get("source", {})}
+    rows = report["dependencies"]
+    if len(rows) != len(expected) or {r["name"] for r in rows} != set(expected):
+        raise ValueError("dependency attribution coverage differs from lock")
+    files = {manifest_path: raw}
+    for row in rows:
+        item = expected[row["name"]]
+        if row["source"] != item["source"] or row["version"] != item["version"]:
+            raise ValueError("dependency attribution differs from lock")
+        if row["revision"] != item["source"]["git"].rsplit("#", 1)[-1]:
+            raise ValueError("dependency attribution revision differs")
+        for text in row["texts"]:
+            relative = Path(text["retained"])
+            target = root / relative
+            boundary = (root / "distribution/dependency-licenses").resolve()
+            if relative.is_absolute() or ".." in relative.parts or target.is_symlink() or not target.resolve().is_relative_to(boundary):
+                raise ValueError("dependency legal path escapes boundary")
+            data = target.read_bytes()
+            if not data.strip() or hashlib.sha256(data).hexdigest() != text["sha256"]:
+                raise ValueError("dependency legal text differs")
+            files[relative.as_posix()] = data
+    return {r["name"]: r for r in rows}, files
+
+
 def prepare(root: Path, output: Path) -> dict:
     if output.exists():
         raise ValueError("output must not exist")
@@ -43,7 +73,7 @@ def prepare(root: Path, output: Path) -> dict:
     config = (root / "pyproject.toml").read_text()
     config, count = re.subn(
         r'(\[tool\.hatch\.build\.targets\.sdist\]\n)include = \[[^\n]*\]',
-        r'\1include = ["/src", "/pyproject.toml", "/uv.lock", "/README.md", "/CONTRIBUTING.md", "/LICENSE", "/NOTICE", "/distribution.json"]',
+        r'\1include = ["/src", "/pyproject.toml", "/uv.lock", "/README.md", "/CONTRIBUTING.md", "/LICENSE", "/NOTICE", "/distribution.json", "/distribution"]',
         config,
     )
     if count != 1:
@@ -56,6 +86,8 @@ def prepare(root: Path, output: Path) -> dict:
         files[name] = (root / name).read_bytes()
         if not files[name].strip():
             raise ValueError("owner legal text is empty")
+    attribution, attribution_files = dependency_attribution(root, lock)
+    files.update(attribution_files)
     manifest = {
         "schema_version": 1,
         "publication": "not authorized",
@@ -68,7 +100,7 @@ def prepare(root: Path, output: Path) -> dict:
             {"name": item["name"], "version": item.get("version"),
              "source": item.get("source"),
              "visibility": "private access required" if "git" in item.get("source", {}) else "registry or local; not independently verified",
-             "license": "unreviewed; redistribution blocked"}
+             "license": attribution[item["name"]]["status"] if item["name"] in attribution else "unreviewed; redistribution blocked"}
             for item in lock["package"]
         ],
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in sorted(files.items())},

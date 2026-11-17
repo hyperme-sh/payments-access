@@ -97,3 +97,33 @@ def test_snapshot_refuses_missing_or_changed_wheel_license(tmp_path):
         else:
             with pytest.raises(ValueError,match="wheel owner legal"):
                 snapshot.verify_artifacts(source,dist)
+
+
+def test_pinned_dependency_attribution_is_retained(tmp_path):
+    import tomllib
+    rows, files = snapshot.dependency_attribution(ROOT, tomllib.loads((ROOT/'uv.lock').read_text()))
+    assert len(rows) == 8
+    assert len([r for r in rows.values() if r['texts']]) == 7
+    assert rows['operator-ban-store']['texts'] == []
+    result = snapshot.prepare(ROOT, tmp_path/'snapshot')
+    assert result['publication'] == 'not authorized'
+    for name, data in files.items():
+        assert (tmp_path/'snapshot'/name).read_bytes() == data
+
+
+@pytest.mark.parametrize('mutation', ['revision', 'lock', 'text', 'escape', 'missing'])
+def test_attribution_rejects_drift(tmp_path, mutation):
+    import json
+    import tomllib
+    shutil.copytree(ROOT/'distribution', tmp_path/'distribution')
+    lock = tomllib.loads((ROOT/'uv.lock').read_text())
+    path = tmp_path/'distribution/dependency-attribution.json'
+    report = json.loads(path.read_text())
+    row = report['dependencies'][0]
+    if mutation == 'revision': row['revision'] = '0'*40
+    elif mutation == 'lock': row['source']['git'] += 'changed'
+    elif mutation == 'text': (tmp_path/row['texts'][0]['retained']).write_text('changed')
+    elif mutation == 'escape': row['texts'][0]['retained'] = '../outside'
+    else: report['dependencies'].pop()
+    path.write_text(json.dumps(report))
+    with pytest.raises(ValueError): snapshot.dependency_attribution(tmp_path, lock)
