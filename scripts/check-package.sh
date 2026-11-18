@@ -96,6 +96,15 @@ cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
 # The historical dependency-only transition remains archived; current development
 # changes are bound to the fresh prepared contract above, not stable admission.
 
+# Assemble the tested wheel and runtime-only dependencies in the container context.
+if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
+  uv export --frozen --no-dev "${export_options[@]}" --no-emit-project \
+    --format requirements-txt --output-file "$scratch/runtime.txt" >/dev/null
+  uv pip sync --python "$scratch/venv/bin/python" --target "$RUNTIME_CONTEXT/site-packages" "$scratch/runtime.txt"
+  uv pip install --python "$scratch/venv/bin/python" --target "$RUNTIME_CONTEXT/site-packages" \
+    --no-deps "${fixture_wheels[@]}" "$scratch"/dist/*.whl
+fi
+
 # Retain the exact validated bytes for the release channel; never rebuild them.
 if [[ -n "${RELEASE_ARTIFACT_DIR:-}" ]]; then
   mkdir -p "$RELEASE_ARTIFACT_DIR"
