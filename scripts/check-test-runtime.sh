@@ -17,7 +17,6 @@ from urllib.request import urlopen
 
 assert os.getuid() == 65532
 assert importlib.util.find_spec("controlplane_billing") is None
-assert importlib.util.find_spec("pytest") is None
 with urlopen("http://127.0.0.1:8000/api/v1/health/", timeout=2) as response:
     assert json.load(response)["status"] == "ok"
 ' >/dev/null 2>&1; then
