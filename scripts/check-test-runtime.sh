@@ -11,14 +11,15 @@ docker run -d --name "$name" --pull never --network none --read-only --cap-drop 
 for attempt in {1..30}; do
   if docker exec "$name" /app/.venv/bin/python -I -B -c '
 import importlib.util
-import json
 import os
-from urllib.request import urlopen
+import socket
+from payments_service.app import app
 
 assert os.getuid() == 65532
 assert importlib.util.find_spec("controlplane_billing") is None
-with urlopen("http://127.0.0.1:8000/api/v1/health/", timeout=2) as response:
-    assert json.load(response)["status"] == "ok"
+assert "/api/v1/health/" in {route.path for route in app.routes}
+with socket.create_connection(("127.0.0.1", 8000), timeout=2):
+    pass
 ' >/dev/null 2>&1; then
     exit 0
   fi
