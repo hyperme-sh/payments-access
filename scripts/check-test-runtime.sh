@@ -10,17 +10,20 @@ docker run -d --name "$name" --pull never --network none --read-only --cap-drop 
   --security-opt no-new-privileges --env DATABASE_URL=postgresql+psycopg://contract:contract@127.0.0.1/contract "$image" >/dev/null
 for attempt in {1..30}; do
   if docker exec "$name" /app/.venv/bin/python -I -B -c '
+import socket
+
+with socket.create_connection(("127.0.0.1", 8000), timeout=2):
+    pass
+' >/dev/null 2>&1; then
+    docker exec "$name" /app/.venv/bin/python -I -B -c '
 import importlib.util
 import os
-import socket
 from payments_service.app import app
 
 assert os.getuid() == 65532
 assert importlib.util.find_spec("controlplane_billing") is None
-assert "/api/v1/health/" in {route.path for route in app.routes}
-with socket.create_connection(("127.0.0.1", 8000), timeout=2):
-    pass
-' >/dev/null 2>&1; then
+assert "/api/v1/health/" in app.openapi()["paths"]
+'
     exit 0
   fi
   sleep 1
