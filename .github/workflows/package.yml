@@ -11,7 +11,13 @@ jobs:
     runs-on:
       group: shared-local
       labels: [self-hosted, linux, x64, debrunner]
-    timeout-minutes: 15
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: write
+    concurrency:
+      group: payments-access-test
+      cancel-in-progress: false
     environment: controlplane-libs-read
     steps:
       - name: Mint repository-scoped dependency token
@@ -31,8 +37,10 @@ jobs:
             controlplane-identity
             controlplane-tenancy
             user-service
-      - name: Prepare release output
-        run: echo "RELEASE_ARTIFACT_DIR=$(mktemp -d "$RUNNER_TEMP/release-dist.XXXXXX")" >> "$GITHUB_ENV"
+      - name: Prepare runtime build context
+        run: |
+          echo "RUNTIME_CONTEXT=$(mktemp -d "$RUNNER_TEMP/access-runtime.XXXXXX")" >> "$GITHUB_ENV"
+          echo "TEST_IMAGE=payments-access:ci-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_ENV"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -68,3 +76,15 @@ jobs:
           export GIT_CONFIG_VALUE_7="AUTHORIZATION: basic $header"
           unset DEPENDENCY_READ_TOKEN
           bash scripts/check-package.sh
+      - name: Qualify installed runtime
+        run: bash scripts/check-test-runtime.sh
+      - name: Publish qualified current main to moving TEST
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-test-runtime.sh
+      - name: Remove runtime build inputs
+        if: always()
+        run: |
+          if [[ -n "${TEST_IMAGE:-}" ]]; then docker image rm "$TEST_IMAGE" >/dev/null 2>&1 || true; fi
+          if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then rm -rf -- "$RUNTIME_CONTEXT"; fi

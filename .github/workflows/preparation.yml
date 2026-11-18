@@ -7,7 +7,7 @@ permissions:
 jobs:
   package:
     runs-on: [self-hosted, linux, x64, debrunner]
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -22,14 +22,19 @@ jobs:
           set -euo pipefail
           output=$(mktemp -d "$RUNNER_TEMP/prepared-package.XXXXXX")
           export RELEASE_ARTIFACT_DIR="$output/dist"
+          export RUNTIME_CONTEXT="$output/image"
+          mkdir "$RUNTIME_CONTEXT"
+          echo "TEST_IMAGE=payments-access:ci-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_ENV"
           export PREPARATION_EVIDENCE_DIR="$output/evidence"
           echo "PREPARED_OUTPUT=$output" >> "$GITHUB_ENV"
           export PREPARED_SNAPSHOT_DIR="$output/snapshot"
           bash scripts/check-package.sh --fixtures
+          TEST_IMAGE="payments-access:ci-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" bash scripts/check-test-runtime.sh
       - name: Remove owned preparation directory
         if: always()
         shell: bash
         run: |
+          if [[ -n "${TEST_IMAGE:-}" ]]; then docker image rm "$TEST_IMAGE" >/dev/null 2>&1 || true; fi
           if [[ -n "${PREPARED_OUTPUT:-}" ]]; then
             rm -rf -- "$PREPARED_OUTPUT"
           fi
