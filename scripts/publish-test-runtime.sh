@@ -17,7 +17,7 @@ docker pull "$reference"
 test "$(docker image inspect "$reference" --format '{{.Id}}')" = "$config"
 if [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]; then
   docker buildx imagetools create --prefer-index=false --tag "$repository:test" "$reference"
-  test "$(docker buildx imagetools inspect "$repository:test" --format '{{.Manifest.Digest}}')" = "$digest"
+  test "$(docker buildx imagetools inspect "$repository:test" --format '{{printf "%s" .Manifest.Digest}}')" = "$digest"
   printf 'Qualified TEST runtime %s from %s (run %s)\n' "$reference" "$GITHUB_SHA" "$GITHUB_RUN_ID"
 else
   echo 'Superseded main build; the moving TEST channel was left unchanged.'
