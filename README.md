@@ -143,3 +143,26 @@ and notice decisions. Owner code now has Apache-2.0 LICENSE/NOTICE, retained in 
 require authorized access. Redistribution and anonymous installation are not
 established. A bounded credential-pattern scan runs over every prepared file;
 this preparation changes no visibility, history, version or publication policy.
+
+## Verify an Azure runtime release
+
+The main-only **Publish the qualified runtime version to Azure** workflow
+copies an existing GHCR version tag to `acrfybercg47.azurecr.io/payments-access`.
+Use the authorized `vX.Y.Z` and the successful `package.yml` run that recorded
+the version's source commit and TEST image digest. The workflow saves an
+attested `runtime-release-manifest.json` in its Actions artifacts.
+
+Download that manifest from the successful mirror run and verify it:
+
+```sh
+gh attestation verify runtime-release-manifest.json --repo "$(jq -r .repository runtime-release-manifest.json)" \
+  --signer-workflow "$(jq -r .repository runtime-release-manifest.json)/.github/workflows/publish-azure-runtime.yml" \
+  --source-ref refs/heads/main
+```
+
+Confirm that the manifest's `test_run_id` names a successful `package.yml`
+run for `source_sha`. For an authorized promotion, use
+`docker buildx imagetools inspect IMAGE:prod --format '{{.Manifest.Digest}}'`
+or the selected minor tag and repeat for `latest` in both registries. Each
+result must equal the signed manifest's `digest` for the promoted version.
+Deploy and pull using the selected tag.
