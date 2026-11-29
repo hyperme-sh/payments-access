@@ -22,3 +22,5 @@ if [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"
 else
   echo 'Superseded main build; the moving TEST channel was left unchanged.'
 fi
+
+printf 'digest=%s\n' "$digest" >> "$GITHUB_OUTPUT"
