@@ -7,6 +7,8 @@ permissions:
   contents: read
 jobs:
   package:
+    outputs:
+      digest: ${{ steps.registry.outputs.digest }}
     if: github.ref == 'refs/heads/main'
     runs-on:
       group: shared-local
@@ -79,6 +81,7 @@ jobs:
       - name: Qualify installed runtime
         run: bash scripts/check-test-runtime.sh
       - name: Publish qualified current main to moving TEST
+        id: registry
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -88,3 +91,15 @@ jobs:
         run: |
           if [[ -n "${TEST_IMAGE:-}" ]]; then docker image rm "$TEST_IMAGE" >/dev/null 2>&1 || true; fi
           if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then rm -rf -- "$RUNTIME_CONTEXT"; fi
+
+  acr-qualification:
+    name: Qualified OCI ${{ needs.package.outputs.digest }}
+    needs: package
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.package.outputs.digest != ''
+    permissions: {}
+    runs-on: ${{ github.event.repository.private && fromJSON('["self-hosted", "linux", "x64", "debrunner"]') || 'ubuntu-24.04' }}
+    steps:
+      - name: Confirm the qualified manifest identifier
+        env:
+          DIGEST: ${{ needs.package.outputs.digest }}
+        run: '[[ "$DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]]'
