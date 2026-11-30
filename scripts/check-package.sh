@@ -88,9 +88,9 @@ uv run --frozen "${run_options[@]}" python scripts/verify_wheel.py "$scratch/sna
 uv pip install --no-config --python "$scratch/venv/bin/python" --no-deps --reinstall "$scratch"/snapshot-dist/*.whl
 (cd "$scratch" && "$scratch/venv/bin/python" -I -m pytest -c /dev/null -o asyncio_mode=auto -o asyncio_default_fixture_loop_scope=function --junitxml="$scratch/snapshot.xml" tests)
 
-# Bind the declared candidate to the bytes exercised by every consumer.
-python3 scripts/export_release_contract.py "$scratch"/dist/*.whl --output "$scratch/contract"
-python3 scripts/verify_release_candidate.py releases/prepared/release.json "$scratch/contract/contract.json" "$scratch/contract/evidence.json" payments-access
+# Bind the release declaration to the bytes exercised by every consumer.
+python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
+  --output "$scratch/contract" --release-candidate
 python3 scripts/export_release_contract.py "$scratch"/rebuilt/*.whl --output "$scratch/rebuilt-contract"
 cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
 # The historical dependency-only transition remains archived; current development
@@ -105,14 +105,12 @@ if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
     --no-deps "${fixture_wheels[@]}" "$scratch"/dist/*.whl
 fi
 
-# Provide the candidate declaration from the same wheel that passed package checks.
-python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
-  --output "$scratch/release-candidate" --release-candidate
+# Report the declaration from the same wheel that passed package checks.
 if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
   for file in release.json contract.json; do
     {
       printf '### Release candidate %s\n\n```json\n' "$file"
-      cat "$scratch/release-candidate/$file"
+      cat "$scratch/contract/$file"
       printf '```\n\n'
     } | tee -a "$GITHUB_STEP_SUMMARY"
   done

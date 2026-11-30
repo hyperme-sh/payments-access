@@ -63,14 +63,14 @@ Explicit private extras and unrecognized conditional pins fail closed.
 The read-only pull-request workflow retains tested wheels, source archives and
 artifact-derived runtime and installer contracts as Actions artifacts. It does
 not publish releases. The private dependency graph is prepared on 0.24 using immutable Git pins and
-matching artifacts. The owner version remains 0.1.0; coordinated owner-version
-adoption and stable release acceptance remain unfinished.
+matching artifacts. The current owner package candidate is 0.1.1.
 
 `releases/qualification` records a verified prior immutable test snapshot and its
 original Actions provenance. It is qualification evidence, not an accepted stable
 release, and must not configure the stable release baseline variable.
-`releases/prepared` identifies the exact prepared wheel by digest. Package tests
-verify that binding and compare the rebuilt source archive's contract. Contracts
+`releases/prepared` records the prior 0.1.0 preparation. Package tests bind the
+current wheel to `releases/candidate` and compare the rebuilt source archive's
+contract. Contracts
 include runtime resources, Python constraints, dependencies, extras and entry
 points. An explicit qualification-only transition lists the old and new private
 pins and binds them to the complete 0.24 fixture graph. Runtime bytes, Python
