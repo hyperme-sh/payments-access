@@ -143,3 +143,9 @@ and notice decisions. Owner code now has Apache-2.0 LICENSE/NOTICE, retained in 
 require authorized access. Redistribution and anonymous installation are not
 established. A bounded credential-pattern scan runs over every prepared file;
 this preparation changes no visibility, history, version or publication policy.
+
+## Container image selection
+
+Container builds and CI select images by version or channel tag. CI checks
+Dockerfiles, Compose files, and workflow image declarations for digest selectors.
+A resolved digest may be recorded as provenance.
