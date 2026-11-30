@@ -106,9 +106,9 @@ if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
 fi
 
 # Provide the candidate declaration from the same wheel that passed package checks.
+python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
+  --output "$scratch/release-candidate" --release-candidate
 if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
-  python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
-    --output "$scratch/release-candidate" --release-candidate
   for file in release.json contract.json; do
     {
       printf '### Release candidate %s\n\n```json\n' "$file"
