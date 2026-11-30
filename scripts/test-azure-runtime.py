@@ -47,23 +47,20 @@ class AzureRuntimeContract(unittest.TestCase):
         self.assertIn('needs: [sign, verify]', publish)
         self.assertIn('needs.sign.outputs.manifest', publish)
 
-    def test_untagged_verification_preserves_tag_push_admission_for_publication(self):
-        binder = WORKFLOW.split('          if [[ "$VERIFY_ONLY" == true ]]; then\n', 1)[1]
-        read_only, tag_check = binder.split('\n          else\n', 1)
-        tag_check = tag_check.split('\n          fi\n', 1)[0]
-        self.assertIn('contents/releases/candidate/release.json?ref=$revision', read_only)
-        self.assertIn('.components[$owner].version == $version', read_only)
+    def test_verification_and_publication_share_owner_source_version_check(self):
+        binder = WORKFLOW.split('          if [[ "$VERIFY_ONLY" != true ]]; then\n', 1)[1]
+        tag_check, shared_checks = binder.split('\n          fi\n', 1)
         self.assertIn('git/ref/tags/$VERSION_TAG', tag_check)
-        self.assertIn('release-admission.yml/runs', tag_check)
+        self.assertIn('version-policy.yml/runs', tag_check)
         self.assertIn('-f event=push -f branch="$VERSION_TAG" -f head_sha="$revision"', tag_check)
+        self.assertIn('contents/pyproject.toml?ref=$revision', shared_checks)
+        self.assertIn('"${VERSION_TAG#v}"', shared_checks)
 
     def test_version_copy_distinguishes_missing_drift_and_provider_failure(self):
         definitions = PUBLISH.split('          manifest_digest() {\n', 1)[1]
         definitions = definitions.split('          [[ "$(manifest_digest "$source")"', 1)[0]
         script = textwrap.dedent('          manifest_digest() {\n' + definitions)
-        # Some owners publish their own GHCR version before the Azure mirror.
-        # The test only exercises the target creation function.
-        script = script.partition('ensure_version "$source"')[0]
+        script = script.partition('input="$source"')[0]
         mock = r'''
 docker() {
   case "$1 $2 $3" in
@@ -75,9 +72,12 @@ docker() {
         missing) printf 'ERROR: %s: not found\n' "$4" >&2; return 1;;
         unauthorized) printf 'ERROR: authentication required\n' >&2; return 1;;
       esac ;;
-    'buildx imagetools create') printf '%s\n' "$*" > "$CALLS";;
     *) return 9;;
   esac
+}
+
+skopeo() {
+  printf '%s\n' "$*" > "$CALLS"
 }
 '''
         with tempfile.TemporaryDirectory() as temp:
@@ -90,7 +90,7 @@ docker() {
                         ['bash', '-euo', 'pipefail', '-c',
                          mock + script + '\nensure_version "fixture.azurecr.io/test:v1.2.3"'],
                         env={'STATUS': status, 'DIGEST': 'sha256:' + 'a' * 64,
-                             'DOCKER_CONFIG': temp, 'CALLS': str(calls)},
+                             'DOCKER_CONFIG': temp, 'CALLS': str(calls), 'snapshot': temp},
                         capture_output=True, text=True, check=False,
                     )
                     self.assertEqual(result.returncode == 0, success, result.stderr)

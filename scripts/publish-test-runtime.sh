@@ -15,6 +15,9 @@ digest=$(docker push "$candidate" | awk '/digest: sha256:/ {print $3}')
 reference="$repository@$digest"
 docker pull "$reference"
 test "$(docker image inspect "$reference" --format '{{.Id}}')" = "$config"
+owner_tag="$repository:sha-$GITHUB_SHA"
+docker buildx imagetools create --prefer-index=false --tag "$owner_tag" "$candidate"
+test "$(docker buildx imagetools inspect "$owner_tag" --format '{{printf "%s" .Manifest.Digest}}')" = "$digest"
 if [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]; then
   docker buildx imagetools create --prefer-index=false --tag "$repository:test" "$reference"
   test "$(docker buildx imagetools inspect "$repository:test" --format '{{printf "%s" .Manifest.Digest}}')" = "$digest"
