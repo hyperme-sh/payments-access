@@ -149,15 +149,25 @@ this preparation changes no visibility, history, version or publication policy.
 The main-only **Publish the qualified runtime version to Azure** workflow
 publishes the qualified image under the authorized `vX.Y.Z` in the release
 registry. Supply the successful main `package.yml` run that qualified the version.
-The publisher records the attested manifest in its successful run summary.
+The publisher records the signed manifest and portable Sigstore bundle in its
+successful run summary.
 
-Decode the base64 value labeled `ACR manifest base64` in that summary:
+Decode the value labeled `ACR manifest base64` with the command below. Save the
+**Verified Sigstore bundle** JSON block from the same run as
+`runtime-release-bundle.json`. Set `WORKFLOW_SHA` to the full commit SHA of that
+publishing workflow run. The manifest's `source_sha` identifies the image source.
 
 ```sh
 printf '%s' "$MANIFEST_BASE64" | base64 -d > runtime-release-manifest.json
+gh attestation trusted-root --hostname github.com > trusted-root.jsonl
+repository_id=$(gh api repos/hyperme-sh/payments-access --jq '.id | tostring')
 gh attestation verify runtime-release-manifest.json --repo hyperme-sh/payments-access \
+  --bundle runtime-release-bundle.json --custom-trusted-root trusted-root.jsonl \
   --signer-workflow hyperme-sh/payments-access/.github/workflows/publish-azure-runtime.yml \
-  --source-ref refs/heads/main
+  --source-ref refs/heads/main --source-digest "$WORKFLOW_SHA" \
+  --signer-digest "$WORKFLOW_SHA" --format json |
+  jq -e --arg id "$repository_id" \
+    '[.[].verificationResult.signature.certificate.sourceRepositoryIdentifier] == [$id]'
 ```
 
 Confirm that the manifest's `test_run_id` names a successful `package.yml`

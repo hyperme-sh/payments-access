@@ -18,11 +18,16 @@ class AzureRuntimeContract(unittest.TestCase):
         sign, verify = admission.split('\n  verify:\n')
         self.assertIn('  workflow_dispatch:', trigger)
         self.assertNotIn('pull_request', trigger)
-        self.assertIn("github.ref == 'refs/heads/main'", sign)
-        self.assertIn("github.ref == 'refs/heads/main'", publish)
+        self.assertIn("github.ref_type == 'branch' && (github.ref == 'refs/heads/main' || inputs.verify_only)", sign)
+        self.assertIn("github.ref == 'refs/heads/main' && !inputs.verify_only", publish)
         self.assertNotIn('azure/login', sign)
         self.assertNotIn('packages: write', sign)
-        self.assertIn('attestations: write', sign)
+        self.assertIn('id-token: write', sign)
+        self.assertNotIn('attestations:', sign)
+        self.assertIn('verify_only:', trigger)
+        signer = (ROOT / '.github/runtime-attestation/sign.mjs').read_text()
+        self.assertIn("sigstore: 'github'", signer)
+        self.assertIn('skipWrite: true', signer)
         self.assertIn('uses: ./.github/workflows/publish-azure-runtime-image.yml', publish)
         self.assertIn('workflow_call:', PUBLISH)
         self.assertIn("github.event_name == 'workflow_dispatch'", PUBLISH)
@@ -30,11 +35,27 @@ class AzureRuntimeContract(unittest.TestCase):
         self.assertIn('github.workflow_ref == format(', PUBLISH)
         self.assertIn('environment: acr-runtime-release', PUBLISH)
         self.assertIn('gh attestation verify', verify)
-        self.assertIn('attestations: read', verify)
+        self.assertIn('--bundle "$work/bundle.json"', verify)
+        self.assertIn('sourceRepositoryIdentifier', verify)
+        self.assertIn('--source-ref "$GITHUB_REF"', verify)
+        self.assertIn('--source-digest "$GITHUB_SHA"', verify)
+        self.assertIn('--signer-digest "$GITHUB_SHA"', verify)
+        self.assertNotIn('id-token: write', verify)
+        self.assertNotIn('attestations:', verify)
         self.assertNotIn('packages: write', verify)
         self.assertNotIn('GH_TOKEN:', PUBLISH.split('    steps:', 1)[0])
         self.assertIn('needs: [sign, verify]', publish)
         self.assertIn('needs.sign.outputs.manifest', publish)
+
+    def test_untagged_verification_preserves_tag_push_admission_for_publication(self):
+        binder = WORKFLOW.split('          if [[ "$VERIFY_ONLY" == true ]]; then\n', 1)[1]
+        read_only, tag_check = binder.split('\n          else\n', 1)
+        tag_check = tag_check.split('\n          fi\n', 1)[0]
+        self.assertIn('contents/releases/candidate/release.json?ref=$revision', read_only)
+        self.assertIn('.components[$owner].version == $version', read_only)
+        self.assertIn('git/ref/tags/$VERSION_TAG', tag_check)
+        self.assertIn('release-admission.yml/runs', tag_check)
+        self.assertIn('-f event=push -f branch="$VERSION_TAG" -f head_sha="$revision"', tag_check)
 
     def test_version_copy_distinguishes_missing_drift_and_provider_failure(self):
         definitions = PUBLISH.split('          manifest_digest() {\n', 1)[1]
