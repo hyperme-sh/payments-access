@@ -1,0 +1,16 @@
+{
+  "components": {
+    "payments-access": {
+      "artifact": {
+        "kind": "package",
+        "sha256": "162773563ab29a4bd7ae4ab907fbb82b65a8e67a046fec212393bb668532046c",
+        "uri": "urn:sha256:162773563ab29a4bd7ae4ab907fbb82b65a8e67a046fec212393bb668532046c"
+      },
+      "contract": "contract.json",
+      "contract_sha256": "1956f3d791289749bbc1510fd62833bed383a473ee97f9e08fe3296374a24890",
+      "version": "0.1.1"
+    }
+  },
+  "line": "0.1",
+  "schema_version": 1
+}
