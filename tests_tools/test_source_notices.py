@@ -52,13 +52,12 @@ def test_source_inventory_does_not_clear_binary_or_missing_archive(tmp_path):
     lock = tomllib.loads((ROOT/'uv.lock').read_text())
     wheels, _ = snapshot.registry_attribution(ROOT, lock)
     rows, files = snapshot.source_attribution(ROOT, lock, wheels)
-    assert len(rows) == 34
-    assert sum(bool(row['texts']) for row in rows.values()) == 32
+    assert len(rows) == 27
+    assert sum(bool(row['texts']) for row in rows.values()) == 26
     assert rows['psycopg-binary']['artifact'] is None
-    assert rows['streamlit']['texts'] == []
     result = snapshot.prepare(ROOT, tmp_path/'prepared')
     for name, data in files.items(): assert (tmp_path/'prepared'/name).read_bytes() == data
-    native = next(row for row in result['dependencies'] if row['name'] == 'numpy')
+    native = next(row for row in result['dependencies'] if row['name'] == 'asyncpg')
     assert native['license'] == 'unreviewed; redistribution blocked'
     assert native['source_legal_status'].startswith('locked source legal texts retained')
     assert result['publication'] == 'not authorized'

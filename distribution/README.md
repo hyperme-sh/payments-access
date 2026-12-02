@@ -20,28 +20,16 @@ not been established. No private dependency wheels are bundled.
 `distribution.json` lists the locked dependency graph, declared requirements and
 unresolved distribution decisions. Owner code is licensed under Apache-2.0; LICENSE and NOTICE are retained in source and built distributions. Dependency redistribution remains blocked pending review of every dependency's license and required notices. This preparation does not change repository visibility, history, tags or release authority.
 
-### Pinned Git dependency attribution
+### Git dependency attribution
 
-`distribution/dependency-attribution.json` records the eight Git dependencies at
-exact `uv.lock` revisions. Seven have upstream legal texts retained byte-for-byte
-under `distribution/dependency-licenses`, with source paths and SHA-256 hashes.
-The pinned User service revision has no legal text for `operator-ban-store`;
-that entry stays unresolved. No dependency version is changed to obtain a newer
-license. Snapshot preparation rejects changed pins, missing rows, altered texts
-and paths outside the legal-text directory.
+`distribution/dependency-attribution.json` identifies the eight Git dependencies by
+their resolved `uv.lock` revisions. The snapshot includes upstream legal texts from
+each source, including standalone accounting and the tagged `operator-ban-store`
+package. It verifies the source references and retained text hashes.
 
-This inventory does not clear redistribution: registry dependencies, inline
-copyright notices and transitive or bundled obligations still need review.
-Fixture wheels exercise package contracts only and do not establish upstream
-licensing. Private access, history clearance and publication remain separate.
-
-`distribution/registry-attribution.json` inventories all 151 universal wheels
-selected from the 184 locked registry packages. Archive SHA-256 values are checked
-against `uv.lock`; 150 wheels contain 168 retained legal-text files. The selected
-Streamlit wheel contains no matching legal file and remains explicitly unresolved.
-The other 33 packages and all platform-specific artifacts remain unreviewed.
-Inline copyright and bundled/transitive obligations are not cleared by this scan.
-Psycopg's LGPL text alone does not satisfy source/replacement obligations.
+`distribution/registry-attribution.json` covers the 140 locked universal wheels.
+Each contains legal text verified against the corresponding archive hash. Inline,
+bundled and transitive obligations still require review.
 
 From the owning repository checkout, the offline collector reads existing
 archives without installation or execution (the collector itself is not bundled
@@ -58,13 +46,9 @@ requires refreshing this inventory from the new exact archives.
 
 ### Remaining registry source texts
 
-`distribution/source-attribution.json` records the 33 packages without universal
-wheels plus Streamlit, whose universal wheel has no matching legal file. Of these
-34 entries, 32 locked source archives contain 133 retained legal files. Streamlit's
-source archive also lacks matching legal text, and psycopg-binary has no source
-archive in the lock. Both stay unresolved. Original source archives are hash-checked
-and inspected without extracting or running code; identical repeated legal members
-are retained once, while conflicting duplicates and links are refused.
+`distribution/source-attribution.json` covers the 27 locked packages without a
+universal wheel. The inventory retains legal texts from 26 source archives.
+The lock has no source archive for psycopg-binary.
 
 From the owning repository checkout, regenerate from existing archives with:
 
@@ -92,53 +76,10 @@ arrangements. The missing psycopg-binary source archive and overall redistributi
 status remain unresolved; the prepared inventory reports platform-file coverage
 separately from its source and overall status.
 
-### Streamlit upstream license supplement
-
-The original Streamlit LICENSE is retained from official tag 1.66.1, resolved to
-commit `ca6718b7d3d788c31c97d1bc9144fd8388168f57`. Three source files match byte-for-byte
-between that commit and each exact locked wheel/source archive: `__init__.py`,
-`errors.py` and `runtime/metrics_util.py`. The six hashes, artifact identities and
-original legal hash are recorded in `distribution/upstream-attribution.json`.
-This establishes a version-bound upstream text supplement, not complete bundled
-frontend or inline attribution. The original archives' missing-text results stay
-unchanged; `upstream_legal_status` reports the retained supplement separately.
-
-From the owning source checkout, recheck existing archives and an independently
-obtained copy of the recorded upstream files without installing or executing code:
-
-    python scripts/verify_upstream_notices.py distribution/upstream-attribution.json /path/to/upstream /path/to/streamlit.whl /path/to/streamlit.tar.gz --package streamlit
-
-Prepared output includes the public license and provenance only, not upstream
-Python code or archive binaries. The verifier itself is not in the prepared source
-snapshot. Complete redistribution, source-history and image review remain open.
-
-### Operator contract matching-runtime supplement
-
-The pinned operator-ban-store revision has no legal text. The owning package at
-`a36ec82f83b4500c420316d2d59c575ac382b18b` now contains original LICENSE and NOTICE
-files. Its entire `src` tree is identical to the locked revision
-`4bac0ba16e029df058498b1926d57c10b9d66e16`; Git tree/blob identities and SHA-256
-values are recorded in `distribution/matching-source-attribution.json`.
-The original legal files are retained from that later licensed package revision.
-
-This is a matching-runtime-only supplement. Packaging metadata and tooling differ,
-and the pinned revision's missing-text status remains unchanged. Neither the pin
-nor the package version changes; complete historical-package, transitive and
-redistribution review remains open. The prepared inventory reports
-`matching_runtime_legal_status` separately, without asserting full clearance.
-
-From the owning checkout, verify existing local Git objects without checking out,
-building or executing either source revision:
-
-    python scripts/verify_git_legal_binding.py distribution/matching-source-attribution.json /path/to/repository --package operator-ban-store
-
-The verifier and external runtime code are not bundled into the prepared snapshot.
-
 ### Additional platform variants
 
 The platform inventory also retains original legal texts from every locked
-MarkupSafe (90), ckzg (24) and watchdog (10) wheel: 124 hash-checked archives
-and 134 legal files. These are artifact-specific texts, not clearance of bundled
+MarkupSafe (90) and ckzg (24) wheel. These are artifact-specific texts, not clearance of bundled
 code, inline notices, corresponding source or replacement obligations. No wheels
 are installed or retained in the prepared snapshot. Existing source and overall
 blocked status remain separate from platform-file coverage.

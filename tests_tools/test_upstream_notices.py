@@ -1,12 +1,8 @@
-import copy
 import hashlib
 import importlib.util
 import io
-import json
 from pathlib import Path
-import shutil
 import tarfile
-import tomllib
 import zipfile
 import pytest
 
@@ -15,7 +11,6 @@ def load(name):
     spec = importlib.util.spec_from_file_location(name, ROOT/'scripts'/f'{name}.py')
     module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 verifier = load('verify_upstream_notices')
-snapshot = load('prepare_snapshot')
 
 
 def bound_fixture(tmp_path):
@@ -49,36 +44,3 @@ def test_binding_refuses_changes(tmp_path, change):
     elif change == 'hash': row['anchors'][0]['sha256'] = '0'*64
     else: row['anchors'][0]['upstream_path'] = '../private'
     with pytest.raises(ValueError): verifier.verify(row, paths, upstream)
-
-
-def test_streamlit_original_license_retained_without_changing_archive_results(tmp_path):
-    lock = tomllib.loads((ROOT/'uv.lock').read_text())
-    rows, files = snapshot.upstream_attribution(ROOT, lock)
-    assert set(rows) == {'streamlit'}
-    report = json.loads((ROOT/'distribution/upstream-attribution.json').read_text())
-    row = report['dependencies'][0]
-    assert row['revision'] == 'ca6718b7d3d788c31c97d1bc9144fd8388168f57'
-    assert len(row['anchors']) == 6
-    result = snapshot.prepare(ROOT, tmp_path/'prepared')
-    for name, data in files.items(): assert (tmp_path/'prepared'/name).read_bytes() == data
-    package = next(p for p in result['dependencies'] if p['name'] == 'streamlit')
-    assert 'no legal text' in package['license']
-    assert 'unavailable' in package['source_legal_status']
-    assert package['upstream_legal_status'].startswith('version-bound upstream legal text retained')
-    assert result['publication'] == 'not authorized'
-
-
-@pytest.mark.parametrize('change', ['artifact', 'version', 'revision', 'anchors', 'text', 'path', 'duplicate'])
-def test_upstream_inventory_refuses_drift(tmp_path, change):
-    shutil.copytree(ROOT/'distribution', tmp_path/'distribution')
-    lock = tomllib.loads((ROOT/'uv.lock').read_text())
-    path = tmp_path/'distribution/upstream-attribution.json'; report = json.loads(path.read_text()); row = report['dependencies'][0]
-    if change == 'artifact': row['artifacts']['wheel']['hash'] = 'sha256:'+'0'*64
-    elif change == 'version': row['version'] = 'changed'
-    elif change == 'revision': row['revision'] = 'main'
-    elif change == 'anchors': row['anchors'] = []
-    elif change == 'text': (tmp_path/row['texts'][0]['retained']).write_text('changed')
-    elif change == 'path': row['texts'][0]['retained'] = '../private'
-    else: report['dependencies'].append(copy.deepcopy(row))
-    path.write_text(json.dumps(report))
-    with pytest.raises(ValueError): snapshot.upstream_attribution(tmp_path, lock)

@@ -93,8 +93,6 @@ python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
   --output "$scratch/contract" --release-candidate
 python3 scripts/export_release_contract.py "$scratch"/rebuilt/*.whl --output "$scratch/rebuilt-contract"
 cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
-# The historical dependency-only transition remains archived; current development
-# changes are bound to the fresh prepared contract above, not stable admission.
 
 # Assemble the tested wheel and runtime-only dependencies in the container context.
 if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
