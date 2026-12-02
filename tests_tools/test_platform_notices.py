@@ -39,8 +39,8 @@ def test_collects_each_platform_without_installing_it(tmp_path):
 def test_all_locked_psycopg_wheels_retained_without_clearing_source(tmp_path):
     lock = tomllib.loads((ROOT/'uv.lock').read_text())
     rows, files = snapshot.platform_attribution(ROOT, lock)
-    assert set(rows) == {'psycopg-binary', 'markupsafe', 'ckzg', 'watchdog'}
-    for name, count in [('markupsafe', 90), ('ckzg', 24), ('watchdog', 10)]:
+    assert set(rows) == {'psycopg-binary', 'markupsafe', 'ckzg'}
+    for name, count in [('markupsafe', 90), ('ckzg', 24)]:
         assert rows[name]['artifacts'] == count
         assert rows[name]['artifacts_with_legal_text'] == count
     assert rows['psycopg-binary']['artifacts'] == 33

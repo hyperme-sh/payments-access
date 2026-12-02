@@ -99,12 +99,12 @@ def test_snapshot_refuses_missing_or_changed_wheel_license(tmp_path):
                 snapshot.verify_artifacts(source,dist)
 
 
-def test_pinned_dependency_attribution_is_retained(tmp_path):
+def test_locked_dependency_attribution_is_retained(tmp_path):
     import tomllib
     rows, files = snapshot.dependency_attribution(ROOT, tomllib.loads((ROOT/'uv.lock').read_text()))
     assert len(rows) == 8
-    assert len([r for r in rows.values() if r['texts']]) == 7
-    assert rows['operator-ban-store']['texts'] == []
+    assert all(row['texts'] for row in rows.values())
+    assert rows['operator-ban-store']['subdirectory'] == 'core/user-service/contracts'
     result = snapshot.prepare(ROOT, tmp_path/'snapshot')
     assert result['publication'] == 'not authorized'
     for name, data in files.items():
@@ -132,10 +132,8 @@ def test_attribution_rejects_drift(tmp_path, mutation):
 def test_registry_notices_are_retained_without_clearing_other_dependencies(tmp_path):
     import tomllib
     rows, files = snapshot.registry_attribution(ROOT, tomllib.loads((ROOT/'uv.lock').read_text()))
-    assert len(rows) == 151
-    assert sum(bool(row['texts']) for row in rows.values()) == 150
-    assert rows['streamlit']['texts'] == []
-    assert 'unresolved' in rows['streamlit']['status']
+    assert len(rows) == 140
+    assert all(row['texts'] for row in rows.values())
     result = snapshot.prepare(ROOT, tmp_path/'snapshot')
     for name, data in files.items():
         assert (tmp_path/'snapshot'/name).read_bytes() == data

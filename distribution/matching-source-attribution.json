@@ -1,40 +1,5 @@
 {
   "schema_version": 1,
   "publication_allowed": false,
-  "dependencies": [
-    {
-      "name": "operator-ban-store",
-      "version": "0.1.0",
-      "source": {
-        "git": "https://github.com/hyperme-sh/user-service.git?subdirectory=core%2Fuser-service%2Fcontracts&rev=4bac0ba16e029df058498b1926d57c10b9d66e16#4bac0ba16e029df058498b1926d57c10b9d66e16"
-      },
-      "repository": "hyperme-sh/user-service",
-      "pinned_revision": "4bac0ba16e029df058498b1926d57c10b9d66e16",
-      "licensed_revision": "a36ec82f83b4500c420316d2d59c575ac382b18b",
-      "package_path": "core/user-service/contracts",
-      "runtime_path": "core/user-service/contracts/src",
-      "runtime_tree": "2966f34197d385d8d30f4d808b7d4cb4dbe5bf87",
-      "runtime_files": [
-        {
-          "path": "core/user-service/contracts/src/operator_ban_store/__init__.py",
-          "git_blob": "883e34dffa0da71c0e931845d0b12c62ed3edbbc",
-          "sha256": "5e13de07380f8354a56ee3a708e82541005b1278c62957267e37da898b4b937d",
-          "mode": "100644"
-        }
-      ],
-      "texts": [
-        {
-          "source_path": "core/user-service/contracts/LICENSE",
-          "retained": "distribution/matching-source-licenses/operator-ban-store/LICENSE",
-          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-        },
-        {
-          "source_path": "core/user-service/contracts/NOTICE",
-          "retained": "distribution/matching-source-licenses/operator-ban-store/NOTICE",
-          "sha256": "4e0d8825381f0602db01372cffbced0c85cdbbe721c79dac3cb733d505ab664c"
-        }
-      ],
-      "scope": "Only unchanged runtime source matches the later licensed revision. Pinned build metadata/tooling and complete redistribution remain unreviewed."
-    }
-  ]
+  "dependencies": []
 }
