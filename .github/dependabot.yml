@@ -32,3 +32,14 @@ updates:
         update-types:
           - minor
           - patch
+
+  - package-ecosystem: "npm"
+    directory: "/.github/runtime-attestation"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      npm-minor-and-patch:
+        update-types:
+          - minor
+          - patch
