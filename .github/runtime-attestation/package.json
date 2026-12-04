@@ -4,5 +4,11 @@
   "private": true,
   "dependencies": {
     "@actions/attest": "3.2.0"
+  },
+  "overrides": {
+    "@actions/attest": {
+      "@sigstore/bundle": "5.0.1",
+      "@sigstore/sign": "5.1.1"
+    }
   }
 }

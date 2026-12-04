@@ -98,8 +98,10 @@ cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
 if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
   uv export --frozen --no-dev "${export_options[@]}" --no-emit-project \
     --format requirements-txt --output-file "$scratch/runtime.txt" >/dev/null
-  uv pip sync --python "$scratch/venv/bin/python" --target "$RUNTIME_CONTEXT/site-packages" "$scratch/runtime.txt"
-  uv pip install --python "$scratch/venv/bin/python" --target "$RUNTIME_CONTEXT/site-packages" \
+  uv python install 3.15
+  runtime_python=$(uv python find --managed-python 3.15)
+  uv pip sync --python "$runtime_python" --target "$RUNTIME_CONTEXT/site-packages" "$scratch/runtime.txt"
+  uv pip install --python "$runtime_python" --target "$RUNTIME_CONTEXT/site-packages" \
     --no-deps "${fixture_wheels[@]}" "$scratch"/dist/*.whl
 fi
 
