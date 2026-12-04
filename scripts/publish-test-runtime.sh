@@ -9,6 +9,22 @@ trap 'docker image rm "$candidate" >/dev/null 2>&1 || true; rm -rf -- "$DOCKER_C
 test "$(docker image inspect "$TEST_IMAGE" --format '{{ index .Config.Labels "org.opencontainers.image.revision" }}')" = "$GITHUB_SHA"
 config=$(docker image inspect "$TEST_IMAGE" --format '{{.Id}}')
 printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+repo="$repository"
+record_error=$(mktemp "$DOCKER_CONFIG/test-release.XXXXXX")
+if gh api "repos/$GITHUB_REPOSITORY/releases/tags/test-$GITHUB_SHA"     --jq 'select(.prerelease and (.draft | not)) | .id' > "$DOCKER_CONFIG/test-release-id" 2>"$record_error"; then
+  test -s "$DOCKER_CONFIG/test-release-id"
+  [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/test-$GITHUB_SHA" --jq .object.sha)" == "$GITHUB_SHA" ]]
+  digest=$(gh release download "test-$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --pattern release-manifest.json --output - |
+    jq -er --arg repo "$GITHUB_REPOSITORY" --arg sha "$GITHUB_SHA" --arg image "$repo" '
+      select(.schema == 1 and .channel == "test" and .repository == $repo and .revision == $sha and .image == $image)
+      | .digest | select(test("^sha256:[0-9a-f]{64}$"))')
+  [[ "$(docker buildx imagetools inspect "$repo:sha-$GITHUB_SHA" --format '{{printf "%s" .Manifest.Digest}}')" == "$digest" ]]
+  echo "digest=$digest" >> "$GITHUB_OUTPUT"
+  exit 0
+elif ! grep -Fq '(HTTP 404)' "$record_error"; then
+  echo "Could not check for an existing TEST release."
+  exit 1
+fi
 docker tag "$TEST_IMAGE" "$candidate"
 digest=$(docker push "$candidate" | awk '/digest: sha256:/ {print $3}')
 [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]

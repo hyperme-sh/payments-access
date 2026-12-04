@@ -60,3 +60,14 @@ jobs:
         env:
           DIGEST: ${{ needs.package.outputs.digest }}
         run: '[[ "$DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]]'
+
+  test-release:
+    needs: package
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !github.event.repository.private && needs.package.outputs.digest != ''
+    permissions:
+      contents: write
+      attestations: write
+      id-token: write
+    uses: ./.github/workflows/release.yml
+    with:
+      digest: ${{ needs.package.outputs.digest }}
