@@ -54,7 +54,8 @@ class PaymentsUpstream(Protocol):
         resource: str,
         asset: str,
         amount: str | None,
-    ) -> QuoteObservation: ...
+    ) -> QuoteObservation:
+        raise NotImplementedError
 
     async def verify(
         self,
@@ -64,7 +65,8 @@ class PaymentsUpstream(Protocol):
         intent_id: str | None,
         asset: str,
         amount: str | None,
-    ) -> ReceiptObservation: ...
+    ) -> ReceiptObservation:
+        raise NotImplementedError
 
 
 @dataclass

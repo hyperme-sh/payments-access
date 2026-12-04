@@ -17,7 +17,7 @@
     "payments_service/middleware.py": "5264ddf87c14ea2b210a6f035194b55142b0ff98c55c0b080cb20ea1a3f820db",
     "payments_service/settings.py": "96a5f93b0a1805580eec499e8671c2d85b276918d14c29e5ca0577ebe554d11a",
     "payments_service/tenant.py": "caa09856750e0ccc1e7b33255b8bdf50575b859e2f8c82073bce0799a8695dfe",
-    "payments_service/upstream.py": "ef3b69d1276d8a0058021f6a3cb0abee672dd9cce00b78a7181dfadd34107120"
+    "payments_service/upstream.py": "c6749ec9a6487a50c42e6df8a8ca26268d50331a61d96b375984efaa7671dd93"
   },
   "provides_extra": [],
   "requires_dist": [
