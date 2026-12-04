@@ -1,4 +1,4 @@
-FROM python:3.13-slim-bookworm
+FROM python:3.15-slim-bookworm
 WORKDIR /app
 RUN python -m venv --without-pip /app/.venv
 COPY site-packages /app/.venv/lib/python3.13/site-packages/
