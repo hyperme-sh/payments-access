@@ -597,20 +597,20 @@
     },
     {
       "name": "dnspython",
-      "version": "2.9.1",
+      "version": "2.9.2",
       "source": {
         "registry": "https://pypi.org/simple"
       },
       "artifact": {
-        "url": "https://files.pythonhosted.org/packages/61/55/f90405bbbbd3dd8f788e92cec2d39964f5c09783f0570fc35f3bb3381485/dnspython-2.9.1-py3-none-any.whl",
-        "hash": "sha256:7c81caf8de1ed57b8cfc7e0ad4f528a0b8ceace473c7eb946df195dc9def751f",
-        "size": 360364,
-        "upload-time": "2026-10-29T18:05:10.206Z"
+        "url": "https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl",
+        "hash": "sha256:af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8",
+        "size": 360455,
+        "upload-time": "2026-11-03T23:56:52.088Z"
       },
       "texts": [
         {
-          "source_path": "dnspython-2.9.1.dist-info/licenses/LICENSE",
-          "retained": "distribution/registry-licenses/dnspython/dnspython-2.9.1.dist-info/licenses/LICENSE",
+          "source_path": "dnspython-2.9.2.dist-info/licenses/LICENSE",
+          "retained": "distribution/registry-licenses/dnspython/dnspython-2.9.2.dist-info/licenses/LICENSE",
           "sha256": "c3ea3ff5654b329c19d3bc5f7481af623c3dded4a6145585499f843ad3d741cd"
         }
       ],
