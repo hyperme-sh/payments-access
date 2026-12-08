@@ -60,40 +60,7 @@ source revisions, digests and original Actions provenance. The verifier checks
 root metadata, the complete active lock graph and transitive wheel metadata.
 Explicit private extras and unrecognized conditional pins fail closed.
 
-The read-only pull-request workflow retains tested wheels, source archives and
-artifact-derived runtime and installer contracts as Actions artifacts. It does
-not publish releases. The private dependency graph is prepared on 0.24 using immutable Git pins and
-matching artifacts. The current owner package candidate is 0.1.1.
-
-`releases/qualification` records a verified prior immutable test snapshot and its
-original Actions provenance. It is qualification evidence, not an accepted stable
-release, and must not configure the stable release baseline variable.
-`releases/prepared` records the prior 0.1.0 preparation. Package tests bind the
-current wheel to `releases/candidate` and compare the rebuilt source archive's
-contract. Contracts
-include runtime resources, Python constraints, dependencies, extras and entry
-points. An explicit qualification-only transition lists the old and new private
-pins and binds them to the complete 0.24 fixture graph. Runtime bytes, Python
-constraints, registry requirements, extras and entry points must remain unchanged.
-Source, installed-wheel and rebuilt-archive consumers qualify this exact graph;
-this does not waive stable admission or authorize arbitrary dependency changes.
-Existing owner test boundaries and live/provider qualification requirements apply.
-
-## Test qualification and stable acceptance
-
-GitHub `test-<commit>` prereleases are development snapshots. Their embedded
-package version does not reserve a stable version. Artifact and consumer evidence
-belongs under `releases/qualification`. Owning-package and artifact validation
-remain separate from stable release admission. Future test receipts must carry
-an explicit non-stable classification.
-
-`releases/accepted` and `SPANOPTICON_RELEASE_BASELINE_SHA` are reserved for an
-actual immutable stable GitHub release. The pinned shared guard verifies the live
-release channel, stable tag source and asset digests; a test snapshot cannot
-become accepted through a provenance label. No stable baseline is recorded until
-that release exists. Stable publication remains closed without a valid baseline;
-first stable bootstrap and coordinated release qualification remain separate.
-No stable version, approval prerequisite or deployment is introduced here.
+Package CI exercises the source, installed wheel and wheel rebuilt from the source archive. The immutable release tag identifies the published version. The historical qualification and preparation records remain accessible in Git. [Historical release records](https://github.com/hyperme-sh/payments-access/tree/bfc7d869a119f98e3ab678ac412f345481aec8d3/releases)
 
 ### Actions qualification and stable publication
 
