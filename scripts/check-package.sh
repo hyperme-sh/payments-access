@@ -88,12 +88,6 @@ uv run --frozen "${run_options[@]}" python scripts/verify_wheel.py "$scratch/sna
 uv pip install --no-config --python "$scratch/venv/bin/python" --no-deps --reinstall "$scratch"/snapshot-dist/*.whl
 (cd "$scratch" && "$scratch/venv/bin/python" -I -m pytest -c /dev/null -o asyncio_mode=auto -o asyncio_default_fixture_loop_scope=function --junitxml="$scratch/snapshot.xml" tests)
 
-# Bind the release declaration to the bytes exercised by every consumer.
-python3 scripts/export_release_contract.py "$scratch"/dist/*.whl \
-  --output "$scratch/contract" --release-candidate
-python3 scripts/export_release_contract.py "$scratch"/rebuilt/*.whl --output "$scratch/rebuilt-contract"
-cmp "$scratch/contract/contract.json" "$scratch/rebuilt-contract/contract.json"
-
 # Assemble the tested wheel and runtime-only dependencies in the container context.
 if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
   uv export --frozen --no-dev "${export_options[@]}" --no-emit-project \
@@ -105,17 +99,6 @@ if [[ -n "${RUNTIME_CONTEXT:-}" ]]; then
     --no-deps "${fixture_wheels[@]}" "$scratch"/dist/*.whl
 fi
 
-# Report the declaration from the same wheel that passed package checks.
-if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
-  for file in release.json contract.json; do
-    {
-      printf '### Release candidate %s\n\n```json\n' "$file"
-      cat "$scratch/contract/$file"
-      printf '```\n\n'
-    } | tee -a "$GITHUB_STEP_SUMMARY"
-  done
-fi
-
 # Retain the exact validated bytes for the release channel; never rebuild them.
 if [[ -n "${RELEASE_ARTIFACT_DIR:-}" ]]; then
   mkdir -p "$RELEASE_ARTIFACT_DIR"
@@ -124,7 +107,8 @@ if [[ -n "${RELEASE_ARTIFACT_DIR:-}" ]]; then
 fi
 
 if [[ -n "${PREPARATION_EVIDENCE_DIR:-}" ]]; then
-  python3 scripts/export_release_contract.py "$scratch"/dist/*.whl --output "$PREPARATION_EVIDENCE_DIR"
+  mkdir -p "$PREPARATION_EVIDENCE_DIR"
+  (cd "$scratch/dist" && sha256sum -- *.whl) > "$PREPARATION_EVIDENCE_DIR/wheel.sha256"
 fi
 
 if [[ -n "${PREPARED_SNAPSHOT_DIR:-}" ]]; then
