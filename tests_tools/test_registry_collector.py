@@ -63,3 +63,12 @@ def test_duplicate_members_are_rejected():
     with pytest.warns(UserWarning, match='Duplicate name'):
         artifact, data = archive([('LICENSE', b'first'), ('LICENSE', b'second')])
     with pytest.raises(ValueError, match='duplicate'): collector.inspect_wheel(artifact, data)
+
+
+def test_local_wheel_requires_a_regular_file(tmp_path):
+    artifact, data = archive([('LICENSE', b'text')])
+    source = tmp_path / 'source'
+    source.write_bytes(data)
+    (tmp_path / artifact['url'].rsplit('/', 1)[-1]).symlink_to(source)
+    with pytest.raises(ValueError, match='regular wheel'):
+        collector.local_wheel(tmp_path, artifact)

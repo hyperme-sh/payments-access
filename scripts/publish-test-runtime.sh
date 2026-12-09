@@ -6,13 +6,13 @@ DOCKER_CONFIG=$(mktemp -d "$RUNNER_TEMP/access-registry.XXXXXX")
 repository=ghcr.io/hyperme-sh/payments-access/runtime
 candidate="$repository:test-$GITHUB_SHA-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
 trap 'docker image rm "$candidate" >/dev/null 2>&1 || true; rm -rf -- "$DOCKER_CONFIG"' EXIT
-test "$(docker image inspect "$TEST_IMAGE" --format '{{ index .Config.Labels "org.opencontainers.image.revision" }}')" = "$GITHUB_SHA"
+[[ "$(docker image inspect "$TEST_IMAGE" --format '{{ index .Config.Labels "org.opencontainers.image.revision" }}')" == "$GITHUB_SHA" ]]
 config=$(docker image inspect "$TEST_IMAGE" --format '{{.Id}}')
 printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
 repo="$repository"
 record_error=$(mktemp "$DOCKER_CONFIG/test-release.XXXXXX")
 if gh api "repos/$GITHUB_REPOSITORY/releases/tags/test-$GITHUB_SHA"     --jq 'select(.prerelease and (.draft | not)) | .id' > "$DOCKER_CONFIG/test-release-id" 2>"$record_error"; then
-  test -s "$DOCKER_CONFIG/test-release-id"
+  [[ -s "$DOCKER_CONFIG/test-release-id" ]]
   [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/test-$GITHUB_SHA" --jq .object.sha)" == "$GITHUB_SHA" ]]
   digest=$(gh release download "test-$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --pattern release-manifest.json --output - |
     jq -er --arg repo "$GITHUB_REPOSITORY" --arg sha "$GITHUB_SHA" --arg image "$repo" '
@@ -30,13 +30,13 @@ digest=$(docker push "$candidate" | awk '/digest: sha256:/ {print $3}')
 [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
 reference="$repository@$digest"
 docker pull "$reference"
-test "$(docker image inspect "$reference" --format '{{.Id}}')" = "$config"
+[[ "$(docker image inspect "$reference" --format '{{.Id}}')" == "$config" ]]
 owner_tag="$repository:sha-$GITHUB_SHA"
 docker buildx imagetools create --prefer-index=false --tag "$owner_tag" "$candidate"
-test "$(docker buildx imagetools inspect "$owner_tag" --format '{{printf "%s" .Manifest.Digest}}')" = "$digest"
+[[ "$(docker buildx imagetools inspect "$owner_tag" --format '{{printf "%s" .Manifest.Digest}}')" == "$digest" ]]
 if [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]; then
   docker buildx imagetools create --prefer-index=false --tag "$repository:test" "$reference"
-  test "$(docker buildx imagetools inspect "$repository:test" --format '{{printf "%s" .Manifest.Digest}}')" = "$digest"
+  [[ "$(docker buildx imagetools inspect "$repository:test" --format '{{printf "%s" .Manifest.Digest}}')" == "$digest" ]]
   printf 'Qualified TEST runtime %s from %s (run %s)\n' "$reference" "$GITHUB_SHA" "$GITHUB_RUN_ID"
 else
   echo 'Superseded main build; the moving TEST channel was left unchanged.'

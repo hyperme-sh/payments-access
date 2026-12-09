@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import hashlib
+import io
 import json
 from pathlib import Path, PurePosixPath
 import stat
@@ -33,13 +34,13 @@ def verify(row: dict, archives: dict[str, Path], upstream: Path) -> None:
             if pure.is_absolute() or '..' in pure.parts or '\\' in member:
                 raise ValueError('unsafe archive member')
             if kind == 'wheel':
-                with zipfile.ZipFile(path) as archive:
+                with zipfile.ZipFile(io.BytesIO(data)) as archive:
                     matches = [m for m in archive.infolist() if m.filename == member]
                     if len(matches) != 1 or matches[0].is_dir() or stat.S_ISLNK(matches[0].external_attr >> 16) or matches[0].file_size > 2 * 1024 * 1024:
                         raise ValueError('invalid wheel anchor')
                     content = archive.read(matches[0])
             elif kind == 'sdist':
-                with tarfile.open(path) as archive:
+                with tarfile.open(fileobj=io.BytesIO(data)) as archive:
                     matches = [m for m in archive if m.name == member]
                     if len(matches) != 1 or not matches[0].isfile() or matches[0].size > 2 * 1024 * 1024:
                         raise ValueError('invalid source anchor')
