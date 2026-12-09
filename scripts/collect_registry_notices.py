@@ -2,7 +2,7 @@
 from __future__ import annotations
 import hashlib
 import io
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 import re
 import stat
 import zipfile
@@ -35,9 +35,19 @@ def inspect_wheel(artifact: dict, data: bytes) -> dict[str, bytes]:
     return texts
 
 
+def local_wheel(directory, artifact: dict) -> Path:
+    filename = artifact["url"].rsplit("/", 1)[-1]
+    if not re.fullmatch(r"[A-Za-z0-9_.+-]+[.]whl", filename):
+        raise ValueError("invalid wheel filename")
+    root = Path(directory).resolve(strict=True)
+    path = root / filename
+    if path.is_symlink() or not path.is_file():
+        raise ValueError("expected a regular wheel file")
+    return path
+
+
 def collect(lock: dict, wheel_directory, output) -> dict:
     import json
-    from pathlib import Path
     output = Path(output)
     if output.exists():
         raise ValueError("output must not exist")
@@ -49,7 +59,7 @@ def collect(lock: dict, wheel_directory, output) -> dict:
         if len(wheels) > 1:
             raise ValueError("ambiguous universal wheel")
         for artifact in wheels:
-            data = (Path(wheel_directory) / artifact["url"].rsplit("/", 1)[-1]).read_bytes()
+            data = local_wheel(wheel_directory, artifact).read_bytes()
             texts = inspect_wheel(artifact, data)
             row = {"name": package["name"], "version": package["version"], "source": package["source"],
                    "artifact": artifact, "texts": [], "status":
@@ -66,6 +76,7 @@ def collect(lock: dict, wheel_directory, output) -> dict:
               "scope": "All locked universal wheels only; platform-specific artifacts, inline copyright and bundled/transitive obligations remain unreviewed. Retained texts do not establish redistribution clearance.",
               "dependencies": sorted(rows, key=lambda row: row["name"])}
     files["distribution/registry-attribution.json"] = (json.dumps(report, indent=2) + "\n").encode()
+    output.mkdir(parents=True)
     for name, content in files.items():
         target = output / name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -75,7 +86,6 @@ def collect(lock: dict, wheel_directory, output) -> dict:
 
 def collect_platform(lock: dict, package_name: str, wheel_directory, output) -> dict:
     import json
-    from pathlib import Path
     output = Path(output)
     if output.exists():
         raise ValueError("output must not exist")
@@ -86,7 +96,7 @@ def collect_platform(lock: dict, package_name: str, wheel_directory, output) -> 
     artifacts, files = [], {}
     for artifact in package["wheels"]:
         filename = artifact["url"].rsplit("/", 1)[-1]
-        texts = inspect_wheel(artifact, (Path(wheel_directory) / filename).read_bytes())
+        texts = inspect_wheel(artifact, local_wheel(wheel_directory, artifact).read_bytes())
         row = {"artifact": artifact, "texts": []}
         for member, content in sorted(texts.items()):
             target = PurePosixPath("distribution/platform-licenses") / package_name / filename.removesuffix(".whl") / member
@@ -99,6 +109,7 @@ def collect_platform(lock: dict, package_name: str, wheel_directory, output) -> 
               "scope": "All locked wheels for the selected package only. Original legal files retained; native source/replacement and complete bundled/inline attribution remain unreviewed. No build or deployment qualification.",
               "dependencies": [{"name": package_name, "version": package["version"], "source": package["source"], "artifacts": artifacts}]}
     files["distribution/platform-attribution.json"] = (json.dumps(report, indent=2) + "\n").encode()
+    output.mkdir(parents=True)
     for name, content in files.items():
         target = output / name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -109,7 +120,6 @@ def collect_platform(lock: dict, package_name: str, wheel_directory, output) -> 
 if __name__ == "__main__":
     import argparse
     import tomllib
-    from pathlib import Path
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--platform-package")
     parser.add_argument("lock", type=Path)
