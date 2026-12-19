@@ -91,6 +91,20 @@ jobs:
             revision=$(printf '%s' "$MANIFEST" | base64 -d | jq -er '.source_sha')
             [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
             input="$repository:sha-$revision"
+            if ! manifest_digest "$input" 2>"$DOCKER_CONFIG/lookup.err" >/dev/null; then
+              manifest_missing "$input"
+              for alias in latest test; do
+                candidate="$repository:$alias"
+                if observed=$(manifest_digest "$candidate" 2>"$DOCKER_CONFIG/lookup.err"); then
+                  if [[ "$observed" == "$DIGEST" ]]; then
+                    input="$candidate"
+                    break
+                  fi
+                  continue
+                fi
+                manifest_missing "$candidate"
+              done
+            fi
           fi
           snapshot="$DOCKER_CONFIG/verified"
           mkdir -m 700 -- "$snapshot"
