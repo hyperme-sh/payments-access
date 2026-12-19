@@ -38,11 +38,14 @@ The main-only shared-runner workflow uses pinned actions, read-only contents and
 repository credential headers. Actions remains disabled pending scoped
 `DEPENDENCY_READ_TOKEN` access and shared-runner qualification.
 
-## Release channels
+## Release tags
 
-Main validation retains its exact qualified files in Actions artifacts. It does
-not create GitHub releases or tags. Historical `test-<commit>` prereleases remain
-qualification evidence and do not establish an accepted stable release.
+Main CI publishes `ghcr.io/hyperme-sh/payments-access/runtime:sha-<revision>` and
+moves `:latest` only when that revision is still the branch tip. Historical
+`test-<commit>` prereleases remain qualification evidence; new manifests record
+`channel: latest` (older records may still say `channel: test`). Main validation
+does not create `vX.Y.Z` git tags or environment channel aliases (`:test`,
+`:prod`, and similar).
 
 Stable publication requires an explicit `vMAJOR.MINOR.PATCH` tag, the exact
 successful main validation artifact, compatible declared contracts and an actual
@@ -138,14 +141,13 @@ gh attestation verify runtime-release-manifest.json --repo hyperme-sh/payments-a
 ```
 
 Confirm that the manifest's `test_run_id` names a successful `package.yml`
-run for `source_sha`. For an authorized promotion, use
-`docker buildx imagetools inspect IMAGE:prod --format '{{printf "%s" .Manifest.Digest}}'`
-or the selected minor tag and repeat for `latest` in both registries. Each
-result must equal the signed manifest's `digest` for the promoted version.
-Deploy and pull using the selected tag.
+run for `source_sha`. For an authorized promotion, compare the signed manifest
+`digest` to the selected `vX.Y.Z` tag (and `:latest` when applicable) in both
+registries using `docker buildx imagetools inspect`. Deploy and pull using the
+authorized version tag.
 
 ## Container image selection
 
-Container builds and CI select images by version or channel tag. CI checks
+Container builds and CI select images by version tag or `:latest`. CI checks
 Dockerfiles, Compose files, and workflow image declarations for digest selectors.
 A resolved digest may be recorded as provenance.

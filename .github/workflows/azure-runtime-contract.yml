@@ -26,3 +26,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/test-azure-runtime.py
+      - run: python3 scripts/test-publish-test-runtime.py
