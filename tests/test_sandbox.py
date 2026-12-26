@@ -37,3 +37,15 @@ async def test_synthetic_access(monkeypatch):
         assert (await client.post("receipt", json=data)).json() == first
         claims["scope"] = "payments:sandbox:intent"
         assert (await client.post("receipt", json=data)).status_code == 403
+
+
+def test_standalone_factory_configures_identity(monkeypatch):
+    from controlplane_identity import configuration
+    monkeypatch.setattr(configuration, "_configured", None)
+    monkeypatch.setenv("S3RCH_SPANOPTICON_TENANT_ID", str(uuid4()))
+    monkeypatch.setenv("S3RCH_ACCESS_ENV", "test-vm-synthetic")
+    monkeypatch.setenv("KEYCLOAK_ISSUER", ISSUER)
+    monkeypatch.setenv("PAYMENTS_UPSTREAM", "mock")
+    create_sandbox()
+    assert configuration.settings.keycloak_allowed_audience_set() == {"s3rch-web"}
+    assert configuration.settings.keycloak_allowed_azp_set() == {"s3rch-web"}

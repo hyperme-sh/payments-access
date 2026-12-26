@@ -57,7 +57,16 @@ def create_sandbox(*, validator=None):
         raise RuntimeError("Invalid tenant")
     tenant = str(tenant_id)
     if validator is None:
+        from controlplane_api.config import settings
+        from controlplane_identity.configuration import configure_identity
         from controlplane_identity.security.keycloak_jwt import KeycloakJWTValidator
+        # This factory runs in a dedicated process, outside the service app.
+        configure_identity(settings.model_copy(update={
+            "keycloak_allowed_client_ids": "s3rch-web",
+            "keycloak_allowed_audiences": "s3rch-web",
+            "keycloak_client_id": "s3rch-web",
+            "keycloak_issuer": ISSUER,
+        }))
         validator = KeycloakJWTValidator(ISSUER + "/protocol/openid-connect/certs", ISSUER, "s3rch-web", None)
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
     pending = {}
@@ -70,6 +79,10 @@ def create_sandbox(*, validator=None):
                 if store[key][2] <= now:
                     del store[key]
         return now
+
+    @app.get("/health/ready")
+    async def ready():
+        return {"sandbox": True}
 
     @app.post("/api/v1/payments/v0/intent")
     async def intent(request: Request, response: Response, body: Fixture):
