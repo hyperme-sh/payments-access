@@ -21,17 +21,19 @@ gh)
 skopeo)
   target=${!#}
   file="$DOCKER_CONFIG/${target//\//_}"
-  if [[ "$target" == dir:* ]]; then
-    mkdir "$DOCKER_CONFIG/checked"
-    echo manifest > "$DOCKER_CONFIG/checked/manifest.json"
-    touch "$DOCKER_CONFIG/log"
-  elif [[ "$1" == copy ]]; then
-    [[ "$*" == *"dir:$DOCKER_CONFIG/checked"* ]]
-    echo "$target" >> "$DOCKER_CONFIG/log"
-    cp "$DOCKER_CONFIG/checked/manifest.json" "$file"
-  elif [[ "$target" == *ghcr* && "$MODE" == *retry* && "$target" != *latest ]]; then
-    if [[ "$MODE" == *different ]]; then echo unrelated; else echo manifest; fi
+  touch "$DOCKER_CONFIG/log"
+  if [[ "$1" == copy ]]; then
+    source=${@: -2:1}
+    echo "$source -> $target" >> "$DOCKER_CONFIG/log"
+    if [[ "$source" == docker-daemon:local ]]; then
+      echo manifest > "$file"
+    else
+      cat "$DOCKER_CONFIG/${source//\\//_}" > "$file"
+    fi
   elif [[ -f "$file" ]]; then cat "$file"
+  elif [[ "$target" == *azurecr* && "$MODE" == *retry* ]]; then
+    echo previous-build | tee "$file"
+  elif [[ "$target" == *ghcr* && "$MODE" == *different ]]; then echo unrelated
   elif [[ "$target" == *azurecr* && "$MODE" == *conflict ]]; then echo unrelated
   else echo "$MODE" >&2; exit 1
   fi ;;
@@ -76,7 +78,9 @@ class PublishTests(unittest.TestCase):
         code, log = self.publish(mode="manifest unknown retry")
         self.assertEqual(code, 0)
         self.assertNotIn("refs/tags", log)
-        self.assertIn("azurecr.io/payments-access:v0.1.3", log)
+        self.assertNotIn("docker-daemon:", log)
+        self.assertIn("azurecr.io/payments-access:v0.1.3 -> docker://ghcr.io", log)
+        self.assertIn("ghcr.io/hyperme-sh/payments-access:v0.1.3 -> docker://ghcr.io", log)
 
     def test_registry_failure(self):
         for mode in ("denied", "manifest unknown conflict"):

@@ -23,22 +23,17 @@ else
   [[ "$reserved" == "$GITHUB_SHA" ]]
 fi
 
-# Publish only from the checked build. Registry images never become inputs.
-snapshot="$DOCKER_CONFIG/checked"
-skopeo copy --format v2s2 --dest-compress "docker-daemon:$TEST_IMAGE" "dir:$snapshot"
-
-publish() {
-  local ref=$1 errors="$DOCKER_CONFIG/inspect.err"
-  if [[ "$ref" != *:latest ]]; then
-    if skopeo inspect --authfile "$auth" --raw "docker://$ref" > /dev/null 2>"$errors"; then
-      [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $ref" >&2; exit 1; }
-      return 0
-    elif ! grep -Eqi 'manifest unknown|name unknown' "$errors"; then
-      cat "$errors" >&2
-      exit 1
-    fi
+# Reserve ACR first. A retry can complete the GHCR mirror from that tag.
+ensure_version() {
+  local ref=$1 source=$2 errors="$DOCKER_CONFIG/inspect.err"
+  if skopeo inspect --authfile "$auth" --raw "docker://$ref" > /dev/null 2>"$errors"; then
+    [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $ref" >&2; exit 1; }
+    return 0
+  elif ! grep -Eqi 'manifest unknown|name unknown' "$errors"; then
+    cat "$errors" >&2
+    exit 1
   fi
-  skopeo copy --authfile "$auth" "dir:$snapshot" "docker://$ref"
+  skopeo copy --authfile "$auth" "$source" "docker://$ref"
 }
 
 # Compare the two registry responses directly, using only versioned names.
@@ -52,19 +47,16 @@ verify_pair() {
   }
 }
 
-publish "$ghcr:$tag"
-publish "$acr:$tag"
+ensure_version "$acr:$tag" "docker-daemon:$TEST_IMAGE"
+ensure_version "$ghcr:$tag" "docker://$acr:$tag"
 verify_pair "$tag"
 echo "Verified $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
 main_tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
 if [[ "$main_tip" == "$GITHUB_SHA" ]]; then
-  # Do not advance either moving tag if a reserved version differs.
-  cmp -s "$snapshot/manifest.json" "$DOCKER_CONFIG/ghcr" || {
-    echo "Keeping latest unchanged because $tag differs from this build" >&2
-    exit 1
-  }
-  publish "$ghcr:latest"
-  publish "$acr:latest"
+  mv "$DOCKER_CONFIG/ghcr" "$DOCKER_CONFIG/version"
+  for registry in "$acr" "$ghcr"; do
+    skopeo copy --authfile "$auth" "docker://$registry:$tag" "docker://$registry:latest"
+  done
   verify_pair latest
-  cmp -s "$snapshot/manifest.json" "$DOCKER_CONFIG/ghcr"
+  cmp -s "$DOCKER_CONFIG/version" "$DOCKER_CONFIG/ghcr"
 fi
