@@ -35,29 +35,28 @@ digest() {
   fi
 }
 
+# Both registries receive the same compressed manifest from the checked image.
+snapshot="$DOCKER_CONFIG/checked"
+skopeo copy --format v2s2 --dest-compress "docker-daemon:$TEST_IMAGE" "dir:$snapshot"
+source_digest="sha256:$(sha256sum "$snapshot/manifest.json" | cut -d' ' -f1)"
+
 copy_checked() {
-  skopeo copy --authfile "$auth" --preserve-digests "docker://$ghcr@$source_digest" "docker://$1"
+  skopeo copy --authfile "$auth" --preserve-digests "dir:$snapshot" "docker://$1"
   [[ "$(digest "$1")" == "$source_digest" ]]
 }
 
-# A retry can resume after either registry write. Never replace a version.
-if source_digest=$(digest "$ghcr:$tag"); then
-  [[ "$reserved" == "$GITHUB_SHA" ]]
-else
-  [[ $? == 3 ]]
-  skopeo copy --authfile "$auth" --digestfile "$DOCKER_CONFIG/pushed" \
-    "docker-daemon:$TEST_IMAGE" "docker://$ghcr:$tag"
-  source_digest=$(cat "$DOCKER_CONFIG/pushed")
-  [[ "$(digest "$ghcr:$tag")" == "$source_digest" ]]
-fi
-skopeo inspect --authfile "$auth" --config "docker://$ghcr@$source_digest" |
-  jq -e --arg sha "$GITHUB_SHA" '.config.Labels["org.opencontainers.image.revision"] == $sha' >/dev/null
-if existing=$(digest "$acr:$tag"); then
-  [[ "$existing" == "$source_digest" ]]
-else
-  [[ $? == 3 ]]
-  copy_checked "$acr:$tag"
-fi
+# A retry may reuse a tag only if its bytes match this run's checked image.
+for registry in "$ghcr" "$acr"; do
+  if existing=$(digest "$registry:$tag"); then
+    [[ "$existing" == "$source_digest" ]] || {
+      echo "Refusing conflicting $registry:$tag" >&2
+      exit 1
+    }
+  else
+    [[ $? == 3 ]]
+    copy_checked "$registry:$tag"
+  fi
+done
 echo "Verified $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
 main_tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
 if [[ "$main_tip" == "$GITHUB_SHA" ]]; then

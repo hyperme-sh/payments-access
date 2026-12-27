@@ -44,7 +44,7 @@ Each main merge builds and checks one runtime. The serialized publisher takes
 the major and minor from pyproject.toml and reserves the next patch with a Git
 tag. It copies the same version to ghcr.io/hyperme-sh/payments-access and
 acrfybereus2cg47.azurecr.io/payments-access and compares manifest digests.
-A retry reuses its version. Only the current main commit advances latest.
+A retry reuses its version only if existing manifests match the checked local image. Only the current main commit advances latest.
 The Infra TEST updater polls ACR. Publishing does not deploy production.
 
 ### Package preparation

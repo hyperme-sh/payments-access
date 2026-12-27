@@ -14,21 +14,23 @@ docker)
 az) echo stub ;;
 gh)
   case "$*" in
-    *--paginate*) printf 'v0.1.2\tprevious\n' ;;
+    *--paginate*) if [[ "$MODE" == *retry* ]]; then printf 'v0.1.3\\tcurrent\\n'; fi; printf 'v0.1.2\tprevious\n' ;;
     *--method*) echo "$*" >> "$DOCKER_CONFIG/log" ;;
     *) echo "$TIP" ;;
   esac ;;
 skopeo)
   target=${!#}
   file="$DOCKER_CONFIG/${target//\//_}"
-  if [[ "$1" == copy ]]; then
+  if [[ "$target" == dir:* ]]; then
+    mkdir "$DOCKER_CONFIG/checked"
+    echo manifest > "$DOCKER_CONFIG/checked/manifest.json"
+    touch "$DOCKER_CONFIG/log"
+  elif [[ "$1" == copy ]]; then
+    [[ "$*" == *"dir:$DOCKER_CONFIG/checked"* && "$*" == *--preserve-digests* ]]
     echo "$target" >> "$DOCKER_CONFIG/log"
-    echo manifest > "$file"
-    if [[ "$*" == *--digestfile* ]]; then
-      echo "sha256:$(sha256sum "$file" | cut -d' ' -f1)" > "$DOCKER_CONFIG/pushed"
-    fi
-  elif [[ "$*" == *--config* ]]; then
-    echo '{"config":{"Labels":{"org.opencontainers.image.revision":"current"}}}'
+    cp "$DOCKER_CONFIG/checked/manifest.json" "$file"
+  elif [[ "$target" == *ghcr* && "$MODE" == *retry* && "$target" != *latest ]]; then
+    if [[ "$MODE" == *different ]]; then echo unrelated; else echo manifest; fi
   elif [[ -f "$file" ]]; then cat "$file"
   elif [[ "$target" == *azurecr* && "$MODE" == *conflict ]]; then echo unrelated
   else echo "$MODE" >&2; exit 1
@@ -65,6 +67,15 @@ class PublishTests(unittest.TestCase):
         code, log = self.publish(tip="newer")
         self.assertEqual(code, 0)
         self.assertNotIn(":latest", log)
+
+    def test_resume_checks_source_bytes(self):
+        code, log = self.publish(mode="manifest unknown retry different")
+        self.assertNotEqual(code, 0)
+        self.assertEqual(log, "")
+        code, log = self.publish(mode="manifest unknown retry")
+        self.assertEqual(code, 0)
+        self.assertNotIn("refs/tags", log)
+        self.assertIn("azurecr.io/payments-access:v0.1.3", log)
 
     def test_registry_failure(self):
         for mode in ("denied", "manifest unknown conflict"):
