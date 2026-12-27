@@ -40,7 +40,7 @@ jobs:
           mkdir -m 700 "$RUNTIME_CONTEXT/azure" "$RUNTIME_CONTEXT/docker"
           echo "AZURE_CONFIG_DIR=$RUNTIME_CONTEXT/azure" >> "$GITHUB_ENV"
           echo "DOCKER_CONFIG=$RUNTIME_CONTEXT/docker" >> "$GITHUB_ENV"
-      - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906
+      - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
