@@ -23,43 +23,48 @@ else
   [[ "$reserved" == "$GITHUB_SHA" ]]
 fi
 
-digest() {
-  local reference=$1 manifest="$DOCKER_CONFIG/manifest.json" errors="$DOCKER_CONFIG/inspect.err"
-  if skopeo inspect --authfile "$auth" --raw "docker://$reference" > "$manifest" 2> "$errors"; then
-    printf 'sha256:%s\n' "$(sha256sum "$manifest" | cut -d' ' -f1)"
-  elif grep -Eqi 'manifest unknown|name unknown' "$errors"; then
-    return 3
-  else
-    cat "$errors" >&2
-    return 1
-  fi
-}
-
-# Both registries receive the same compressed manifest from the checked image.
+# Publish only from the checked build. Registry images never become inputs.
 snapshot="$DOCKER_CONFIG/checked"
 skopeo copy --format v2s2 --dest-compress "docker-daemon:$TEST_IMAGE" "dir:$snapshot"
-source_digest="sha256:$(sha256sum "$snapshot/manifest.json" | cut -d' ' -f1)"
 
-copy_checked() {
-  skopeo copy --authfile "$auth" --preserve-digests "dir:$snapshot" "docker://$1"
-  [[ "$(digest "$1")" == "$source_digest" ]]
+publish() {
+  local ref=$1 errors="$DOCKER_CONFIG/inspect.err"
+  if [[ "$ref" != *:latest ]]; then
+    if skopeo inspect --authfile "$auth" --raw "docker://$ref" > /dev/null 2>"$errors"; then
+      [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $ref" >&2; exit 1; }
+      return 0
+    elif ! grep -Eqi 'manifest unknown|name unknown' "$errors"; then
+      cat "$errors" >&2
+      exit 1
+    fi
+  fi
+  skopeo copy --authfile "$auth" "dir:$snapshot" "docker://$ref"
 }
 
-# A retry may reuse a tag only if its bytes match this run's checked image.
-for registry in "$ghcr" "$acr"; do
-  if existing=$(digest "$registry:$tag"); then
-    [[ "$existing" == "$source_digest" ]] || {
-      echo "Refusing conflicting $registry:$tag" >&2
-      exit 1
-    }
-  else
-    [[ $? == 3 ]]
-    copy_checked "$registry:$tag"
-  fi
-done
+# Compare the two registry responses directly, using only versioned names.
+verify_pair() {
+  local alias=$1
+  skopeo inspect --authfile "$auth" --raw "docker://$ghcr:$alias" > "$DOCKER_CONFIG/ghcr"
+  skopeo inspect --authfile "$auth" --raw "docker://$acr:$alias" > "$DOCKER_CONFIG/acr"
+  cmp -s "$DOCKER_CONFIG/ghcr" "$DOCKER_CONFIG/acr" || {
+    echo "Registry copies differ for $alias" >&2
+    exit 1
+  }
+}
+
+publish "$ghcr:$tag"
+publish "$acr:$tag"
+verify_pair "$tag"
 echo "Verified $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
 main_tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
 if [[ "$main_tip" == "$GITHUB_SHA" ]]; then
-  copy_checked "$ghcr:latest"
-  copy_checked "$acr:latest"
+  # Do not advance either moving tag if a reserved version differs.
+  cmp -s "$snapshot/manifest.json" "$DOCKER_CONFIG/ghcr" || {
+    echo "Keeping latest unchanged because $tag differs from this build" >&2
+    exit 1
+  }
+  publish "$ghcr:latest"
+  publish "$acr:latest"
+  verify_pair latest
+  cmp -s "$snapshot/manifest.json" "$DOCKER_CONFIG/ghcr"
 fi

@@ -26,7 +26,7 @@ skopeo)
     echo manifest > "$DOCKER_CONFIG/checked/manifest.json"
     touch "$DOCKER_CONFIG/log"
   elif [[ "$1" == copy ]]; then
-    [[ "$*" == *"dir:$DOCKER_CONFIG/checked"* && "$*" == *--preserve-digests* ]]
+    [[ "$*" == *"dir:$DOCKER_CONFIG/checked"* ]]
     echo "$target" >> "$DOCKER_CONFIG/log"
     cp "$DOCKER_CONFIG/checked/manifest.json" "$file"
   elif [[ "$target" == *ghcr* && "$MODE" == *retry* && "$target" != *latest ]]; then
@@ -68,10 +68,11 @@ class PublishTests(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertNotIn(":latest", log)
 
-    def test_resume_checks_source_bytes(self):
+    def test_resume_reuses_reserved_version(self):
         code, log = self.publish(mode="manifest unknown retry different")
         self.assertNotEqual(code, 0)
-        self.assertEqual(log, "")
+        self.assertNotIn(":latest", log)
+        self.assertNotIn("ghcr.io/hyperme-sh/payments-access:v", log)
         code, log = self.publish(mode="manifest unknown retry")
         self.assertEqual(code, 0)
         self.assertNotIn("refs/tags", log)

@@ -43,8 +43,9 @@ repository credential headers. Actions remains disabled pending scoped
 Each main merge builds and checks one runtime. The serialized publisher takes
 the major and minor from pyproject.toml and reserves the next patch with a Git
 tag. It copies the same version to ghcr.io/hyperme-sh/payments-access and
-acrfybereus2cg47.azurecr.io/payments-access and compares manifest digests.
-A retry reuses its version only if existing manifests match the checked local image. Only the current main commit advances latest.
+acrfybereus2cg47.azurecr.io/payments-access and checks that both registries serve identical copies.
+Retries reuse the reserved Git tag and leave existing versions untouched.
+Only the current main commit advances latest.
 The Infra TEST updater polls ACR. Publishing does not deploy production.
 
 ### Package preparation
@@ -102,4 +103,3 @@ this preparation changes no visibility, history, version or publication policy.
 
 Container builds and CI select images by version tag or `:latest`. CI checks
 Dockerfiles, Compose files, and workflow image declarations for digest selectors.
-A resolved digest may be recorded as provenance.
