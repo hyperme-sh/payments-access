@@ -14,7 +14,7 @@ docker)
 az) echo stub ;;
 gh)
   case "$*" in
-    *--paginate*) if [[ "$MODE" == *retry* ]]; then printf 'v0.1.3\\tcurrent\\n'; fi; printf 'v0.1.2\tprevious\n' ;;
+    *--paginate*) if [[ "$MODE" == *retry* ]]; then printf 'v0.1.3\tcurrent\n'; fi; printf 'v0.1.2\tprevious\n' ;;
     *--method*) echo "$*" >> "$DOCKER_CONFIG/log" ;;
     *) echo "$TIP" ;;
   esac ;;
