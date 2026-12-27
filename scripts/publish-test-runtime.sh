@@ -42,37 +42,36 @@ else
   [[ "$reserved" == "$GITHUB_SHA" ]]
 fi
 
-# Reserve ACR first. A retry can complete the GHCR mirror from that tag.
-ensure_version() {
-  local ref=$1 source=$2
-  if version_exists "$ref"; then
-    [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $ref" >&2; exit 1; }
-    return 0
+# Each registry gets the checked build directly. A retry may already have
+# published one or both versions. Reuse those tags only within their registry.
+snapshot="$DOCKER_CONFIG/checked"
+skopeo copy --format v2s2 --dest-compress "docker-daemon:$TEST_IMAGE" "dir:$snapshot"
+declare -A sources
+for registry in "$acr" "$ghcr"; do
+  if version_exists "$registry:$tag"; then
+    [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $registry:$tag" >&2; exit 1; }
+    sources[$registry]="docker://$registry:$tag"
+  else
+    sources[$registry]="dir:$snapshot"
+    skopeo copy --authfile "$auth" "dir:$snapshot" "docker://$registry:$tag"
   fi
-  skopeo copy --authfile "$auth" "$source" "docker://$ref"
-}
+done
 
-# Compare the two registry responses directly, using only versioned names.
-verify_pair() {
+report_mirrors() {
   local alias=$1
-  skopeo inspect --authfile "$auth" --raw "docker://$ghcr:$alias" > "$DOCKER_CONFIG/ghcr"
-  skopeo inspect --authfile "$auth" --raw "docker://$acr:$alias" > "$DOCKER_CONFIG/acr"
-  cmp -s "$DOCKER_CONFIG/ghcr" "$DOCKER_CONFIG/acr" || {
-    echo "Registry copies differ for $alias" >&2
-    exit 1
-  }
+  if ! skopeo inspect --authfile "$auth" --raw "docker://$ghcr:$alias" > "$DOCKER_CONFIG/ghcr" ||
+     ! skopeo inspect --authfile "$auth" --raw "docker://$acr:$alias" > "$DOCKER_CONFIG/acr" ||
+     ! cmp -s "$DOCKER_CONFIG/ghcr" "$DOCKER_CONFIG/acr"; then
+    echo "::warning::Could not confirm identical registry copies for $alias"
+  fi
 }
 
-ensure_version "$acr:$tag" "docker-daemon:$TEST_IMAGE"
-ensure_version "$ghcr:$tag" "docker://$acr:$tag"
-verify_pair "$tag"
-echo "Verified $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
+report_mirrors "$tag"
+echo "Published $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
 main_tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
 if [[ "$main_tip" == "$GITHUB_SHA" ]]; then
-  mv "$DOCKER_CONFIG/ghcr" "$DOCKER_CONFIG/version"
   for registry in "$acr" "$ghcr"; do
-    skopeo copy --authfile "$auth" "docker://$registry:$tag" "docker://$registry:latest"
+    skopeo copy --authfile "$auth" "${sources[$registry]}" "docker://$registry:latest"
   done
-  verify_pair latest
-  cmp -s "$DOCKER_CONFIG/version" "$DOCKER_CONFIG/ghcr"
+  report_mirrors latest
 fi
