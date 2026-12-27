@@ -7,6 +7,7 @@ on:
       - '.github/runtime-attestation/**'
       - 'scripts/test-azure-runtime.py'
       - 'scripts/publish-test*'
+      - 'scripts/*next_patch.py'
   push:
     branches: [main]
     paths:
@@ -14,6 +15,7 @@ on:
       - '.github/runtime-attestation/**'
       - 'scripts/test-azure-runtime.py'
       - 'scripts/publish-test*'
+      - 'scripts/*next_patch.py'
 
 permissions:
   contents: read
@@ -27,3 +29,4 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/test-azure-runtime.py
       - run: python3 scripts/test-publish-test-runtime.py
+      - run: python3 scripts/test_next_patch.py

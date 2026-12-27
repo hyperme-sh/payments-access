@@ -40,19 +40,17 @@ repository credential headers. Actions remains disabled pending scoped
 
 ## Release tags
 
-Main CI publishes `ghcr.io/hyperme-sh/payments-access/runtime:sha-<revision>` and
-moves `:latest` only when that revision is still the branch tip. Historical
-`test-<commit>` prereleases remain qualification evidence; new manifests record
-`channel: latest` (older records may still say `channel: test`). Main validation
-does not create `vX.Y.Z` git tags or environment channel aliases (`:test`,
-`:prod`, and similar).
-
-Stable publication requires an explicit `vMAJOR.MINOR.PATCH` tag, the exact
-successful main validation artifact, compatible declared contracts and an actual
-immutable stable baseline. The publisher independently verifies that evidence;
-successful caller jobs alone cannot establish acceptance. Missing evidence and
-first-stable bootstrap remain closed. Package qualification, coordinated consumer
-acceptance and runtime deployment remain separate.
+Each main merge builds and checks one runtime. The serialized publisher takes
+the major and minor from pyproject.toml and reserves the next patch with a Git
+tag. It copies the same version to ghcr.io/hyperme-sh/payments-access and
+acrfybereus2cg47.azurecr.io/payments-access and checks that both registries serve identical copies.
+A new patch requires an unused tag in both registries before Git reservation.
+Retries reuse the reserved Git tag and leave existing versions untouched.
+Fresh writes use one local build. On retry each registry reuses its own
+published version for latest. Neither registry supplies the other.
+Mirror differences produce warnings only.
+Only the current main commit advances latest.
+The Infra TEST updater polls ACR. Publishing does not deploy production.
 
 ### Package preparation
 
@@ -64,15 +62,6 @@ root metadata, the complete active lock graph and transitive wheel metadata.
 Explicit private extras and unrecognized conditional pins fail closed.
 
 Package CI exercises the source, installed wheel and wheel rebuilt from the source archive. The immutable release tag identifies the published version. The historical qualification and preparation records remain accessible in Git. [Historical release records](https://github.com/hyperme-sh/payments-access/tree/bfc7d869a119f98e3ab678ac412f345481aec8d3/releases)
-
-### Actions qualification and stable publication
-
-Main merges and workflow completion do not publish GitHub test releases. Exact
-qualification files remain in Actions artifacts with finite retention. The pinned
-publisher independently verifies a real immutable stable baseline and refuses
-qualification snapshots, even if a caller job reports success. Existing valid
-stable records are retained; no release, version change, deployment or human
-approval prerequisite is introduced by this correction.
 
 ## Neutral accounting access
 
@@ -114,40 +103,7 @@ require authorized access. Redistribution and anonymous installation are not
 established. A bounded credential-pattern scan runs over every prepared file;
 this preparation changes no visibility, history, version or publication policy.
 
-## Verify an Azure runtime release
-
-The main-only **Publish the qualified runtime version to Azure** workflow
-publishes the qualified image under the authorized `vX.Y.Z` in the release
-registry. Supply the successful main `package.yml` run that qualified the version.
-The publisher records the signed manifest and portable Sigstore bundle in its
-successful run summary.
-
-Decode the value labeled `ACR manifest base64` with the command below. Save the
-**Verified Sigstore bundle** JSON block from the same run as
-`runtime-release-bundle.json`. Set `WORKFLOW_SHA` to the full commit SHA of that
-publishing workflow run. The manifest's `source_sha` identifies the image source.
-
-```sh
-printf '%s' "$MANIFEST_BASE64" | base64 -d > runtime-release-manifest.json
-gh attestation trusted-root --hostname github.com > trusted-root.jsonl
-repository_id=$(gh api repos/hyperme-sh/payments-access --jq '.id | tostring')
-gh attestation verify runtime-release-manifest.json --repo hyperme-sh/payments-access \
-  --bundle runtime-release-bundle.json --custom-trusted-root trusted-root.jsonl \
-  --signer-workflow hyperme-sh/payments-access/.github/workflows/publish-azure-runtime.yml \
-  --source-ref refs/heads/main --source-digest "$WORKFLOW_SHA" \
-  --signer-digest "$WORKFLOW_SHA" --format json |
-  jq -e --arg id "$repository_id" \
-    '[.[].verificationResult.signature.certificate.sourceRepositoryIdentifier] == [$id]'
-```
-
-Confirm that the manifest's `test_run_id` names a successful `package.yml`
-run for `source_sha`. For an authorized promotion, compare the signed manifest
-`digest` to the selected `vX.Y.Z` tag (and `:latest` when applicable) in both
-registries using `docker buildx imagetools inspect`. Deploy and pull using the
-authorized version tag.
-
 ## Container image selection
 
 Container builds and CI select images by version tag or `:latest`. CI checks
 Dockerfiles, Compose files, and workflow image declarations for digest selectors.
-A resolved digest may be recorded as provenance.
