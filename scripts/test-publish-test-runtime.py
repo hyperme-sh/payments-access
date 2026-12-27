@@ -83,10 +83,10 @@ class PublishTests(unittest.TestCase):
         self.assertIn("ghcr.io/hyperme-sh/payments-access:v0.1.3 -> docker://ghcr.io", log)
 
     def test_registry_failure(self):
-        for mode in ("denied", "manifest unknown conflict"):
+        for mode in ("denied", "manifest unknown conflict", "manifest unknown different"):
             code, log = self.publish(mode=mode)
             self.assertNotEqual(code, 0)
-            self.assertNotIn(":latest", log)
+            self.assertEqual(log, "")
 
 
 if __name__ == "__main__":

@@ -12,11 +12,30 @@ printf '%s' "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --pass
 az acr login --name "$ACR_NAME" --expose-token --query accessToken -o tsv |
   docker login "$server" --username 00000000-0000-0000-0000-000000000000 --password-stdin
 
+version_exists() {
+  local errors="$DOCKER_CONFIG/inspect.err"
+  if skopeo inspect --authfile "$auth" --raw "docker://$1" > /dev/null 2>"$errors"; then
+    return 0
+  fi
+  if grep -Eqi 'manifest unknown|name unknown' "$errors"; then
+    return 1
+  fi
+  cat "$errors" >&2
+  exit 1
+}
+
 tags="$DOCKER_CONFIG/tags.tsv"
 gh api --paginate "repos/$GITHUB_REPOSITORY/tags?per_page=100" --jq '.[] | [.name,.commit.sha] | @tsv' > "$tags"
 tag=$(python3 scripts/next_patch.py "$GITHUB_SHA" < "$tags")
 reserved=$(awk -F '\t' -v tag="$tag" '$1 == tag {print $2}' "$tags")
 if [[ -z "$reserved" ]]; then
+  # Never turn a pre-existing registry entry into a trusted Git reservation.
+  for registry in "$acr" "$ghcr"; do
+    if version_exists "$registry:$tag"; then
+      echo "Unreserved version already exists: $registry:$tag" >&2
+      exit 1
+    fi
+  done
   gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" \
     -f "ref=refs/tags/$tag" -f "sha=$GITHUB_SHA" >/dev/null
 else
@@ -25,13 +44,10 @@ fi
 
 # Reserve ACR first. A retry can complete the GHCR mirror from that tag.
 ensure_version() {
-  local ref=$1 source=$2 errors="$DOCKER_CONFIG/inspect.err"
-  if skopeo inspect --authfile "$auth" --raw "docker://$ref" > /dev/null 2>"$errors"; then
+  local ref=$1 source=$2
+  if version_exists "$ref"; then
     [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $ref" >&2; exit 1; }
     return 0
-  elif ! grep -Eqi 'manifest unknown|name unknown' "$errors"; then
-    cat "$errors" >&2
-    exit 1
   fi
   skopeo copy --authfile "$auth" "$source" "docker://$ref"
 }

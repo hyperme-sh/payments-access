@@ -44,6 +44,7 @@ Each main merge builds and checks one runtime. The serialized publisher takes
 the major and minor from pyproject.toml and reserves the next patch with a Git
 tag. It copies the same version to ghcr.io/hyperme-sh/payments-access and
 acrfybereus2cg47.azurecr.io/payments-access and checks that both registries serve identical copies.
+A new patch requires an unused tag in both registries before Git reservation.
 Retries reuse the reserved Git tag and leave existing versions untouched.
 Publish ACR first, then mirror that tag into GHCR. Each registry advances
 latest from its own version tag, even if a later rebuild differs.
