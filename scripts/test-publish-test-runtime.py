@@ -28,7 +28,7 @@ skopeo)
     if [[ "$source" == docker-daemon:local ]]; then
       echo manifest > "$file"
     else
-      cat "$DOCKER_CONFIG/${source//\\//_}" > "$file"
+      cat "$DOCKER_CONFIG/${source//\//_}" > "$file"
     fi
   elif [[ -f "$file" ]]; then cat "$file"
   elif [[ "$target" == *azurecr* && "$MODE" == *retry* ]]; then
