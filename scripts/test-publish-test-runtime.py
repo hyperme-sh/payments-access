@@ -75,7 +75,21 @@ class PublishTests(unittest.TestCase):
     def test_mirror_difference_is_advisory(self):
         code, log = self.publish(mode="manifest unknown retry different")
         self.assertEqual(code, 0)
-        self.assertIn(":latest", log)
+        self.assertEqual(len(log.splitlines()), 2)
+        self.assert_local_aliases(log)
+
+    def assert_local_aliases(self, log):
+        aliases = [line for line in log.splitlines() if line.endswith(":latest")]
+        self.assertEqual(len(aliases), 2)
+        for registry in ("ghcr.io/hyperme-sh", "acrfybereus2cg47.azurecr.io"):
+            self.assertIn(f"checked -> docker://{registry}/payments-access:latest", log)
+        self.assertFalse(any(line.startswith("docker://") for line in log.splitlines()))
+
+    def test_retry_on_superseded_main_only_repairs_missing_version(self):
+        code, log = self.publish(tip="newer", mode="manifest unknown retry")
+        self.assertEqual(code, 0)
+        self.assertEqual(len(log.splitlines()), 1)
+        self.assertIn("checked -> docker://ghcr.io/hyperme-sh/payments-access:v0.1.3", log)
 
     def test_resume_reuses_reserved_version(self):
         code, log = self.publish(mode="manifest unknown retry")
@@ -83,7 +97,8 @@ class PublishTests(unittest.TestCase):
         self.assertNotIn("refs/tags", log)
         self.assertNotIn("docker-daemon:", log)
         self.assertNotIn("azurecr.io/payments-access:v0.1.3 -> docker://ghcr.io", log)
-        self.assertIn("azurecr.io/payments-access:v0.1.3 -> docker://acrfybereus2cg47", log)
+        self.assert_local_aliases(log)
+        self.assertEqual(len(log.splitlines()), 3)
         self.assertIn("checked -> docker://ghcr.io/hyperme-sh/payments-access:v0.1.3", log)
 
     def test_registry_failure(self):

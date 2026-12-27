@@ -42,17 +42,13 @@ else
   [[ "$reserved" == "$GITHUB_SHA" ]]
 fi
 
-# Each registry gets the checked build directly. A retry may already have
-# published one or both versions. Reuse those tags only within their registry.
+# A reserved version may already exist. Never use it as a source for another write.
 snapshot="$DOCKER_CONFIG/checked"
 skopeo copy --format v2s2 --dest-compress "docker-daemon:$TEST_IMAGE" "dir:$snapshot"
-declare -A sources
 for registry in "$acr" "$ghcr"; do
   if version_exists "$registry:$tag"; then
     [[ "$reserved" == "$GITHUB_SHA" ]] || { echo "Version already exists: $registry:$tag" >&2; exit 1; }
-    sources[$registry]="docker://$registry:$tag"
   else
-    sources[$registry]="dir:$snapshot"
     skopeo copy --authfile "$auth" "dir:$snapshot" "docker://$registry:$tag"
   fi
 done
@@ -71,7 +67,7 @@ echo "Published $tag in GHCR and ACR" >> "$GITHUB_STEP_SUMMARY"
 main_tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
 if [[ "$main_tip" == "$GITHUB_SHA" ]]; then
   for registry in "$acr" "$ghcr"; do
-    skopeo copy --authfile "$auth" "${sources[$registry]}" "docker://$registry:latest"
+    skopeo copy --authfile "$auth" "dir:$snapshot" "docker://$registry:latest"
   done
   report_mirrors latest
 fi

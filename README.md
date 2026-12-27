@@ -43,11 +43,12 @@ repository credential headers. Actions remains disabled pending scoped
 Each main merge builds and checks one runtime. The serialized publisher takes
 the major and minor from pyproject.toml and reserves the next patch with a Git
 tag. It copies the same version to ghcr.io/hyperme-sh/payments-access and
-acrfybereus2cg47.azurecr.io/payments-access and checks that both registries serve identical copies.
+acrfybereus2cg47.azurecr.io/payments-access and reports any mirror differences.
 A new patch requires an unused tag in both registries before Git reservation.
 Retries reuse the reserved Git tag and leave existing versions untouched.
-Fresh writes use one local build. On retry each registry reuses its own
-published version for latest. Neither registry supplies the other.
+Every write uses the local build checked in that run, including on retries.
+A retry fills missing versions and refreshes both latest tags from that build.
+Existing versions can differ from a rebuild and are never copied into latest.
 Mirror differences produce warnings only.
 Only the current main commit advances latest.
 The Infra TEST updater polls ACR. Publishing does not deploy production.
