@@ -40,6 +40,10 @@ repository credential headers. Actions remains disabled pending scoped
 
 ## Release tags
 
+The offline patch selector reads the package major and minor, ignores prerelease
+and unrelated tags, and reuses a matching Git revision on retries. It makes
+no registry changes.
+
 Main CI publishes `ghcr.io/hyperme-sh/payments-access/runtime:sha-<revision>` and
 moves `:latest` only when that revision is still the branch tip. Historical
 `test-<commit>` prereleases remain qualification evidence; new manifests record
