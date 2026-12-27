@@ -8,8 +8,9 @@ Read [README.md](README.md). Preserve product service authentication, tenant iso
 
 ## Container publication (this repo)
 
-On `main`, CI publishes `ghcr.io/hyperme-sh/payments-access/runtime:sha-<revision>` and moves `:latest` only when that revision is still the branch tip. Qualification prereleases use GitHub tags `test-<revision>` with `release-manifest.json` (`channel: latest`; older manifests may still say `test`). This repository does not publish environment channel aliases (`:test`, `:prod`, `:staging`, `:dev`) or create `vX.Y.Z` git tags from its workflows.
-
-## Azure runtime promotion
-
-The `publish-azure-runtime.yml` dispatch workflow mirrors an authorized `vX.Y.Z` image into ACR after binding to a successful `package.yml` qualification run. Follow README instructions to verify signed manifests; manual tag or release operations require Chris's explicit authorization per infra rules.
+Follow the Infra publication rules and the [release tags section](README.md#release-tags).
+Issue #70 replaces the manual signed registry mirror and GitHub prerelease records.
+Main CI owns automatic patch tags and publication to both registries.
+Keep the main-only Azure federation binding in the called workflow.
+Manual tag or release operations require Chris's explicit authorization.
+Production deployment remains separate in Infra.
