@@ -30,3 +30,28 @@ jobs:
       - run: python3 scripts/test-azure-runtime.py
       - run: python3 scripts/test-publish-test-runtime.py
       - run: python3 scripts/test_next_patch.py
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - name: Check attestation imports and cache traversal
+        working-directory: .github/runtime-attestation
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node --input-type=module <<'JS'
+          import { attestProvenance } from '@actions/attest';
+          import assert from 'node:assert/strict';
+          import { mkdtemp, rm } from 'node:fs/promises';
+          import { tmpdir } from 'node:os';
+          import { join } from 'node:path';
+          import cacache from 'cacache';
+
+          assert.equal(typeof attestProvenance, 'function');
+          const cache = await mkdtemp(join(tmpdir(), 'attestation-'));
+          try {
+            await cacache.put(cache, 'fixture', 'content');
+            await cacache.verify(cache);
+            assert.equal((await cacache.get(cache, 'fixture')).data.toString(), 'content');
+          } finally {
+            await rm(cache, { recursive: true, force: true });
+          }
+          JS
