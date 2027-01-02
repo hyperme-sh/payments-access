@@ -10,9 +10,10 @@ from __future__ import annotations
 import uuid
 from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
+from decimal import Decimal
 from typing import Literal, Protocol
 
-from payments_service.settings import PaymentsSettings
+from payments_service.settings import PaymentsInputError, PaymentsSettings, sanitize_amount
 
 IntentStatus = Literal["quoted", "unavailable", "error"]
 ReceiptStatus = Literal["verified", "not_found", "unverified", "expired", "error"]
@@ -67,6 +68,15 @@ class PaymentsUpstream(Protocol):
         amount: str | None,
     ) -> ReceiptObservation:
         raise NotImplementedError
+
+
+def _amounts_match(expected: str, supplied: str) -> bool:
+    try:
+        left = sanitize_amount(expected)
+        right = sanitize_amount(supplied)
+    except PaymentsInputError:
+        return False
+    return left is not None and right is not None and Decimal(left) == Decimal(right)
 
 
 @dataclass
@@ -135,7 +145,7 @@ class MockPaymentsUpstream:
             return ReceiptObservation(status="expired", access_until=None, upstream=self.name)
         if seen.resource != resource or seen.asset != asset:
             return ReceiptObservation(status="unverified", access_until=None, upstream=self.name)
-        if amount is not None and seen.amount != amount:
+        if amount is not None and not _amounts_match(seen.amount, amount):
             return ReceiptObservation(status="unverified", access_until=None, upstream=self.name)
         access_until = datetime.now(UTC) + timedelta(seconds=self.settings.access_ttl_sec)
         return ReceiptObservation(

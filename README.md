@@ -17,6 +17,10 @@ funds movement, persistence or domain event publishing. The default mock transfe
 registry is empty. Access expiry is a process-local record, not a SociACL grant.
 Mock quotes and receipts must not be treated as real payment evidence.
 
+When a [mock receipt](docs/features/mock-receipts.md) includes an amount, the
+verifier compares exact USDC values. Trailing fractional zeros do not affect
+the result.
+
 ## Development
 
 Use Python 3.13 and uv 0.11.26 with read access to the seven pinned private
