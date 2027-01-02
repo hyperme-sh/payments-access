@@ -6,6 +6,9 @@
     "@actions/attest": "3.2.0"
   },
   "overrides": {
+    "cacache": {
+      "glob": "^15.0.21"
+    },
     "@actions/attest": {
       "@sigstore/bundle": "5.0.1",
       "@sigstore/sign": "5.1.1"
