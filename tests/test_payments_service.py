@@ -128,8 +128,9 @@ async def test_intent_unavailable_fail_soft(http_client, tenant_headers):
 
 
 @pytest.mark.asyncio
+@pytest.mark.parametrize("amount", ["1", "1.0", _AMOUNT, "1.000000"])
 async def test_receipt_happy_path_records_access(
-    http_client, tenant_headers, event_sink, app, tenant_a
+    http_client, tenant_headers, event_sink, app, tenant_a, amount
 ):
     r = await http_client.post(
         "/api/v1/payments/v0/receipt",
@@ -138,7 +139,7 @@ async def test_receipt_happy_path_records_access(
             "resource": _RESOURCE,
             "txRef": _TX_REF,
             "asset": "USDC",
-            "amount": _AMOUNT,
+            "amount": amount,
             "clientHint": "s3rch-next",
         },
     )
@@ -153,6 +154,38 @@ async def test_receipt_happy_path_records_access(
     grant = app.state.access_grants.get(tenant_a, _RESOURCE)
     assert grant is not None
     assert grant.tx_ref == _TX_REF
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("amount", ["0.999999", "1.000001"])
+async def test_receipt_one_micro_usdc_difference_denies_access(
+    http_client, tenant_headers, app, tenant_a, amount
+):
+    response = await http_client.post(
+        "/api/v1/payments/v0/receipt",
+        headers=tenant_headers,
+        json={"resource": _RESOURCE, "txRef": _TX_REF, "amount": amount},
+    )
+    assert response.status_code == 200
+    assert response.json()["status"] == "unverified"
+    assert response.json()["accessUntil"] is None
+    assert app.state.access_grants.get(tenant_a, _RESOURCE) is None
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("seed", ["", "NaN", "1e0", "1.0000000"])
+async def test_invalid_mock_amount_cannot_match(seed):
+    from payments_service.upstream import MockPaymentsUpstream, MockTransfer
+
+    upstream = MockPaymentsUpstream(
+        settings=load_payments_settings(),
+        transfers={_TX_REF: MockTransfer(resource=_RESOURCE, amount=seed)},
+    )
+    result = await upstream.verify(
+        resource=_RESOURCE, tx_ref=_TX_REF, intent_id=None, asset="USDC", amount="1"
+    )
+    assert result.status == "unverified"
+    assert result.access_until is None
 
 
 @pytest.mark.asyncio
