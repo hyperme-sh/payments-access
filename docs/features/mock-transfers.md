@@ -1,7 +1,8 @@
-# Mock receipt amounts
+# Mock transfer amounts
 
-The regular service checks `POST /api/v1/payments/v0/receipt` against a seeded
-in-memory transfer. It does not verify a payment on a network or move funds.
+The service looks up the requested transfer by its transaction reference in
+an in-memory set of seeded transfers. It does not contact a payment network
+or move funds.
 See the [service handoff rules](https://github.com/hyperme-sh/docs/blob/main/architecture/delivery-shapes.md)
 and the separate [synthetic TEST fixture](synthetic-access.md).
 
